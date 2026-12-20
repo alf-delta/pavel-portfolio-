@@ -1,5 +1,5 @@
 const alternate = document.querySelector('.language a');
-function syncLanguageLink() {
+export function syncLanguageLink() {
   const target = new URL(alternate.href);
   target.search = location.search;
   target.hash = location.hash;

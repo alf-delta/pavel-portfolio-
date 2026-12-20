@@ -97,6 +97,21 @@ for url, page in pages.items():
     if url == BASE:
         tags = page.select('meta', name='business-profile-verification')
         check(len(tags) == 1 and tags[0].get('content'), 'Missing business profile verification')
+    if path in ('', 'ru/'):
+        services = ['strategy', 'cjm', 'products', 'ecommerce', 'ai']
+        tabs = page.select('button', role='tab')
+        panels = page.select('section', role='tabpanel')
+        check([tab.get('id') for tab in tabs] == ['service-' + s for s in services],
+              'Missing or mismatched service link targets ' + url)
+        check([p.get('id') for p in panels] == ['panel-' + s for s in services],
+              'Missing service content ' + url)
+        check(sum(tab.get('aria-selected') == 'true' for tab in tabs) == 1,
+              'Choose one initial service ' + url)
+        for tab, panel in zip(tabs, panels):
+            check(tab.get('aria-controls') == panel.get('id') and
+                  panel.get('aria-labelledby') == tab.get('id'), 'Invalid service tab ' + url)
+        check(len(page.select('ol', **{'class': 'service-steps'})) == len(services),
+              'Missing service steps in static HTML ' + url)
     for tag in page.select('meta', property='og:image'):
         check((ROOT / tag['content'].removeprefix(BASE)).is_file(), 'Missing preview ' + url)
     for img in page.select('img'):
