@@ -1,0 +1,17 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    { "source": "/index.html", "destination": "/", "permanent": true },
+    { "source": "/ru/index.html", "destination": "/ru/", "permanent": true }
+  ],
+  "headers": [
+    {
+      "source": "/case-monoblend.md",
+      "headers": [{ "key": "Link", "value": "<https://www.gpaul.xyz/case-monoblend.html>; rel=\"canonical\"" }]
+    },
+    {
+      "source": "/ru/case-monoblend.md",
+      "headers": [{ "key": "Link", "value": "<https://www.gpaul.xyz/ru/case-monoblend.html>; rel=\"canonical\"" }]
+    }
+  ]
+}

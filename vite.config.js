@@ -10,6 +10,7 @@ export default defineConfig({
         rollupOptions: {
             input: {
                 main: 'index.html',
+                consulting: 'ai-consulting.html',
                 experience: 'experience.html',
                 configurator: 'configurator.html',
                 cases: 'cases.html',
@@ -23,6 +24,7 @@ export default defineConfig({
                 caseMonoblend: 'case-monoblend.html',
                 // RU Versions
                 ruMain: 'ru/index.html',
+                ruConsulting: 'ru/ai-consulting.html',
                 ruExperience: 'ru/experience.html',
                 ruConfigurator: 'ru/configurator.html',
                 ruCases: 'ru/cases.html',

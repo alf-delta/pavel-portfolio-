@@ -1,4 +1,4 @@
-# Monoblend — Engineering an AI-Native Business
+# AI for coffee shop operations at Monoblend in NYC
 
 > Monoblend, an independent specialty coffee shop and roastery in Chelsea, New York City, runs on its own digital management ecosystem, built by one specialist around the needs and economics of the business. AI serves both as the development tool and as a working component of the infrastructure.
 
@@ -8,6 +8,8 @@
 - Scope: Business infrastructure, financial intelligence, operational management, AI systems architecture, workflow automation
 - Author: Pavel Guliaev (https://www.gpaul.xyz)
 - Web version: https://www.gpaul.xyz/case-monoblend.html
+
+I ask our assistant about orders by hour, and our roaster dictates batch notes for the quality log. Our software calculates the numbers internally. The language model receives only the finished metrics.
 
 ## The Default Is Fragmentation
 

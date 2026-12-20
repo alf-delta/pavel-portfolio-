@@ -6,22 +6,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" type="image/png" href="/favicon.png">
 
-    <title>Симулятор Логики | Павел Гуляев</title>
-    <!-- Canonical / hreflang -->
+    <title>Симулятор бизнес-решений | Павел Гуляев</title>
     <link rel="canonical" href="https://www.gpaul.xyz/ru/configurator.html">
     <link rel="alternate" hreflang="en" href="https://www.gpaul.xyz/configurator.html">
     <link rel="alternate" hreflang="ru" href="https://www.gpaul.xyz/ru/configurator.html">
     <link rel="alternate" hreflang="x-default" href="https://www.gpaul.xyz/configurator.html">
+    <meta name="description" content="Выберите сценарий и посмотрите, как Павел Гуляев разбирает задачу, определяет приоритеты и выбирает первые шаги для команды.">
+    <meta name="author" content="Павел Гуляев">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
     <meta property="og:url" content="https://www.gpaul.xyz/ru/configurator.html">
-    <!-- /Canonical -->
-
-    <!-- Meta Tags -->
-    <meta name="description"
-        content="Системный симулятор логики. Интерактивный генератор стратегических блупринтов. Демонстрация метода декомпозиции бизнес-задач.">
-    <meta property="og:title" content="Симулятор Логики | Павел Гуляев">
-    <meta property="og:description"
-        content="Интерактивный генератор архитектурных решений. Посмотрите, как я декомпозирую сложные бизнес-вызовы.">
+    <meta property="og:title" content="Симулятор бизнес-решений | Павел Гуляев">
+    <meta property="og:description" content="Выберите сценарий и посмотрите, как Павел Гуляев разбирает задачу, определяет приоритеты и выбирает первые шаги для команды.">
     <meta property="og:type" content="website">
+    <meta property="og:locale" content="ru_RU">
+    <meta property="og:locale:alternate" content="en_US">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -33,16 +31,44 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "WebApplication",
-      "name": "System Logic Simulator",
-      "alternateName": "Симулятор Стратегической Логики",
-      "description": "Интерактивный инструмент, демонстрирующий алгоритм принятия стратегических решений в маркетинге и бизнесе.",
-      "applicationCategory": "BusinessApplication",
-      "operatingSystem": "All",
-      "author": {
-        "@type": "Person",
-        "name": "Pavel Guliaev"
-      }
+      "@graph": [
+        {
+          "@type": "Person",
+          "@id": "https://www.gpaul.xyz/#person",
+          "name": "Павел Гуляев",
+          "alternateName": "Pavel Guliaev",
+          "url": "https://www.gpaul.xyz/",
+          "jobTitle": "Архитектор продуктов и ИИ-систем",
+          "sameAs": [
+            "https://www.linkedin.com/in/paul-guliaev/"
+          ]
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://www.gpaul.xyz/ru/configurator.html",
+          "url": "https://www.gpaul.xyz/ru/configurator.html",
+          "inLanguage": "ru",
+          "name": "Симулятор бизнес-решений | Павел Гуляев",
+          "description": "Выберите сценарий и посмотрите, как Павел Гуляев разбирает задачу, определяет приоритеты и выбирает первые шаги для команды.",
+          "isPartOf": {
+            "@id": "https://www.gpaul.xyz/#website"
+          },
+          "author": {
+            "@id": "https://www.gpaul.xyz/#person"
+          },
+          "mainEntity": {
+            "@type": "WebApplication",
+            "name": "System Logic Simulator",
+            "alternateName": "Симулятор Стратегической Логики",
+            "description": "Интерактивный инструмент, демонстрирующий алгоритм принятия стратегических решений в маркетинге и бизнесе.",
+            "applicationCategory": "BusinessApplication",
+            "operatingSystem": "All",
+            "author": {
+              "@id": "https://www.gpaul.xyz/#person"
+            }
+          }
+        }
+      ]
     }
     </script>
 
@@ -57,24 +83,16 @@
 
 <body>
 
-    <div class="preloader">
-        <div class="loader-content">
-            <div class="case-id">ЗАГРУЗКА МОДУЛЯ ЛОГИКИ</div>
-            <div class="loader-bar-wrap">
-                <div class="bar-fill"></div>
-            </div>
-        </div>
-    </div>
-
     <div class="bg-wrapper">
         <canvas id="webgl"></canvas>
         <div class="glass-overlay"></div>
     </div>
 
     <nav class="ui-layer">
+        <div class="lang-switch"><a class="lang-opt" href="../configurator.html" lang="en" hreflang="en">EN</a><span class="lang-opt active" aria-current="true">RU</span></div>
 
         <div class="ui-corner top-center">
-            <a href="index.html" style="text-decoration: none;">
+            <a href="./" style="text-decoration: none;">
                 <div class="logo-badge-lg">
                     <span class="status-dot"></span>
                     PAVEL GULIAEV
@@ -84,7 +102,7 @@
 
         <div class="ui-corner bottom-center">
             <div class="nav-group">
-                <a href="index.html" class="nav-item" aria-label="Главная">
+                <a href="./" class="nav-item" aria-label="Главная">
                     <svg class="home-icon-svg" viewBox="0 0 24 24">
                         <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
                         <polyline points="9 22 9 12 15 12 15 22"></polyline>

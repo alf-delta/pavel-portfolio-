@@ -5,21 +5,20 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" type="image/png" href="/favicon.png">
-    <title>Logic Simulator | Pavel Guliaev</title>
-    <!-- Canonical / hreflang -->
+    <title>Business strategy simulator | Pavel Guliaev</title>
     <link rel="canonical" href="https://www.gpaul.xyz/configurator.html">
     <link rel="alternate" hreflang="en" href="https://www.gpaul.xyz/configurator.html">
     <link rel="alternate" hreflang="ru" href="https://www.gpaul.xyz/ru/configurator.html">
     <link rel="alternate" hreflang="x-default" href="https://www.gpaul.xyz/configurator.html">
+    <meta name="description" content="Explore how Pavel Guliaev approaches business scenarios, from changing demand and operational bottlenecks to prioritizing a product launch.">
+    <meta name="author" content="Pavel Guliaev">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
     <meta property="og:url" content="https://www.gpaul.xyz/configurator.html">
-    <!-- /Canonical -->
-
-    <!-- Meta Tags -->
-    <meta name="description" content="System Logic Simulator. Interactive architectural blueprint generator.">
-    <meta property="og:title" content="System Logic Simulator | Pavel Guliaev">
-    <meta property="og:description"
-        content="Interactive architectural blueprint generator. Demonstrate how I deconstruct business challenges.">
+    <meta property="og:title" content="Business strategy simulator | Pavel Guliaev">
+    <meta property="og:description" content="Explore how Pavel Guliaev approaches business scenarios, from changing demand and operational bottlenecks to prioritizing a product launch.">
     <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="ru_RU">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -31,15 +30,43 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "WebApplication",
-      "name": "System Logic Simulator",
-      "description": "Interactive architectural blueprint generator demonstrating business logic deconstruction.",
-      "applicationCategory": "BusinessApplication",
-      "operatingSystem": "All",
-      "author": {
-        "@type": "Person",
-        "name": "Pavel Guliaev"
-      }
+      "@graph": [
+        {
+          "@type": "Person",
+          "@id": "https://www.gpaul.xyz/#person",
+          "name": "Pavel Guliaev",
+          "alternateName": "Павел Гуляев",
+          "url": "https://www.gpaul.xyz/",
+          "jobTitle": "Product & AI Systems Architect",
+          "sameAs": [
+            "https://www.linkedin.com/in/paul-guliaev/"
+          ]
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://www.gpaul.xyz/configurator.html",
+          "url": "https://www.gpaul.xyz/configurator.html",
+          "inLanguage": "en",
+          "name": "Business strategy simulator | Pavel Guliaev",
+          "description": "Explore how Pavel Guliaev approaches business scenarios, from changing demand and operational bottlenecks to prioritizing a product launch.",
+          "isPartOf": {
+            "@id": "https://www.gpaul.xyz/#website"
+          },
+          "author": {
+            "@id": "https://www.gpaul.xyz/#person"
+          },
+          "mainEntity": {
+            "@type": "WebApplication",
+            "name": "System Logic Simulator",
+            "description": "Interactive architectural blueprint generator demonstrating business logic deconstruction.",
+            "applicationCategory": "BusinessApplication",
+            "operatingSystem": "All",
+            "author": {
+              "@id": "https://www.gpaul.xyz/#person"
+            }
+          }
+        }
+      ]
     }
     </script>
     <!-- Microsoft Clarity -->
@@ -54,24 +81,16 @@
 
 <body>
 
-    <div class="preloader">
-        <div class="loader-content">
-            <div class="case-id">LOADING LOGIC MODULE</div>
-            <div class="loader-bar-wrap">
-                <div class="bar-fill"></div>
-            </div>
-        </div>
-    </div>
-
     <div class="bg-wrapper">
         <canvas id="webgl"></canvas>
         <div class="glass-overlay"></div>
     </div>
 
     <nav class="ui-layer">
+        <div class="lang-switch"><span class="lang-opt active" aria-current="true">EN</span><a class="lang-opt" href="ru/configurator.html" lang="ru" hreflang="ru">RU</a></div>
 
         <div class="ui-corner top-center">
-            <a href="index.html" style="text-decoration: none;">
+            <a href="./" style="text-decoration: none;">
                 <div class="logo-badge-lg">
                     <span class="status-dot"></span>
                     PAVEL GULIAEV
@@ -81,7 +100,7 @@
 
         <div class="ui-corner bottom-center">
             <div class="nav-group">
-                <a href="index.html" class="nav-item" aria-label="Home">
+                <a href="./" class="nav-item" aria-label="Home">
                     <svg class="home-icon-svg" viewBox="0 0 24 24">
                         <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
                         <polyline points="9 22 9 12 15 12 15 22"></polyline>
