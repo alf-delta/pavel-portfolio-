@@ -369,6 +369,12 @@ h1 {
     color: var(--text-muted);
 }
 
+@media (scripting: none) {
+    .preloader {
+        display: none;
+    }
+}
+
 .loader-content {
     display: flex;
     flex-direction: column;
@@ -1112,6 +1118,32 @@ h1.article-title {
     color: var(--text-muted);
     font-weight: 400;
     max-width: 90%;
+}
+
+.case-link {
+    color: var(--accent-green);
+    scroll-margin-block: 120px;
+    text-underline-offset: 0.2em;
+}
+
+.case-link:hover,
+.case-link:focus-visible {
+    color: var(--text-main);
+}
+
+.exec-entry#media {
+    margin-top: 84px;
+    scroll-margin-top: 120px;
+}
+
+.exec-entry#media p + p {
+    margin-top: 1em;
+}
+
+.case-sources {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 28px;
 }
 
 .chapter {

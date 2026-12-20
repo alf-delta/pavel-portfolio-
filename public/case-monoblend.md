@@ -106,7 +106,16 @@ Design started before opening day. Since June 2026, the work has continued insid
 - **MAY 2026 — Pre-Opening Infrastructure** (PHASE CLOSED): Design of the company's digital and operational infrastructure began before the venue opened.
 - **JUNE 2026 — Operational Deployment** (LIVE): The coffee shop opened. Work shifted from design to operating and developing the systems inside a live business.
 - **JUNE–NOVEMBER 2026 — Ecosystem Development** (CONTINUOUS): Step-by-step development of in-house infrastructure for managing finance, operations, staff, production, inventory and company knowledge. AI is built into both the development process and the functionality of the systems themselves.
-- **NOVEMBER 2026 — Procurement Automation & External Integrations** (IN DEVELOPMENT): Integration work with a New York startup that aggregates suppliers for food service businesses. Development of an intelligent procurement system designed to analyze the business's needs, suggest restocking and prepare orders for human review and approval. The integration is also a step toward Monoblend's wider participation in New York's small-business ecosystem.
+- **NOVEMBER 2026 — Procurement Automation & External Integrations** (IN DEVELOPMENT): I started connecting Monoblend’s inventory system to SyncMeOn, a platform that brings food service suppliers together in one place. The goal was to turn stock levels into a draft order that our team could review.
+
+### How Monoblend uses AI for purchasing
+
+On December 17, 2026, New to The Street published [a feature on Monoblend and SyncMeOn](https://newtothestreet.com/video/syncmeon-and-monoblend-how-ai-is-transforming-coffee-shop-operations-in-new-york-city/). At our coffee shop in Chelsea, Artem Markov, Alex Mouravieff and I explained how SyncMeOn uses our inventory data to predict what we need and fill a shopping cart. Our team reviews the order before approving it.
+
+The Monoblend segment aired on Bloomberg Television on December 19, 2026, as part of episode 785 of New to The Street.
+
+- [Watch the interview on YouTube](https://www.youtube.com/watch?v=xH-uBC7bUCY)
+- [Episode 785 announcement](https://investingnews.com/new-to-the-street-show-785-premieres-tonight-on-bloomberg-television-with-roadzen-the-metals-company-t-rex-acquisition-corp-and-syncmeon/)
 
 ## Beyond a Single Coffee Shop
 
@@ -150,7 +159,7 @@ This lets me observe the infrastructure in a real operating environment, identif
 - Workforce & Operations — OPERATIONAL: Scheduling, onboarding, standards, recipes, daily checklists, training, AI-based knowledge testing and internal documentation in one system.
 - Production & Knowledge Management — OPERATIONAL: Roasting process management and documentation, with production knowledge structured by AI into an internal knowledge base.
 - Brand & Physical Infrastructure — OPERATIONAL: Branded print materials, coffee labels, price tags and informational materials generated from managed product data.
-- Procurement Automation — IN DEVELOPMENT: Since November 2026: an intelligent procurement system designed to analyze needs, suggest restocking and prepare orders for human review and approval, alongside an integration with a New York supplier aggregator.
+- Procurement Automation — IN DEVELOPMENT. SyncMeOn uses inventory data to suggest what to reorder and prepares a cart for the team to review and approve.
 
 ## Impact Telemetry
 
