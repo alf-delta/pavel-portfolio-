@@ -26,6 +26,7 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;550;600;650&amp;display=swap">
   <link rel="stylesheet" href="/src/system.css">
   <link rel="stylesheet" href="/src/cases.css">
+  <noscript><style>.filter-panel {display:none}</style></noscript>
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -137,12 +138,12 @@
   </header>
   <main class="wrap catalog">
       <h1>Projects <sup>08</sup></h1>
-      <details id="filterPanel" class="filter-panel" hidden>
+      <details id="filterPanel" class="filter-panel">
         <summary>Filter projects <span aria-hidden="true"></span></summary>
         <div class="filter-grid"><div><h2>Challenge</h2><button type="button" class="filter-btn" aria-pressed="false" data-filter="problem-leakage">Customer retention</button><button type="button" class="filter-btn" aria-pressed="false" data-filter="problem-system">Disconnected processes</button><button type="button" class="filter-btn" aria-pressed="false" data-filter="problem-displaced">Market positioning</button></div><div><h2>Goal</h2><button type="button" class="filter-btn" aria-pressed="false" data-filter="impact-market">Market share</button><button type="button" class="filter-btn" aria-pressed="false" data-filter="impact-system">Reliable data</button><button type="button" class="filter-btn" aria-pressed="false" data-filter="impact-economics">Profitability</button></div><div><h2>Approach</h2><button type="button" class="filter-btn" aria-pressed="false" data-filter="asset-route">Customer journey</button><button type="button" class="filter-btn" aria-pressed="false" data-filter="asset-infra">Platform</button><button type="button" class="filter-btn" aria-pressed="false" data-filter="asset-segment">Segmentation</button></div></div><button type="button" id="reset-filters">Clear all</button></details>
       <a class="entry case-card" data-tags="problem-system impact-system impact-economics asset-infra" href="case-monoblend.html">
         <span class="num">01</span>
-        <div class="thumbnail monoblend"><img class="mono" src="/images/monoblend-cafe.webp" srcset="/images/monoblend-cafe-small.webp 880w, /images/monoblend-cafe.webp 2000w" sizes="(max-width:720px) 94vw, 32vw" style="object-position:50% 52%" alt="" loading="lazy"></div>
+        <div class="thumbnail monoblend"><img class="mono" src="/images/monoblend-cafe.webp" srcset="/images/monoblend-cafe-small.webp 880w, /images/monoblend-cafe.webp 2000w" sizes="(max-width:720px) 94vw, 32vw" style="object-position:50% 52%" alt="" fetchpriority="high"></div>
         <div><h2>Monoblend</h2><p>How I built an AI system to run a coffee shop</p></div>
         <svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg>
       </a>

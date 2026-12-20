@@ -8,7 +8,6 @@ function applyFilters() {
         entry.hidden = active.length > 0 && !active.some(choice => tags.includes(choice.dataset.filter));
     }
 }
-filters.hidden = false;
 filters.addEventListener('click', event => {
     const choice = event.target.closest('[data-filter]');
     if (choice) {

@@ -27,6 +27,7 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;550;600;650&amp;display=swap">
   <link rel="stylesheet" href="/src/system.css">
   <link rel="stylesheet" href="/src/cases.css">
+  <noscript><style>.filter-panel {display:none}</style></noscript>
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -138,12 +139,12 @@
   </header>
   <main class="wrap catalog">
       <h1>Проекты <sup>08</sup></h1>
-      <details id="filterPanel" class="filter-panel" hidden>
+      <details id="filterPanel" class="filter-panel">
         <summary>Фильтры <span aria-hidden="true"></span></summary>
         <div class="filter-grid"><div><h2>Задача</h2><button type="button" class="filter-btn" aria-pressed="false" data-filter="problem-leakage">Удержание клиентов</button><button type="button" class="filter-btn" aria-pressed="false" data-filter="problem-system">Разрозненные процессы</button><button type="button" class="filter-btn" aria-pressed="false" data-filter="problem-displaced">Позиционирование</button></div><div><h2>Цель</h2><button type="button" class="filter-btn" aria-pressed="false" data-filter="impact-market">Доля рынка</button><button type="button" class="filter-btn" aria-pressed="false" data-filter="impact-system">Качество данных</button><button type="button" class="filter-btn" aria-pressed="false" data-filter="impact-economics">Доходность</button></div><div><h2>Решение</h2><button type="button" class="filter-btn" aria-pressed="false" data-filter="asset-route">Клиентский опыт</button><button type="button" class="filter-btn" aria-pressed="false" data-filter="asset-infra">Платформа</button><button type="button" class="filter-btn" aria-pressed="false" data-filter="asset-segment">Сегментация</button></div></div><button type="button" id="reset-filters">Сбросить фильтры</button></details>
       <a class="entry case-card" data-tags="problem-system impact-system impact-economics asset-infra" href="case-monoblend.html">
         <span class="num">01</span>
-        <div class="thumbnail monoblend"><img class="mono" src="/images/monoblend-cafe.webp" srcset="/images/monoblend-cafe-small.webp 880w, /images/monoblend-cafe.webp 2000w" sizes="(max-width:720px) 94vw, 32vw" style="object-position:50% 52%" alt="" loading="lazy"></div>
+        <div class="thumbnail monoblend"><img class="mono" src="/images/monoblend-cafe.webp" srcset="/images/monoblend-cafe-small.webp 880w, /images/monoblend-cafe.webp 2000w" sizes="(max-width:720px) 94vw, 32vw" style="object-position:50% 52%" alt="" fetchpriority="high"></div>
         <div><h2>Monoblend</h2><p>Как я построил систему управления кофейней с ИИ</p></div>
         <svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg>
       </a>
