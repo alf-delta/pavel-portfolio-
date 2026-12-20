@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="icon" type="image/png" href="/favicon.png">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
     <title>AI consulting for small businesses in New York | Pavel Guliaev</title>
     <link rel="canonical" href="https://www.gpaul.xyz/ai-consulting.html">
     <link rel="alternate" hreflang="en" href="https://www.gpaul.xyz/ai-consulting.html">
@@ -18,7 +18,11 @@
     <meta property="og:type" content="website">
     <meta property="og:locale" content="en_US">
     <meta property="og:locale:alternate" content="ru_RU">
-
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;550;600;650&amp;display=swap">
+  <link rel="stylesheet" href="/src/system.css">
+  <link rel="stylesheet" href="/src/consulting.css">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -62,21 +66,30 @@
       ]
     }
     </script>
-    <link href="/src/consulting.css" rel="stylesheet">
 </head>
-<body>
-    <nav class="ui-layer">
-        <div class="lang-switch"><span class="lang-opt active" aria-current="true">EN</span><a class="lang-opt" href="ru/ai-consulting.html" lang="ru" hreflang="ru">RU</a></div>
-        <a class="signature" href="./">Pavel Guliaev</a>
-        <a href="cases.html">Work</a>
+<body id="top">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M2 12H21M13 4l8 8-8 8"/></symbol>
+  </svg>
+  <header class="wrap">
+    <a class="brand" href="./" aria-label="Pavel Guliaev, home">
+      <img src="/mark.svg" alt="" width="57" height="29"><span>Pavel Guliaev</span>
+    </a>
+    <nav aria-label="Navigation">
+      <a href="cases.html">Work</a>
+      <a href="./#services">How I work</a>
+      <a href="./#about">About</a>
+      <div class="language" role="group" aria-label="Language"><a href="ru/ai-consulting.html" lang="ru" hreflang="ru" aria-label="Русский">RU</a><span aria-current="true" lang="en" aria-label="English">EN</span></div>
     </nav>
-    <main>
-        <header>
+    <a class="text-link" href="#contact" data-discuss="">Email Pavel <svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg></a>
+  </header>
+  <main class="consulting wrap">
+        <div class="service-hero">
             <p>New York · Consulting and implementation</p>
             <h1>AI consulting for small businesses</h1>
             <p>I’m Pavel Guliaev. I help owners choose one workflow worth automating, build a working pilot and measure its effect before expanding it to the rest of the business.</p>
             <a class="button" href="#calculator">Estimate payback ↓</a>
-        </header>
+        </div>
         <section>
             <h2>Which task is worth testing?</h2>
             <div>
@@ -112,12 +125,23 @@
                 <a href="experience.html">My experience ↗</a>
             </div>
         </section>
-        <footer>
+        <div class="service-end" id="contact">
             <h2>Tell me about one task</h2>
             <p>Who does it, how often, and how do you check the result? A short description is enough.</p>
             <a href="mailto:hello@gpaul.xyz?subject=AI%20pilot">hello@gpaul.xyz ↗</a>
-        </footer>
+        </div>
     </main>
-    <script type="module" src="/src/payback.js"></script>
+  <dialog aria-labelledby="dialog-title" data-subject="Consulting and implementation">
+    <button class="close" type="button" aria-label="Close"><svg viewBox="0 0 24 24" class="arrow" aria-hidden="true"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+    <h2 id="dialog-title">Discuss a project</h2>
+    <p>What does your business do? What would you like to change? A few sentences will help me prepare for our conversation.</p>
+    <a class="cta" id="mail" href="mailto:hello@gpaul.xyz">Email Pavel <svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg></a>
+    <div class="links">
+      <span class="mail">hello@gpaul.xyz</span>
+      <button class="copy" type="button" aria-live="polite" data-copied="Email copied" data-fallback="Copy the selected email">Copy email</button>
+    </div>
+  </dialog>
+<script type="module" src="/src/site.js"></script>
+  <script type="module" src="/src/payback.js"></script>
 </body>
 </html>

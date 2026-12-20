@@ -5,7 +5,7 @@
     <base href="/ru/">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" type="image/png" href="/favicon.png">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
     <title>Внедрение ИИ и разработка цифровых продуктов | Павел Гуляев</title>
     <link rel="canonical" href="https://www.gpaul.xyz/ru/">
     <link rel="alternate" hreflang="en" href="https://www.gpaul.xyz/">
@@ -20,13 +20,13 @@
     <meta property="og:type" content="website">
     <meta property="og:locale" content="ru_RU">
     <meta property="og:locale:alternate" content="en_US">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
-        rel="stylesheet">
-
+    <meta property="og:image" content="https://www.gpaul.xyz/images/monoblend-espresso.webp">
+    <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;550;600;650&amp;display=swap">
+  <link rel="stylesheet" href="/src/system.css">
+  <link rel="stylesheet" href="/src/home.css">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -75,8 +75,6 @@
       ]
     }
     </script>
-
-
     <script type="text/javascript">
         (function (c, l, a, r, i, t, y) {
             c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments) };
@@ -85,201 +83,155 @@
         })(window, document, "clarity", "script", "ugyxhfwceb");
     </script>
 </head>
-
-<body>
-
-    <div class="bg-wrapper">
-        <canvas id="webgl"></canvas>
-        <div class="glass-overlay"></div>
-    </div>
-
-    <nav class="ui-layer">
-        <div class="lang-switch"><a class="lang-opt" href="../" lang="en" hreflang="en">EN</a><span class="lang-opt active" aria-current="true">RU</span></div>
-
-        <div class="ui-corner top-center">
-            <a href="./" style="text-decoration: none;">
-                <div class="logo-badge-lg">
-                    <span class="status-dot"></span>
-                    PAVEL GULIAEV
-                </div>
-            </a>
-        </div>
-
-        <div class="ui-corner bottom-center">
-            <div class="nav-group">
-                <a href="./" class="nav-item" aria-label="Главная">
-                    <svg class="home-icon-svg" viewBox="0 0 24 24">
-                        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
-                        <polyline points="9 22 9 12 15 12 15 22"></polyline>
-                    </svg>
-                </a>
-                <a href="cases.html" class="nav-item item-cases">Кейсы</a>
-                <a href="experience.html" class="nav-item item-exp">Опыт</a>
-                <a href="configurator.html" class="nav-item item-config">Логика</a>
-            </div>
-        </div>
-
-        <div class="ui-corner bottom-left">
-            НЬЮ-ЙОРК · США
-        </div>
-        <div class="ui-corner bottom-right">
-            СКРОЛЛ ДЛЯ НАВИГАЦИИ
-        </div>
+<body id="top">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M2 12H21M13 4l8 8-8 8"/></symbol>
+  </svg>
+  <header class="wrap">
+    <a class="brand" href="#top" aria-label="Павел Гуляев, на главную">
+      <img src="/mark.svg" alt="" width="57" height="29"><span>Павел Гуляев</span>
+    </a>
+    <nav aria-label="Разделы">
+      <a href="#projects">Кейсы</a>
+      <a href="#services">Как работаю</a>
+      <a href="#about">Обо мне</a>
+      <div class="language" role="group" aria-label="Язык"><span aria-current="true" lang="ru" aria-label="Русский">RU</span><a href="../" lang="en" hreflang="en" aria-label="English">EN</a></div>
     </nav>
-
-    <main id="smooth-wrapper">
-
-        <section class="hero">
-            <h1 class="profile-title">Архитектор продуктов<br>и ИИ-систем</h1>
-            <p class="hero-desc">Помогаю владельцам бизнеса решить, какой продукт запустить и где окупится внедрение ИИ. Сам собираю первую версию и проверяю её в работе вместе с командой.</p>
-            <a class="service-link" href="ai-consulting.html">Оценить ИИ-пилот ↗</a>
-            <div class="scroll-down-line"></div>
-        </section>
-
-        <section class="identity-section">
-            <div class="identity-container">
-                <div class="section-label">// ОПЕРАЦИОННОЕ ЯДРО (ВЫБЕРИТЕ МОДУЛЬ)</div>
-
-                <div class="capability-grid">
-                    <div class="cap-item active" data-cap="launch">Запуск с Нуля (0→1)</div>
-                    <div class="cap-item" data-cap="crisis">Антикризис</div>
-                    <div class="cap-item" data-cap="digital">Цифровая Трансформация</div>
-                    <div class="cap-item" data-cap="team">Инжиниринг Команд</div>
-
-                    <div class="cap-item" data-cap="unit">Юнит-Экономика</div>
-                    <div class="cap-item" data-cap="gtm">GTM Стратегия</div>
-                    <div class="cap-item" data-cap="tech">MarTech Архитектура</div>
-                    <div class="cap-item" data-cap="cross">Кросс-функц. Лидерство</div>
-                </div>
-
-                <div class="identity-decoder">
-                    <p class="decoder-text" id="decoder-content">
-                        Запуск — это не магия; это алгоритм. Я определяю «Минимально Жизнеспособную Ценность» (MVV),
-                        нахожу реальный Product-Market Fit и проектирую маршрут от холодного контакта до транзакции.
-                        Никаких галлюцинаций, только исполнение, основанное на данных.
-                    </p>
-                </div>
-            </div>
-        </section>
-
-        <section class="exp-intro-block">
-            <div class="intro-container">
-                <div class="intro-label">СИСТЕМНЫЕ ЛОГИ</div>
-                <h2>ТРЕК-РЕКОРД</h2>
-                <div class="intro-desc">Краткий скан ключевых архитектурных ролей.</div>
-            </div>
-            <div class="pipeline-connector-vertical"></div>
-        </section>
-
-        <section class="directory-container" id="experience">
-            <div class="directory-panel">
-                <div class="dir-header">
-                    <span>Год</span>
-                    <span>Компания / Актив</span>
-                    <span style="text-align: right;">Роль</span>
-                </div>
-
-                <!-- MONOBLEND -->
-                <a href="case-monoblend.html" class="dir-row">
-                    <div class="dir-year">2026</div>
-                    <div class="dir-company">Monoblend</div>
-                    <div class="dir-role-col">
-                        <div class="dir-role">Business Systems Architect &amp; Operator</div>
-                        <span class="dir-link">Specialty-кофе · Нью-Йорк</span>
-                    </div>
-                </a>
-                <!-- /MONOBLEND -->
-
-                <a href="case-bewell.html" class="dir-row">
-                    <div class="dir-year">2024</div>
-                    <div class="dir-company">BeWell Medical</div>
-                    <div class="dir-role-col">
-                        <div class="dir-role">Senior Strategy Manager</div>
-                        <span class="dir-link">bewellalert.com</span>
-                    </div>
-                </a>
-
-                <a href="case-nycwc.html" class="dir-row">
-                    <div class="dir-year">2023</div>
-                    <div class="dir-company">NYC Water Cruises</div>
-                    <div class="dir-role-col">
-                        <div class="dir-role">Senior Marketing Manager</div>
-                        <span class="dir-link">nycwatercruises.com</span>
-                    </div>
-                </a>
-
-                <a href="experience.html" class="dir-row">
-                    <div class="dir-year">2023</div>
-                    <div class="dir-company">Группа ALIDI</div>
-                    <div class="dir-role-col">
-                        <div class="dir-role">Head of E-commerce</div>
-                        <span class="dir-link">alidi.ru</span>
-                    </div>
-                </a>
-
-                <a href="experience.html" class="dir-row">
-                    <div class="dir-year">2022</div>
-                    <div class="dir-company">Socialist Agency</div>
-                    <div class="dir-role-col">
-                        <div class="dir-role">Head of E-com Dept</div>
-                        <span class="dir-link">socialist.pro</span>
-                    </div>
-                </a>
-
-                <a href="experience.html" class="dir-row">
-                    <div class="dir-year">2021</div>
-                    <div class="dir-company">Publicis Groupe</div>
-                    <div class="dir-role-col">
-                        <div class="dir-role">Group Head (E-com Practice)</div>
-                        <span class="dir-link">publicisgroupe.com</span>
-                    </div>
-                </a>
-
-                <div class="cta-container">
-                    <a href="experience.html" class="btn-glitch">
-                        [ ПОЛНАЯ ХРОНОЛОГИЯ ]
-                    </a>
-                </div>
-            </div>
-        </section>
-
-        <section class="practice">
-            <h2>Как я работаю с владельцами бизнеса</h2>
-            <p>Начинаю с решения, которое команда принимает каждую неделю. В <a href="case-monoblend.html">кофейне Monoblend в Нью-Йорке</a> я определяю, сколько бариста нужно в смену. Программа считает заказы по часам, ИИ помогает увидеть пики, а расписание утверждаю я.</p>
-            <p>Иногда выгоднее вложиться в продукт для клиентов. В <a href="case-bewell.html">BeWell Medical</a> я руководил разработкой портала для пациентов и партнёров. Сначала определили, что каждой группе нужно делать в личном кабинете, а затем связали портал с данными устройств.</p>
-            <a class="service-link" href="ai-consulting.html">Консультация и расчёт окупаемости ИИ-пилота ↗</a>
-        </section>
-
-        <section class="contact-terminal-section">
-            <div class="terminal-box">
-                <div class="terminal-status-bar">
-                    <span class="status-dot blink"></span>
-                    <span>СТАТУС: ОНЛАЙН</span>
-                </div>
-                <div class="cmd-line">
-                    <span class="prompt">></span> Обсудить проект
-                </div>
-                <p class="cmd-response">
-                    Расскажите, что хотите изменить и как оцениваете результат. Помогу выбрать, что проверить в первую очередь.
-                </p>
-                <div class="cmd-actions">
-                    <a href="https://www.linkedin.com/in/paul-guliaev/" target="_blank" class="terminal-btn">
-                        Профиль LinkedIn
-                    </a>
-                    <a href="mailto:hello@gpaul.xyz" class="terminal-btn">
-                        Написать Павлу
-                    </a>
-                </div>
-                <div class="terminal-footer-line">
-                    <span>// ПАВЕЛ ГУЛЯЕВ</span>
-                </div>
-            </div>
-        </section>
-
-    </main>
-
-    <script type="module" src="/src/main.js"></script>
+    <a class="text-link" href="#contact" data-discuss="">Написать Павлу <svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg></a>
+  </header>
+  <main class="home">
+    <section class="wrap opening" aria-labelledby="promise">
+      <div class="pitch">
+        <div class="eyebrow"><span class="emblem" aria-hidden="true"></span>Консалтинг и внедрение</div>
+        <h1 id="promise">Архитектор<br>продуктов<br>и ИИ-систем</h1>
+        <p>Помогаю владельцам бизнеса решить, какой продукт запустить и где окупится внедрение ИИ. Сам собираю первую версию и проверяю её в работе вместе с командой.</p>
+        <div class="actions">
+          <a class="cta" href="#contact" data-discuss>Обсудить задачу <svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a class="text-link" href="#projects"><span><span class="watch">Смотреть </span>кейсы</span> <svg class="arrow down" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      </div>
+      <a class="spotlight" href="case-monoblend.html" aria-label="Как я разработал систему управления кофейней Monoblend с ИИ">
+        <img class="mono" src="/images/monoblend-espresso.webp" alt="" fetchpriority="high">
+        <div class="caption"><div><span>ИИ в работе кофейни</span><strong>Monoblend</strong></div><svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg></div>
+      </a>
+    </section>
+    <section class="wrap examples" id="projects" aria-labelledby="projects-title">
+      <div class="band">
+        <h2 id="projects-title"><span>01</span>Кейсы</h2>
+        <div class="categories" role="group" aria-label="Кейсы по направлению" hidden><button type="button" value="all" aria-label="Все, проектов — 8" aria-pressed="true" aria-controls="work">Все<sup>8</sup></button><button type="button" value="product" aria-label="Продукты, проектов — 3" aria-pressed="false" aria-controls="work">Продукты<sup>3</sup></button><button type="button" value="systems" aria-label="Данные и ИИ, проектов — 2" aria-pressed="false" aria-controls="work">Данные и ИИ<sup>2</sup></button><button type="button" value="growth" aria-label="Стратегия роста, проектов — 3" aria-pressed="false" aria-controls="work">Стратегия роста<sup>3</sup></button></div>
+        <span class="sr-only match-count" data-label="Показано проектов —" role="status"></span>
+      </div>
+      <div class="showcase" id="work">
+        <a class="case-tile bewell" data-category="product" href="case-bewell.html">
+          <div class="frame"><img class="mono" src="/images/bewell-watch.webp" srcset="/images/bewell-watch-small.webp 880w, /images/bewell-watch.webp 2000w" sizes="(max-width:720px) 92vw, 46vw" style="object-position:56% 49%" alt="" loading="lazy"></div>
+          <div class="company"><h3>BeWell Medical</h3><svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg></div>
+          <p class="impact">Портал для пациентов и партнёров</p>
+          <p class="method">Выстроил маркетинг с нуля и руководил разработкой портала. За полгода продажи BeWell выросли на 30%.</p>
+        </a>
+        <a class="case-tile monoblend" data-category="systems" href="case-monoblend.html">
+          <div class="frame"><img class="mono" src="/images/monoblend-cafe.webp" srcset="/images/monoblend-cafe-small.webp 880w, /images/monoblend-cafe.webp 2000w" sizes="(max-width:720px) 92vw, 46vw" style="object-position:50% 52%" alt="" loading="lazy"></div>
+          <div class="company"><h3>Monoblend</h3><svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg></div>
+          <p class="impact">Система управления кофейней с ИИ</p>
+          <p class="method">Сам разработал инструменты для всей команды. Руководитель задаёт вопросы о выручке, обжарщик ведёт журнал голосом.</p>
+        </a>
+        <a class="case-tile nycwc" data-category="product" href="case-nycwc.html">
+          <div class="frame"><img class="mono" src="/images/cruise.webp" srcset="/images/cruise-small.webp 820w, /images/cruise.webp 1600w" sizes="(max-width:720px) 92vw, 46vw" style="object-position:50% 64%" alt="" loading="lazy"></div>
+          <div class="company"><h3>NYC Water Cruises</h3><svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg></div>
+          <p class="impact">Два формата круиза для разной аудитории</p>
+          <p class="method">Разделил предложение для туристов и для тех, кто отмечает особое событие. Конверсия в бронь выросла с 0,8% до 3,5%.</p>
+        </a>
+        <a class="case-tile procter" data-category="growth" href="case-procter.html">
+          <div class="frame"><img class="mono" src="/images/pg-products.webp" srcset="/images/pg-products-small.webp 820w, /images/pg-products.webp 1920w" sizes="(max-width:720px) 92vw, 46vw" style="object-position:50% 50%" alt="" loading="lazy"></div>
+          <div class="company"><h3>P&amp;G / ALIDI</h3><svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg></div>
+          <p class="impact">Стратегия роста на маркетплейсах</p>
+          <p class="method">Пересмотрел ассортимент и распределение рекламного бюджета. За полгода выручка портфеля выросла на 40%.</p>
+        </a>
+        <a class="case-tile fmcg-mda" data-category="systems" href="case-fmcg-mda.html">
+          <div class="frame"><img class="mono" src="/images/mondelez-range.webp"  style="object-position:50% 68%" alt="" loading="lazy"></div>
+          <div class="company"><h3>Mondelēz</h3><svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg></div>
+          <p class="impact">Единый каталог для всех площадок</p>
+          <p class="method">Спроектировал модель товарных данных. Теперь команда обновляет каталог за несколько недель вместо трёх–шести месяцев.</p>
+        </a>
+        <a class="case-tile vivienne" data-category="growth" href="case-vivienne.html">
+          <div class="frame"><img class="mono" src="/images/cabaret.webp"  style="object-position:50% 53%" alt="" loading="lazy"></div>
+          <div class="company"><h3>Vivienne Sabó</h3><svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg></div>
+          <p class="impact">Ценовая стратегия в категории косметики</p>
+          <p class="method">Нашёл сегмент, где бренд мог расти без демпинга. Доля в выручке категории выросла с 16% до 21%.</p>
+        </a>
+        <a class="case-tile borges" data-category="growth" href="case-borges.html">
+          <div class="frame"><img class="mono" src="/images/borges-oil.webp" srcset="/images/borges-oil-small.webp 820w, /images/borges-oil.webp 1142w" sizes="(max-width:720px) 92vw, 46vw" style="object-position:50% 62%" alt="" loading="lazy"></div>
+          <div class="company"><h3>Borges</h3><svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg></div>
+          <p class="impact">Кулинарное шоу на маркетплейсе</p>
+          <p class="method">Мы дали зрителям возможность купить все ингредиенты блюда во время эфира. За четыре выпуска аудитория выросла со 150 до 3 500 человек.</p>
+        </a>
+        <a class="case-tile fragrance" data-category="product" href="case-fragrance.html">
+          <div class="frame"><img class="mono" src="/images/le-male.webp" srcset="/images/le-male-small.webp 820w, /images/le-male.webp 1700w" sizes="(max-width:720px) 92vw, 46vw" style="object-position:50% 47%" alt="" loading="lazy"></div>
+          <div class="company"><h3>PUIG</h3><svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg></div>
+          <p class="impact">Как выбрать аромат онлайн</p>
+          <p class="method">В Publicis руководил исследованием того, как люди выбирают парфюм и что заставляет их вернуться за вторым флаконом.</p>
+        </a>
+      </div>
+    </section>
+    <section id="services" class="dark services" aria-labelledby="service-title">
+      <div class="wrap">
+        <h2 id="service-title"><span>02</span>Как работаю</h2>
+        <div class="service-choice">
+          <div class="emblem" aria-hidden="true"></div>
+          <article>
+            <h3>Консультация</h3>
+            <p>Разберём, что мешает росту продукта. Посмотрим, как им пользуются клиенты, сколько стоит их привлечение и на чём компания зарабатывает.</p>
+            <p><strong>Вы получите план проверки гипотез.</strong> Определим, что изменить в первую очередь и по каким показателям оценить эффект.</p>
+            <a class="text-link" href="#contact" data-discuss="Консультация">Обсудить консультацию <svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg></a>
+          </article>
+          <article>
+            <h3>Внедрение</h3>
+            <p>Спроектирую и запущу цифровой продукт. Например, ИИ-помощника, который по переписке и записям встреч находит, о чём договорилась команда, и даёт ссылки на источники.</p>
+            <p><strong>Ваша команда получит работающий сервис.</strong> Вместе оценим точность ответов и определим, где нужен контроль человека.</p>
+            <a class="text-link" href="#contact" data-discuss="Внедрение">Обсудить внедрение <svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg></a>
+          </article>
+        </div>
+        <div class="tools"><a class="text-link" href="ai-consulting.html#calculator">Калькулятор окупаемости ИИ <svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg></a><a class="text-link" href="configurator.html">Симулятор бизнес-решений <svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg></a></div>
+      </div>
+    </section>
+    <section class="wrap profile" id="about" aria-labelledby="about-title">
+      <h2 id="about-title"><span>03</span>Обо мне</h2>
+      <div class="bio" id="experience">
+        <figure><img src="/images/monoblend-chelsea.webp" loading="lazy" alt="Фасад кофейни Monoblend в Нью-Йорке"><figcaption>Monoblend, Челси, Нью-Йорк</figcaption></figure>
+        <div>
+          <h3>Павел Гуляев</h3>
+          <p>Я пришёл в разработку из маркетинга. В Publicis Groupe и ALIDI создавал команды электронной коммерции. В BeWell отвечал за рост бизнеса и руководил запуском портала для пациентов и партнёров.</p>
+          <p>Сейчас в Нью-Йорке развиваю Monoblend. Ещё до открытия кофейни начал писать для неё собственную систему управления. Теперь сам каждый день ею пользуюсь.</p>
+          <p>В интервью New to The Street на Bloomberg Television мы показали, как применяем ИИ в кофейне.</p>
+          <div class="links">
+            <a class="text-link" href="https://www.youtube.com/watch?v=xH-uBC7bUCY">Смотреть интервью <svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a class="text-link" href="https://newtothestreet.com/video/syncmeon-and-monoblend-how-ai-is-transforming-coffee-shop-operations-in-new-york-city/">Читать статью <svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a class="text-link" href="experience.html">Опыт работы <svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer id="contact">
+    <div class="wrap">
+      <div class="invitation">
+        <div><h2>Обсудим вашу задачу?</h2><p>Расскажите, чем занимаетесь и что хотите изменить.</p></div>
+        <div class="emblem" aria-hidden="true"></div>
+      </div>
+      <a class="address" href="mailto:hello@gpaul.xyz">hello@gpaul.xyz <svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg></a>
+      <div class="credits"><span>Павел Гуляев</span><a href="https://www.linkedin.com/in/paul-guliaev/">LinkedIn ↗</a><a href="cases.html">Все кейсы</a><a href="#top">Наверх ↑</a></div>
+    </div>
+  </footer>
+  <dialog aria-labelledby="dialog-title" data-subject="Консультация и внедрение">
+    <button class="close" type="button" aria-label="Закрыть"><svg viewBox="0 0 24 24" class="arrow" aria-hidden="true"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+    <h2 id="dialog-title">Обсудить задачу</h2>
+    <p>Чем занимается ваша компания? Что вы хотите изменить? Напишите пару предложений, чтобы я мог подготовиться к разговору.</p>
+    <a class="cta" id="mail" href="mailto:hello@gpaul.xyz">Написать Павлу <svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg></a>
+    <div class="links">
+      <span class="mail">hello@gpaul.xyz</span>
+      <button class="copy" type="button" aria-live="polite" data-copied="Адрес скопирован" data-fallback="Скопируйте выделенный адрес">Скопировать адрес</button>
+    </div>
+  </dialog>
+<script type="module" src="/src/site.js"></script>
 
 </body>
-
 </html>

@@ -1,6 +1,3 @@
-import { LanguageSwitch } from './js/modules/LanguageSwitch';
-
-new LanguageSwitch();
 const ru = document.documentElement.lang === 'ru';
 const inputs = [...document.querySelectorAll('.estimator input')];
 const output = document.querySelector('.estimator output');

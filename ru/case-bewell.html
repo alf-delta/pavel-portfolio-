@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" type="image/png" href="/favicon.png">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 
     <!-- Title: Оптимизирован под запросы "Стратегия MedTech", "Масштабирование стартапа" -->
     <title>Портал BeWell Medical для пациентов и партнёров | Павел Гуляев</title>
@@ -23,14 +23,14 @@
     <meta property="og:locale:alternate" content="en_US">
     <meta property="article:published_time" content="2024-01-15">
     <meta property="article:modified_time" content="2026-12-20">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,600;1,600&display=swap"
-        rel="stylesheet">
-
-    <!-- GEO / AI Schema: РАСШИРЕННАЯ -->
+    <meta property="og:image" content="https://www.gpaul.xyz/images/bewell-watch.webp">
+    <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;550;600;650&amp;display=swap">
+  <link rel="stylesheet" href="/src/system.css">
+  <link rel="stylesheet" href="/src/cases.css">
+  <link rel="stylesheet" href="/src/reading.css">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -83,7 +83,8 @@
           "dateModified": "2026-12-20",
           "translationOfWork": {
             "@id": "https://www.gpaul.xyz/case-bewell.html#article"
-          }
+          },
+          "image": "https://www.gpaul.xyz/images/bewell-watch.webp"
         },
         {
           "@type": "BreadcrumbList",
@@ -132,341 +133,6 @@
       ]
     }
     </script>
-
-    <style>
-        .article-wrapper {
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 120px 20px 100px 20px;
-            position: relative;
-            z-index: 2;
-        }
-
-        .article-header {
-            margin-bottom: 80px;
-            border-bottom: 1px solid var(--border-color);
-            padding-bottom: 40px;
-        }
-
-        .article-meta {
-            display: flex;
-            gap: 20px;
-            font-family: var(--font-mono);
-            font-size: 10px;
-            color: var(--accent-green);
-            text-transform: uppercase;
-            letter-spacing: 0.1em;
-            margin-bottom: 20px;
-        }
-
-        h1.article-title {
-            font-family: 'Inter', sans-serif;
-            font-size: clamp(2.5rem, 5vw, 4rem);
-            font-weight: 700;
-            letter-spacing: -0.03em;
-            line-height: 1.1;
-            color: var(--text-main);
-            margin-bottom: 30px;
-        }
-
-        .article-lead {
-            font-size: 1.2rem;
-            line-height: 1.6;
-            color: var(--text-muted);
-            font-weight: 400;
-            max-width: 90%;
-        }
-
-        .chapter {
-            margin-bottom: 100px;
-            position: relative;
-            scroll-margin-top: 20vh;
-        }
-
-        .chapter-marker {
-            font-family: var(--font-mono);
-            font-size: 10px;
-            color: var(--text-dim);
-            text-transform: uppercase;
-            letter-spacing: 0.1em;
-            margin-bottom: 20px;
-            display: block;
-            border-left: 2px solid var(--accent-purple);
-            padding-left: 10px;
-        }
-
-        .chapter h2 {
-            font-size: 2rem;
-            color: var(--text-main);
-            margin-bottom: 30px;
-            font-weight: 600;
-        }
-
-        .text-block {
-            font-family: 'Inter', sans-serif;
-            font-size: 1.05rem;
-            line-height: 1.7;
-            color: #d1d5db;
-            margin-bottom: 30px;
-        }
-
-        .highlight-quote {
-            border-left: 2px solid var(--accent-green);
-            padding-left: 30px;
-            margin: 40px 0;
-            font-family: 'Playfair Display', serif;
-            font-size: 1.5rem;
-            font-style: italic;
-            color: #fff;
-            line-height: 1.4;
-        }
-
-        .stat-panel {
-            background: rgba(30, 41, 59, 0.4);
-            border: 1px solid rgba(148, 163, 184, 0.2);
-            border-radius: 12px;
-            padding: 30px;
-            margin: 40px 0;
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-            gap: 20px;
-        }
-
-        .stat-box .val {
-            font-family: var(--font-mono);
-            font-size: 2rem;
-            font-weight: 700;
-            color: var(--accent-green);
-        }
-
-        .stat-box .lbl {
-            font-family: var(--font-mono);
-            font-size: 10px;
-            color: var(--text-dim);
-            text-transform: uppercase;
-            margin-top: 5px;
-        }
-
-        .diagram-container {
-            margin: 40px 0;
-            padding: 24px;
-            border-radius: 16px;
-            border: 1px solid rgba(148, 163, 184, 0.25);
-            background: radial-gradient(circle at top left, rgba(56, 189, 248, 0.12), rgba(15, 23, 42, 0.9));
-        }
-
-        .diagram-label {
-            font-family: var(--font-mono);
-            font-size: 10px;
-            color: var(--text-dim);
-            text-transform: uppercase;
-            letter-spacing: 0.12em;
-            display: block;
-            margin-bottom: 16px;
-        }
-
-        /* Stack visual styles */
-        .stack-visual {
-            display: flex;
-            flex-direction: column;
-            gap: 8px;
-            max-width: 400px;
-            margin: 0 auto;
-        }
-
-        .stack-layer {
-            border: 1px solid rgba(148, 163, 184, 0.4);
-            background: rgba(15, 23, 42, 0.8);
-            border-radius: 8px;
-            padding: 16px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .layer-name {
-            font-family: var(--font-mono);
-            font-size: 11px;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            color: #fff;
-        }
-
-        .layer-val {
-            font-size: 10px;
-            color: var(--accent-green);
-            font-family: var(--font-mono);
-            opacity: 0.9;
-        }
-
-        .stack-arrow {
-            height: 12px;
-            width: 2px;
-            background: rgba(148, 163, 184, 0.3);
-            margin: 0 auto;
-        }
-
-        /* Flow visual styles */
-        .flow-visual {
-            display: flex;
-            gap: 10px;
-            align-items: center;
-            justify-content: center;
-            flex-wrap: wrap;
-        }
-
-        .flow-node {
-            border: 1px dashed rgba(148, 163, 184, 0.5);
-            padding: 10px 14px;
-            border-radius: 8px;
-            font-family: var(--font-mono);
-            font-size: 10px;
-            color: var(--text-dim);
-            text-transform: uppercase;
-        }
-
-        .flow-connector {
-            width: 20px;
-            height: 1px;
-            background: var(--accent-purple);
-        }
-
-        /* Summary Matrix styles */
-        .summary-section {
-            margin-top: 60px;
-        }
-
-        .summary-header,
-        .result-header {
-            display: flex;
-            justify-content: space-between;
-            font-family: var(--font-mono);
-            font-size: 10px;
-            color: var(--text-dim);
-            text-transform: uppercase;
-            letter-spacing: 0.12em;
-            margin-bottom: 20px;
-        }
-
-        .summary-matrix,
-        .results-matrix {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 20px;
-            margin-bottom: 40px;
-        }
-
-        .matrix-item,
-        .result-item {
-            border-radius: 12px;
-            border: 1px solid rgba(148, 163, 184, 0.2);
-            background: rgba(15, 23, 42, 0.7);
-            padding: 20px;
-        }
-
-        .matrix-head,
-        .result-cat {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            font-family: var(--font-mono);
-            font-size: 11px;
-            text-transform: uppercase;
-            letter-spacing: 0.08em;
-            margin-bottom: 10px;
-            color: var(--text-dim);
-        }
-
-        .matrix-title {
-            color: var(--text-main);
-        }
-
-        .matrix-status {
-            font-size: 10px;
-            color: var(--accent-green);
-        }
-
-        .matrix-desc,
-        .result-context {
-            font-family: 'Inter', sans-serif;
-            font-size: 0.9rem;
-            color: #e5e7eb;
-            line-height: 1.6;
-        }
-
-        .result-val {
-            font-family: var(--font-mono);
-            font-size: 1.6rem;
-            color: var(--accent-green);
-        }
-
-        .result-lbl {
-            font-family: var(--font-mono);
-            font-size: 10px;
-            text-transform: uppercase;
-            letter-spacing: 0.1em;
-            color: var(--text-dim);
-            margin-bottom: 6px;
-        }
-
-        .trend-up {
-            font-size: 0.9rem;
-            margin-left: 4px;
-        }
-
-        .trend-stable {
-            font-size: 0.9rem;
-            margin-left: 4px;
-        }
-
-        .trend-down {
-            font-size: 0.9rem;
-            margin-left: 4px;
-            color: #f87171;
-        }
-
-        .back-nav {
-            position: fixed;
-            top: 50%;
-            left: 40px;
-            transform: translateY(-50%);
-            display: flex;
-            flex-direction: column;
-            gap: 15px;
-            z-index: 20;
-        }
-
-        .nav-dot {
-            width: 8px;
-            height: 8px;
-            background: rgba(255, 255, 255, 0.2);
-            border-radius: 50%;
-            cursor: pointer;
-            transition: 0.3s;
-            border: 1px solid transparent;
-        }
-
-        .nav-dot:hover {
-            background: rgba(255, 255, 255, 0.5);
-        }
-
-        .nav-dot.active {
-            background: var(--accent-purple);
-            box-shadow: 0 0 10px var(--accent-purple);
-            transform: scale(1.2);
-        }
-
-        @media (max-width: 1024px) {
-            .back-nav {
-                display: none;
-            }
-
-            .article-wrapper {
-                padding-top: 100px;
-            }
-        }
-    </style>
-
     <script type="text/javascript">
         (function (c, l, a, r, i, t, y) {
             c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments) };
@@ -475,78 +141,77 @@
         })(window, document, "clarity", "script", "ugyxhfwceb");
     </script>
 </head>
-
-<body>
-
-    <div class="bg-wrapper">
-        <canvas id="webgl"></canvas>
-        <div class="glass-overlay"></div>
-    </div>
-
-    <nav class="ui-layer">
-        <div class="lang-switch"><a class="lang-opt" href="../case-bewell.html" lang="en" hreflang="en">EN</a><span class="lang-opt active" aria-current="true">RU</span></div>
-
-        <div class="ui-corner top-center">
-            <a href="./" style="text-decoration: none;">
-                <div class="logo-badge-lg">
-                    <span class="status-dot"></span>
-                    PAVEL GULIAEV
-                </div>
-            </a>
-        </div>
-
-        <div class="ui-corner bottom-center">
-            <div class="nav-group">
-                <a href="./" class="nav-item" aria-label="Главная">
-                    <svg class="home-icon-svg" viewBox="0 0 24 24">
-                        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
-                        <polyline points="9 22 9 12 15 12 15 22"></polyline>
-                    </svg>
-                </a>
-                <a href="cases.html" class="nav-item item-cases">Кейсы</a>
-                <a href="experience.html" class="nav-item item-exp">Опыт</a>
-                <a href="configurator.html" class="nav-item item-config">Логика</a>
-            </div>
-        </div>
-
-        <div class="ui-corner top-right">
-            <a href="experience.html" class="nav-item"
-                style="color: var(--text-dim); text-transform: uppercase; text-decoration: none;">[ ЗАКРЫТЬ ЛОГ ]</a>
-        </div>
-
+<body id="top">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M2 12H21M13 4l8 8-8 8"/></symbol>
+  </svg>
+  <header class="wrap">
+    <a class="brand" href="./" aria-label="Павел Гуляев, на главную">
+      <img src="/mark.svg" alt="" width="57" height="29"><span>Павел Гуляев</span>
+    </a>
+    <nav aria-label="Разделы">
+      <a href="cases.html">Кейсы</a>
+      <a href="./#services">Как работаю</a>
+      <a href="./#about">Обо мне</a>
+      <div class="language" role="group" aria-label="Язык"><span aria-current="true" lang="ru" aria-label="Русский">RU</span><a href="../case-bewell.html" lang="en" hreflang="en" aria-label="English">EN</a></div>
     </nav>
-
-    <!-- Side Navigation Indicators -->
-    <div class="back-nav">
-        <div class="nav-dot active" data-target="intro"></div>
-        <div class="nav-dot" data-target="ch1"></div>
-        <div class="nav-dot" data-target="ch2"></div>
-        <div class="nav-dot" data-target="ch3"></div>
-        <div class="nav-dot" data-target="ch4"></div>
-        <div class="nav-dot" data-target="ch5"></div>
-        <div class="nav-dot" data-target="summary"></div>
+    <a class="text-link" href="#contact" data-discuss="Продукт и стратегия роста">Написать Павлу <svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg></a>
+  </header>
+  <main class="study bewell">
+      <div class="cover" id="intro">
+        <img class="mono" src="/images/bewell-watch.webp" srcset="/images/bewell-watch-small.webp 880w, /images/bewell-watch.webp 2000w" sizes="100vw" style="object-position:56% 49%" alt="Крупный план часов BeWell на запястье" fetchpriority="high">
+        <div class="wrap">
+          <div class="folio"><a href="cases.html">Проект 02 / 08</a><span>Медицинские устройства · США</span></div>
+          <h1>BeWell Medical</h1><a href="#brief" class="jump" aria-label="К задаче"><svg class="arrow down" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      </div>
+      <article id="brief" class="wrap">
+        <div class="lead">
+          <div class="outcome"><strong>+30%</strong><span>рост продаж BeWell за полгода</span></div>
+          <div><h2>Как мы запустили портал для пациентов и партнёров</h2><p>BeWell выпускает устройства для экстренного вызова помощи. Пожилые люди могут подключиться к сервису напрямую или через страховую компанию. Я отвечал за развитие обоих направлений и за разработку портала, которым могли бы пользоваться и семьи, и партнёры.</p></div>
+        </div>
+        <figure class="devices">
+    <div><img src="/images/bewell-base.webp" alt="" loading="lazy">
+      <span><small>01</small> Домашняя станция</span></div><div><img src="/images/bewell-pendant.webp" alt="" loading="lazy">
+      <span><small>02</small> Кулон с кнопкой SOS</span></div><div><img src="/images/bewell-wrist.webp" alt="" loading="lazy">
+      <span><small>03</small> Часы</span></div>
+  </figure>
+        <div class="interventions">
+          <h2>Что изменили</h2>
+          <div><h3><span>01</span>Продукт</h3><p>Я определил, какие задачи пациент и партнёр должны решать в личном кабинете. Сформулировал требования и руководил командой разработки до запуска первой версии. Мы связали портал с данными об устройствах через API.</p></div><div><h3><span>02</span>Стратегия роста</h3><p>С нуля выстроил маркетинг BeWell. Параллельно с работой через страховые компании и центры для пожилых людей мы открыли прямые продажи на сайте, упростили оформление заказа и настроили письма для разных групп клиентов.</p></div>
+        </div>
+      </article>
+      <section class="dark insight" id="result">
+        <figure class="wrap">
+          <h2>Результаты BeWell за полгода</h2>
+          <div class="balance">
+      <div class="balance-line">
+        <span>Продажи</span><strong>+30%</strong>
+        <div class="balance-track" aria-hidden="true"><i style="left:33.333333333333336%;width:50%"></i></div>
+      </div><div class="balance-line">
+        <span>Окупаемость вложений (ROI)</span><strong>+40%</strong>
+        <div class="balance-track" aria-hidden="true"><i style="left:33.333333333333336%;width:66.66666666666667%"></i></div>
+      </div><div class="balance-line">
+        <span>Отказы при оформлении</span><strong>−15%</strong>
+        <div class="balance-track" aria-hidden="true"><i style="left:8.333333333333334%;width:25%"></i></div>
+      </div>
+      <div class="balance-scale" aria-hidden="true"><span>−20%</span><span>0</span><span>+20%</span><span>+40%</span></div>
     </div>
+          <figcaption><span>Отчёты BeWell за III–IV кварталы</span><p>За этот период мы запустили несколько инициатив. График показывает общий результат изменений в продукте и маркетинге.</p></figcaption>
+        </figure>
+      </section>
+      <div class="wrap">
+        <div class="diptych"><img loading="lazy" src="/images/bewell-outdoors.webp" alt="Часы и кулон BeWell на прогулке у воды"><img loading="lazy" src="/images/bewell-home.webp" alt="Домашняя станция BeWell в гостиной"></div>
 
-    <main id="smooth-wrapper">
-        <div class="article-wrapper">
-
-            <header class="article-header" id="intro">
-                <div class="article-meta">
-                    <span>CASE STUDY</span>
-                    <span>//</span>
-                    <span>MEDTECH / STRATEGY</span>
-                    <span>//</span>
-                    <span>2024</span>
-                </div>
-                <h1 class="article-title">Портал BeWell Medical для пациентов и партнёров</h1>
-                <p class="article-lead">
+        <details class="long-read" id="full">
+          <summary>Полная версия кейса<span aria-hidden="true"></span></summary>
+          <article class="manuscript">
+            <h2>Портал BeWell Medical для пациентов и партнёров</h2>
+            <p class="article-lead">
                     Как мы превратили хардверный стартап в экосистему, починив маршрут, а не двигатель.
                     История про «Вакуум», вечные билборды и трансформацию из продавца гаджетов в провайдера
                     инфраструктуры безопасности.
                 </p>
-            </header>
-
-            <article>
                 <p class="text-block">Я отвечал за развитие BeWell и руководил командой разработки портала для пациентов и партнёров. Сформулировал требования и довёл проект до запуска первой версии. За полгода работы над продуктом и маркетингом продажи BeWell выросли на 30%.</p>
                 <div class="chapter" id="ch1">
                     <span class="chapter-marker">01 // СУТЬ</span>
@@ -563,8 +228,7 @@
                     <div class="diagram-container">
                         <span class="diagram-label">FIG 1.0 // АРХИТЕКТУРА ЦЕННОСТИ</span>
                         <div class="stack-visual">
-                            <div class="stack-layer"
-                                style="border-color: var(--accent-purple); background: rgba(168,85,247,0.05);">
+                            <div class="stack-layer">
                                 <span class="layer-name">ПОРТАЛ (ЭКОСИСТЕМА)</span>
                                 <span class="layer-val">Маржинальность / B2B</span>
                             </div>
@@ -574,7 +238,7 @@
                                 <span class="layer-val">Рекуррентная выручка</span>
                             </div>
                             <div class="stack-arrow"></div>
-                            <div class="stack-layer" style="opacity: 0.7;">
+                            <div class="stack-layer">
                                 <span class="layer-name">ЖЕЛЕЗО (ТОЧКА ВХОДА)</span>
                                 <span class="layer-val">База / Commodity</span>
                             </div>
@@ -586,7 +250,6 @@
                         Мы построили <strong>«Центр Управления»</strong> для семей, соцслужб и клиник.
                     </p>
                 </div>
-
                 <div class="chapter" id="ch2">
                     <span class="chapter-marker">02 // ВАКУУМ</span>
                     <h2>Пустая Стройплощадка</h2>
@@ -606,7 +269,6 @@
                         амбиций. Это не драма, это просто факт: если не спроектировать систему, ее не будет.
                     </p>
                 </div>
-
                 <div class="chapter" id="ch3">
                     <span class="chapter-marker">03 // АРХИТЕКТУРА</span>
                     <h2>Чиним Маршрут, А Не Двигатель</h2>
@@ -621,18 +283,15 @@
                     </p>
                     <div class="diagram-container">
                         <span class="diagram-label">FIG 2.0 // РЕМОНТ "СЛОМАННОГО МАРШРУТА"</span>
-                        <div style="margin-bottom: 15px; font-size: 11px; color: #64748b;"><strong
-                                style="color: #ef4444;">БЫЛО:</strong> Трафик → Лендинг → <span
-                                style="text-decoration: line-through;">Черная Дыра</span></div>
+                        <div><strong>БЫЛО:</strong> Трафик → Лендинг → <span>Черная Дыра</span></div>
                         <div class="flow-visual">
                             <div class="flow-node">ДАННЫЕ R&D</div>
                             <div class="flow-connector"></div>
-                            <div class="flow-node" style="border-color: #fff; color: #fff;">СКВОЗНАЯ АНАЛИТИКА</div>
+                            <div class="flow-node">СКВОЗНАЯ АНАЛИТИКА</div>
                             <div class="flow-connector"></div>
                             <div class="flow-node">ДЕЙСТВИЕ В CRM</div>
                         </div>
-                        <div style="margin-top: 15px; font-size: 11px; color: #64748b; text-align: right;"><strong
-                                style="color: var(--accent-green);">СТАЛО:</strong> Бесшовный цикл данных</div>
+                        <div><strong>СТАЛО:</strong> Бесшовный цикл данных</div>
                     </div>
                     <p class="text-block">
                         Я подключил поток данных R&D напрямую в CRM. Синхронизировал подрядчиков, чтобы они не просто
@@ -651,7 +310,6 @@
                         </div>
                     </div>
                 </div>
-
                 <div class="chapter" id="ch4">
                     <span class="chapter-marker">04 // ФИЗИЧЕСКИЙ ИНТЕРФЕЙС</span>
                     <h2>Вечный Билборд</h2>
@@ -666,7 +324,6 @@
                         там, где проблема ощущается острее всего.
                     </p>
                 </div>
-
                 <div class="chapter" id="ch5">
                     <span class="chapter-marker">05 // МАСШТАБ</span>
                     <h2>От Гаджета к Инфраструктуре</h2>
@@ -685,7 +342,6 @@
                         лежит настоящий масштаб.
                     </p>
                 </div>
-
                 <div class="summary-section" id="summary">
                     <div class="summary-header"><span>// ФИНАЛЬНЫЙ ЛОГ ИСПОЛНЕНИЯ</span><span>СТАТУС: ВСЕ СИСТЕМЫ В
                             НОРМЕ</span></div>
@@ -738,7 +394,7 @@
                                 <div class="result-context">Драйверы: автоматизация email-потоков и сегментированная
                                     логика удержания.</div>
                             </div>
-                            <div style="margin-top: 20px;">
+                            <div>
                                 <div class="result-val">+40% <span class="trend-up">▲</span></div>
                                 <div class="result-lbl">ROI Эффективность</div>
                                 <div class="result-context">Отсекли пустые траты на широкий таргетинг.</div>
@@ -751,7 +407,7 @@
                                 <div class="result-lbl">Tier-1 Публикации</div>
                                 <div class="result-context">Получили охваты в ключевых медицинских и тех-медиа.</div>
                             </div>
-                            <div style="margin-top: 20px;">
+                            <div>
                                 <div class="result-val">3M+ <span class="trend-up">▲</span></div>
                                 <div class="result-lbl">Месячный Охват</div>
                                 <div class="result-context">Кумулятивный эффект от статей, ивентов и киосков.</div>
@@ -765,7 +421,7 @@
                                 <div class="result-context">Вышли из зоны «невидимки» в топ-3 по запросам с высоким
                                     намерением.</div>
                             </div>
-                            <div style="margin-top: 20px;">
+                            <div>
                                 <div class="result-val">-15% <span class="trend-up">▼</span></div>
                                 <div class="result-lbl">Отвалы в Чекауте</div>
                                 <div class="result-context">UX-оптимизация флоу корзины и оформления.</div>
@@ -773,26 +429,42 @@
                         </div>
                     </div>
                 </div>
-            </article>
-
-            <div class="case-resources">
-                <p>Автор <a href="experience.html">Павел Гуляев</a> · <a href="cases.html">Все кейсы</a></p>
-                <a href="case-monoblend.html">Как работает ИИ в кофейне Monoblend в Нью-Йорке ↗</a>
-                <a href="ai-consulting.html">Как запустить ИИ-пилот и оценить окупаемость ↗</a>
-            </div>
-
-            <div class="article-header"
-                style="border-top: 1px solid var(--border-color); border-bottom: none; padding-top: 40px; margin-top: 80px;">
-                <a href="experience.html" class="btn-glitch"
-                    style="text-decoration: none; display: inline-flex; align-items: center; gap: 10px; border: 1px solid var(--border-color); padding: 15px 30px; border-radius: 8px; color: var(--text-main); font-family: var(--font-mono); font-size: 12px; text-transform: uppercase;">
-                    ← Вернуться к Логам Опыта
-                </a>
-            </div>
-
+          </article>
+        </details>
+        <div class="tools">
+          <a class="text-link" href="case-monoblend.html">Как работает ИИ в кофейне Monoblend в Нью-Йорке <svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a class="text-link" href="ai-consulting.html">Оценить ИИ-пилот <svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg></a>
         </div>
+        <div class="references">
+          <a class="text-link" href="experience.html">Автор — Павел Гуляев <svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg></a>
+          <span>Съёмка BeWell Medical</span>
+        </div>
+      </div>
     </main>
+  <footer id="contact">
+      <div class="wrap">
+        <div class="farewell">
+          <span class="emblem" aria-hidden="true"></span>
+          <p>Что ваши клиенты и партнёры могли бы делать в личном кабинете?</p>
+          <a class="cta" href="mailto:hello@gpaul.xyz" data-discuss="Продукт и стратегия роста">Обсудить задачу <svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+        <div class="credits">
+          <a href="./">Павел Гуляев</a><a href="mailto:hello@gpaul.xyz">hello@gpaul.xyz</a>
+          <a class="text-link" href="case-procter.html">Далее · P&amp;G / ALIDI <svg class="arrow " aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      </div>
+    </footer>
+    <dialog aria-labelledby="dialog-title" data-subject="Консультация и внедрение">
+    <button class="close" type="button" aria-label="Закрыть"><svg viewBox="0 0 24 24" class="arrow" aria-hidden="true"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+    <h2 id="dialog-title">Обсудить задачу</h2>
+    <p>Чем занимается ваша компания? Что вы хотите изменить? Напишите пару предложений, чтобы я мог подготовиться к разговору.</p>
+    <a class="cta" id="mail" href="mailto:hello@gpaul.xyz">Написать Павлу <svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg></a>
+    <div class="links">
+      <span class="mail">hello@gpaul.xyz</span>
+      <button class="copy" type="button" aria-live="polite" data-copied="Адрес скопирован" data-fallback="Скопируйте выделенный адрес">Скопировать адрес</button>
+    </div>
+  </dialog>
+<script type="module" src="/src/site.js"></script>
 
-    <script type="module" src="/src/main.js"></script>
 </body>
-
 </html>

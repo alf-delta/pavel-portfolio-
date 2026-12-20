@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" type="image/png" href="/favicon.png">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
     <title>Product information management at Mondelēz | Pavel Guliaev</title>
     <link rel="canonical" href="https://www.gpaul.xyz/case-fmcg-mda.html">
     <link rel="alternate" hreflang="en" href="https://www.gpaul.xyz/case-fmcg-mda.html">
@@ -21,14 +21,14 @@
     <meta property="og:locale:alternate" content="ru_RU">
     <meta property="article:published_time" content="2024-02-20">
     <meta property="article:modified_time" content="2026-12-20">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,600;1,600&display=swap"
-        rel="stylesheet">
-
-    <!-- GEO / AI Schema -->
+    <meta property="og:image" content="https://www.gpaul.xyz/images/mondelez-range.webp">
+    <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;550;600;650&amp;display=swap">
+  <link rel="stylesheet" href="/src/system.css">
+  <link rel="stylesheet" href="/src/cases.css">
+  <link rel="stylesheet" href="/src/reading.css">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -85,7 +85,8 @@
           "dateModified": "2026-12-20",
           "workTranslation": {
             "@id": "https://www.gpaul.xyz/ru/case-fmcg-mda.html#article"
-          }
+          },
+          "image": "https://www.gpaul.xyz/images/mondelez-range.webp"
         },
         {
           "@type": "BreadcrumbList",
@@ -134,506 +135,6 @@
       ]
     }
     </script>
-
-    <style>
-        /* УДАЛЕН КОНФЛИКТНЫЙ БЛОК body/html overflow */
-
-        .nda-badge {
-            display: inline-block;
-            background: rgba(248, 113, 113, 0.1);
-            border: 1px solid rgba(248, 113, 113, 0.4);
-            color: #f87171;
-            padding: 2px 8px;
-            border-radius: 4px;
-            font-size: 10px;
-            letter-spacing: 0.1em;
-            margin-left: 10px;
-        }
-
-        .article-wrapper {
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 120px 20px 100px 20px;
-            position: relative;
-            z-index: 2;
-        }
-
-        .article-header {
-            margin-bottom: 80px;
-            border-bottom: 1px solid var(--border-color);
-            padding-bottom: 40px;
-        }
-
-        .article-meta {
-            display: flex;
-            gap: 20px;
-            font-family: var(--font-mono);
-            font-size: 10px;
-            color: var(--accent-green);
-            text-transform: uppercase;
-            letter-spacing: 0.1em;
-            margin-bottom: 20px;
-        }
-
-        h1.article-title {
-            font-family: 'Inter', sans-serif;
-            font-size: clamp(2.5rem, 5vw, 4rem);
-            font-weight: 700;
-            letter-spacing: -0.03em;
-            line-height: 1.1;
-            color: var(--text-main);
-            margin-bottom: 30px;
-        }
-
-        .article-lead {
-            font-size: 1.2rem;
-            line-height: 1.6;
-            color: var(--text-muted);
-            font-weight: 400;
-            max-width: 90%;
-        }
-
-        .chapter {
-            margin-bottom: 100px;
-            position: relative;
-            scroll-margin-top: 20vh;
-        }
-
-        .chapter-marker {
-            font-family: var(--font-mono);
-            font-size: 10px;
-            color: var(--text-dim);
-            text-transform: uppercase;
-            letter-spacing: 0.1em;
-            margin-bottom: 20px;
-            display: block;
-            border-left: 2px solid var(--accent-purple);
-            padding-left: 10px;
-        }
-
-        .chapter h2 {
-            font-size: 2rem;
-            color: var(--text-main);
-            margin-bottom: 30px;
-            font-weight: 600;
-        }
-
-        .text-block {
-            font-family: 'Inter', sans-serif;
-            font-size: 1.05rem;
-            line-height: 1.7;
-            color: #d1d5db;
-            margin-bottom: 30px;
-        }
-
-        .highlight-quote {
-            border-left: 2px solid var(--accent-green);
-            padding-left: 30px;
-            margin: 40px 0;
-            font-family: 'Playfair Display', serif;
-            font-size: 1.5rem;
-            font-style: italic;
-            color: #fff;
-            line-height: 1.4;
-        }
-
-        .diagram-container {
-            margin: 40px 0;
-            padding: 24px;
-            border-radius: 16px;
-            border: 1px solid rgba(148, 163, 184, 0.25);
-            background: radial-gradient(circle at top left,
-                    rgba(59, 130, 246, 0.16),
-                    rgba(15, 23, 42, 0.96));
-        }
-
-        .diagram-label {
-            font-family: var(--font-mono);
-            font-size: 10px;
-            color: var(--text-dim);
-            text-transform: uppercase;
-            letter-spacing: 0.12em;
-            display: block;
-            margin-bottom: 16px;
-        }
-
-        /* Infographic 1: Latency Map (Before/After) */
-        .latency-grid {
-            display: grid;
-            grid-template-columns: repeat(2, minmax(0, 1fr));
-            gap: 18px;
-        }
-
-        .latency-card {
-            border-radius: 14px;
-            border: 1px solid rgba(148, 163, 184, 0.6);
-            background: rgba(15, 23, 42, 0.96);
-            padding: 18px;
-            font-size: 0.94rem;
-            color: #e5e7eb;
-        }
-
-        .latency-title {
-            font-family: var(--font-mono);
-            font-size: 11px;
-            text-transform: uppercase;
-            letter-spacing: 0.12em;
-            margin-bottom: 10px;
-            color: var(--text-dim);
-        }
-
-        .latency-badge {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            font-family: var(--font-mono);
-            font-size: 10px;
-            text-transform: uppercase;
-            letter-spacing: 0.12em;
-            padding: 4px 10px;
-            border-radius: 999px;
-            border: 1px solid rgba(148, 163, 184, 0.7);
-            margin-bottom: 12px;
-        }
-
-        .latency-badge span.dot {
-            width: 6px;
-            height: 6px;
-            border-radius: 999px;
-            background: rgba(248, 113, 113, 1);
-        }
-
-        .latency-badge.good span.dot {
-            background: rgba(52, 211, 153, 1);
-        }
-
-        .latency-row {
-            display: flex;
-            justify-content: space-between;
-            align-items: baseline;
-            margin-bottom: 6px;
-        }
-
-        .latency-node {
-            font-family: var(--font-mono);
-            font-size: 10px;
-            text-transform: uppercase;
-            letter-spacing: 0.12em;
-            color: var(--text-dim);
-        }
-
-        .latency-time {
-            font-family: var(--font-mono);
-            font-size: 1.3rem;
-            color: var(--accent-green);
-        }
-
-        .latency-note {
-            margin-top: 10px;
-            font-size: 0.85rem;
-            line-height: 1.6;
-        }
-
-        /* Infographic 2: Data Spine */
-        .spine-layout {
-            display: grid;
-            grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.1fr);
-            gap: 22px;
-            align-items: center;
-        }
-
-        .spine-rail {
-            position: relative;
-            border-radius: 16px;
-            border: 1px solid rgba(148, 163, 184, 0.7);
-            background: rgba(15, 23, 42, 0.98);
-            padding: 18px 18px 20px;
-        }
-
-        .spine-axis {
-            position: relative;
-            margin: 12px 0 16px;
-            padding-left: 80px;
-        }
-
-        .spine-line {
-            position: absolute;
-            left: 40px;
-            top: 0;
-            bottom: 0;
-            width: 2px;
-            border-radius: 999px;
-            background: linear-gradient(to bottom,
-                    rgba(56, 189, 248, 0.9),
-                    rgba(52, 211, 153, 0.9));
-        }
-
-        .spine-node {
-            position: relative;
-            margin-bottom: 16px;
-            padding-left: 24px;
-        }
-
-        .spine-node:last-child {
-            margin-bottom: 0;
-        }
-
-        .spine-dot {
-            position: absolute;
-            left: -44px;
-            top: 3px;
-            width: 10px;
-            height: 10px;
-            border-radius: 999px;
-            background: rgba(56, 189, 248, 1);
-            box-shadow: 0 0 10px rgba(56, 189, 248, 0.8);
-        }
-
-        .spine-label {
-            font-family: var(--font-mono);
-            font-size: 10px;
-            text-transform: uppercase;
-            letter-spacing: 0.12em;
-            color: var(--text-dim);
-            margin-bottom: 4px;
-        }
-
-        .spine-desc {
-            font-size: 0.9rem;
-            color: #e5e7eb;
-            line-height: 1.6;
-        }
-
-        .spine-side {
-            font-size: 0.9rem;
-            color: #e5e7eb;
-            line-height: 1.7;
-        }
-
-        .spine-side strong {
-            font-family: var(--font-mono);
-            font-size: 10px;
-            text-transform: uppercase;
-            letter-spacing: 0.12em;
-            color: var(--text-dim);
-            display: block;
-            margin-bottom: 6px;
-        }
-
-        /* Infographic 3: Error Heat Strip */
-        .heat-strip {
-            border-radius: 14px;
-            border: 1px solid rgba(148, 163, 184, 0.5);
-            background: rgba(15, 23, 42, 0.96);
-            padding: 18px;
-        }
-
-        .heat-label-row {
-            display: flex;
-            justify-content: space-between;
-            font-family: var(--font-mono);
-            font-size: 10px;
-            text-transform: uppercase;
-            letter-spacing: 0.12em;
-            color: var(--text-dim);
-            margin-bottom: 10px;
-        }
-
-        .heat-bar {
-            position: relative;
-            height: 16px;
-            border-radius: 999px;
-            background: linear-gradient(90deg,
-                    rgba(248, 113, 113, 0.9),
-                    rgba(251, 191, 36, 0.85),
-                    rgba(52, 211, 153, 0.2));
-            overflow: hidden;
-        }
-
-        .heat-marker-before,
-        .heat-marker-after {
-            position: absolute;
-            top: -2px;
-            width: 2px;
-            height: 20px;
-            border-radius: 999px;
-        }
-
-        .heat-marker-before {
-            left: 68%;
-            background: rgba(248, 250, 252, 0.9);
-        }
-
-        .heat-marker-after {
-            left: 28%;
-            background: rgba(52, 211, 153, 0.9);
-        }
-
-        .heat-legend {
-            margin-top: 10px;
-            display: flex;
-            justify-content: space-between;
-            font-size: 0.8rem;
-            color: #e5e7eb;
-        }
-
-        .heat-legend span {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-        }
-
-        .heat-dot {
-            width: 10px;
-            height: 10px;
-            border-radius: 999px;
-            background: rgba(248, 250, 252, 0.9);
-        }
-
-        .heat-dot.after {
-            background: rgba(52, 211, 153, 0.9);
-        }
-
-        /* Summary / results */
-        .summary-section {
-            margin-top: 60px;
-        }
-
-        .summary-header,
-        .result-header {
-            display: flex;
-            justify-content: space-between;
-            font-family: var(--font-mono);
-            font-size: 10px;
-            color: var(--text-dim);
-            text-transform: uppercase;
-            letter-spacing: 0.12em;
-            margin-bottom: 20px;
-        }
-
-        .summary-matrix,
-        .results-matrix {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-            gap: 20px;
-            margin-bottom: 40px;
-        }
-
-        .matrix-item,
-        .result-item {
-            border-radius: 12px;
-            border: 1px solid rgba(148, 163, 184, 0.2);
-            background: rgba(15, 23, 42, 0.9);
-            padding: 20px;
-        }
-
-        .matrix-head,
-        .result-cat {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            font-family: var(--font-mono);
-            font-size: 11px;
-            text-transform: uppercase;
-            letter-spacing: 0.08em;
-            margin-bottom: 10px;
-            color: var(--text-dim);
-        }
-
-        .matrix-title {
-            color: var(--text-main);
-        }
-
-        .matrix-status {
-            font-size: 10px;
-            color: var(--accent-green);
-        }
-
-        .matrix-desc,
-        .result-context {
-            font-family: 'Inter', sans-serif;
-            font-size: 0.9rem;
-            color: #e5e7eb;
-            line-height: 1.6;
-        }
-
-        .result-main {
-            display: flex;
-            align-items: baseline;
-            gap: 6px;
-            margin-bottom: 6px;
-        }
-
-        .result-val {
-            font-family: var(--font-mono);
-            font-size: 1.7rem;
-            color: var(--accent-green);
-        }
-
-        .result-lbl {
-            font-family: var(--font-mono);
-            font-size: 10px;
-            text-transform: uppercase;
-            letter-spacing: 0.1em;
-            color: var(--text-dim);
-            margin-bottom: 6px;
-        }
-
-        .trend-up {
-            font-size: 1rem;
-            margin-left: 3px;
-        }
-
-        .back-nav {
-            position: fixed;
-            top: 50%;
-            left: 40px;
-            transform: translateY(-50%);
-            display: flex;
-            flex-direction: column;
-            gap: 15px;
-            z-index: 20;
-        }
-
-        .nav-dot {
-            width: 8px;
-            height: 8px;
-            background: rgba(255, 255, 255, 0.2);
-            border-radius: 50%;
-            cursor: pointer;
-            transition: 0.3s;
-            border: 1px solid transparent;
-        }
-
-        .nav-dot:hover {
-            background: rgba(255, 255, 255, 0.5);
-        }
-
-        .nav-dot.active {
-            background: var(--accent-purple);
-            box-shadow: 0 0 10px var(--accent-purple);
-            transform: scale(1.2);
-        }
-
-        @media (max-width: 1024px) {
-            .back-nav {
-                display: none;
-            }
-
-            .article-wrapper {
-                padding-top: 100px;
-            }
-
-            .latency-grid {
-                grid-template-columns: minmax(0, 1fr);
-            }
-
-            .spine-layout {
-                grid-template-columns: minmax(0, 1fr);
-            }
-        }
-    </style>
-    <!-- Microsoft Clarity -->
     <script type="text/javascript">
         (function (c, l, a, r, i, t, y) {
             c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments) };
@@ -642,75 +143,63 @@
         })(window, document, "clarity", "script", "ugyxhfwceb");
     </script>
 </head>
-
-<body>
-    <div class="bg-wrapper">
-        <canvas id="webgl"></canvas>
-        <div class="glass-overlay"></div>
-    </div>
-
-    <nav class="ui-layer">
-        <div class="lang-switch"><span class="lang-opt active" aria-current="true">EN</span><a class="lang-opt" href="ru/case-fmcg-mda.html" lang="ru" hreflang="ru">RU</a></div>
-
-        <div class="ui-corner top-center">
-            <a href="./" style="text-decoration: none;">
-                <div class="logo-badge-lg">
-                    <span class="status-dot"></span>
-                    PAVEL GULIAEV
-                </div>
-            </a>
-        </div>
-
-        <div class="ui-corner bottom-center">
-            <div class="nav-group">
-                <a href="./" class="nav-item" aria-label="Home">
-                    <svg class="home-icon-svg" viewBox="0 0 24 24">
-                        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
-                        <polyline points="9 22 9 12 15 12 15 22"></polyline>
-                    </svg>
-                </a>
-                <a href="cases.html" class="nav-item item-cases">Cases</a>
-                <a href="experience.html" class="nav-item item-exp">Experience</a>
-                <a href="configurator.html" class="nav-item item-config">Logic</a>
-            </div>
-        </div>
-
-        <div class="ui-corner top-right">
-            <a href="experience.html" class="nav-item"
-                style="color: var(--text-dim); text-transform: uppercase; text-decoration: none;">[ CLOSE LOG ]</a>
-        </div>
-
+<body id="top">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M2 12H21M13 4l8 8-8 8"/></symbol>
+  </svg>
+  <header class="wrap">
+    <a class="brand" href="./" aria-label="Pavel Guliaev, home">
+      <img src="/mark.svg" alt="" width="57" height="29"><span>Pavel Guliaev</span>
+    </a>
+    <nav aria-label="Navigation">
+      <a href="cases.html">Work</a>
+      <a href="./#services">How I work</a>
+      <a href="./#about">About</a>
+      <div class="language" role="group" aria-label="Language"><a href="ru/case-fmcg-mda.html" lang="ru" hreflang="ru" aria-label="Русский">RU</a><span aria-current="true" lang="en" aria-label="English">EN</span></div>
     </nav>
+    <a class="text-link" href="#contact" data-discuss="Product data management">Email Pavel <svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg></a>
+  </header>
+  <main class="study fmcg-mda">
+      <div class="cover" id="intro">
+        <img class="mono" src="/images/mondelez-range.webp"  style="object-position:50% 68%" alt="Milka, Oreo and Toblerone from Mondelēz" fetchpriority="high">
+        <div class="wrap">
+          <div class="folio"><a href="cases.html">Project 05 / 08</a><span>E-commerce · ALIDI</span></div>
+          <h1>Mondelēz</h1><a href="#brief" class="jump" aria-label="Skip to the brief"><svg class="arrow down" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      </div>
+      <article id="brief" class="wrap">
+        <div class="lead">
+          <div class="outcome"><strong>3–6 mo.</strong><span>time to update the catalog before the rollout</span></div>
+          <div><h2>Keeping product descriptions consistent across retailers</h2><p>Changes to ingredients and packaging took months to reach online stores. Brands, distributors and retailers had different copies of the same description. Sometimes a promotion ended before a listing was updated.</p></div>
+        </div>
 
-    <!-- Side Navigation Indicators -->
-    <div class="back-nav">
-        <div class="nav-dot active" data-target="intro"></div>
-        <div class="nav-dot" data-target="ch1"></div>
-        <div class="nav-dot" data-target="ch2"></div>
-        <div class="nav-dot" data-target="ch3"></div>
-        <div class="nav-dot" data-target="summary"></div>
-    </div>
+        <div class="interventions">
+          <h2>What changed</h2>
+          <div><h3><span>01</span>A shared data model</h3><p>I mapped flavors, pack sizes, bundles and seasonal editions. We agreed on required fields for each product and who would verify them.</p></div><div><h3><span>02</span>One approved version</h3><p>We introduced a product information management system (PIM). The team reviews changes in one place and exports the approved version for distributors and marketplaces.</p></div>
+        </div>
+      </article>
+      <section class="dark insight" id="result">
+        <figure class="wrap">
+          <h2>How product data moves</h2>
+          <div class="pim">
+      <div><span>Ingredients</span><span>Pack size</span><span>Packaging</span></div><svg preserveAspectRatio="none" viewBox="0 0 100 100" aria-hidden="true"><path d="M0 16.67C60 16.67 40 50 100 50M0 50H100M0 83.33C60 83.33 40 50 100 50"/></svg>
+      <strong>PIM<small>One approved listing</small></strong><svg preserveAspectRatio="none" viewBox="0 0 100 100" aria-hidden="true"><path d="M0 16.67C60 16.67 40 50 100 50M0 50H100M0 83.33C60 83.33 40 50 100 50"/></svg>
+      <div><span>Distributors</span><span>Retailers</span><span>Marketplaces</span></div></div>
+          <figcaption><span>The Mondelēz catalog workflow</span><p>Updates now take weeks instead of three to six months. The team can plan promotions around the arrival of new packaging.</p></figcaption>
+        </figure>
+      </section>
+      <div class="wrap">
+        <div class="diptych"><img loading="lazy" src="/images/mondelez-oreo.webp" alt="An Oreo campaign by Mondelēz"></div>
 
-    <main id="smooth-wrapper">
-        <div class="article-wrapper">
-
-            <header class="article-header hero" id="intro">
-                <div class="article-meta">
-                    <span>CASE STUDY</span>
-                    <span>//</span>
-                    <span>FMCG / DATA SPINE</span>
-                    <span>//</span>
-                    <span>MONDELEZ</span>
-                </div>
-                <h1 class="article-title">Product information management at Mondelēz</h1>
-                <p class="article-lead">
+        <details class="long-read" id="full">
+          <summary>Full case study<span aria-hidden="true"></span></summary>
+          <article class="manuscript">
+            <h2>Product information management at Mondelēz</h2>
+            <p class="article-lead">
                     A global confectionery brand with dozens of SKUs, flavors, formats and bundles looked powerful
                     on a slide, but fragile in reality. Changes in packaging, naming or composition took months
                     to reach distributors and marketplaces. We didn’t “polish the catalog”. We gave it a spine.
                 </p>
-            </header>
-
-            <article>
                 <div class="chapter" id="ch1">
                     <span class="chapter-marker">01 // THE LAG</span>
                     <h2>Three to Six Months of Being Technically Wrong</h2>
@@ -725,17 +214,14 @@
                         update their systems on their own schedule. Sellers update graphics when they have time.
                         Marketplaces eventually show some version of the truth.
                     </p>
-
                     <div class="highlight-quote">
                         "By the time the new chocolate bar ‘existed’ online, it was already old news in the factory."
                     </div>
-
                     <p class="text-block">
                         In practice this meant 3 to 6 months of latency between “we decided” and “the customer actually
                         sees it correctly”. For a brand fighting for space in the cart, that’s not just sloppiness,
                         that’s direct economic loss.
                     </p>
-
                     <div class="diagram-container">
                         <span class="diagram-label">FIG 1.0 // CATALOG UPDATE LATENCY (BEFORE VS AFTER)</span>
                         <div class="latency-grid">
@@ -788,13 +274,11 @@
                             </div>
                         </div>
                     </div>
-
                     <p class="text-block">
                         For the team this was the first “oh” moment: the problem wasn’t that someone was lazy.
                         The problem was that there was no nervous system.
                     </p>
                 </div>
-
                 <div class="chapter" id="ch2">
                     <span class="chapter-marker">02 // WHAT THE PIM ACTUALLY DID</span>
                     <h2>Not a Database. A Backbone.</h2>
@@ -807,14 +291,12 @@
                         We structured not just SKUs, but the logic around them: flavors, multipacks, boxes,
                         limited editions, seasonal packaging — the real portfolio, not just a price list.
                     </p>
-
                     <div class="diagram-container">
                         <span class="diagram-label">FIG 2.0 // DATA SPINE: FROM HQ TO SHELF</span>
                         <div class="spine-layout">
                             <div class="spine-rail">
                                 <div class="spine-axis">
                                     <div class="spine-line"></div>
-
                                     <div class="spine-node">
                                         <div class="spine-dot"></div>
                                         <div class="spine-label">HQ (Brand Team)</div>
@@ -823,7 +305,6 @@
                                             in the portfolio. Previously: locked in decks and local files.
                                         </div>
                                     </div>
-
                                     <div class="spine-node">
                                         <div class="spine-dot"></div>
                                         <div class="spine-label">PIM Core</div>
@@ -833,7 +314,6 @@
                                             something” becomes structured data instead of a story.
                                         </div>
                                     </div>
-
                                     <div class="spine-node">
                                         <div class="spine-dot"></div>
                                         <div class="spine-label">Distributors</div>
@@ -842,7 +322,6 @@
                                             clear mapping to their own systems and languages.
                                         </div>
                                     </div>
-
                                     <div class="spine-node">
                                         <div class="spine-dot"></div>
                                         <div class="spine-label">Marketplaces / Retailers</div>
@@ -853,7 +332,6 @@
                                     </div>
                                 </div>
                             </div>
-
                             <div class="spine-side">
                                 <strong>What Changed in Practice</strong>
                                 Instead of waiting months until “all the sellers update their cards”, headquarters
@@ -867,14 +345,12 @@
                             </div>
                         </div>
                     </div>
-
                     <p class="text-block">
                         You can’t seriously build modern FMCG presence across marketplaces if every part of your
                         catalog lives in a different file. The PIM spine turned “messy but familiar” into “boring but
                         predictable”. Which is exactly what you want for product data.
                     </p>
                 </div>
-
                 <div class="chapter" id="ch3">
                     <span class="chapter-marker">03 // LESS ROMANCE, MORE CORRECTNESS</span>
                     <h2>The Silent Effect: Fewer Errors, Faster Moves</h2>
@@ -888,7 +364,6 @@
                         be planned in weeks — because time was no longer spent unblocking the same catalog problems
                         over and over again.
                     </p>
-
                     <div class="diagram-container">
                         <span class="diagram-label">FIG 3.0 // ERROR HEAT STRIP</span>
                         <div class="heat-strip">
@@ -908,14 +383,12 @@
                             </div>
                         </div>
                     </div>
-
                     <p class="text-block">
                         There is no dramatic “before/after” graph here. Just the very specific relief of brand and
                         distributor teams that no longer had to spend entire seasons synchronizing what should have
                         been synchronized from the beginning.
                     </p>
                 </div>
-
                 <div class="summary-section" id="summary">
                     <div class="summary-header">
                         <span>// FINAL EXECUTION LOG</span>
@@ -953,7 +426,6 @@
                             </p>
                         </div>
                     </div>
-
                     <div class="result-header">
                         <span>// IMPACT TELEMETRY</span>
                         <span>DATA SOURCE: POST-ROLL OUT</span>
@@ -994,27 +466,42 @@
                         </div>
                     </div>
                 </div>
-            </article>
-
-            <div class="case-resources">
-                <p>By <a href="experience.html">Pavel Guliaev</a> · <a href="cases.html">All case studies</a></p>
-                <a href="case-procter.html">Marketplace portfolio strategy for P&amp;G ↗</a>
-                <a href="ai-consulting.html">Plan an AI pilot and estimate payback ↗</a>
-            </div>
-
-            <div class="article-header"
-                style="border-top: 1px solid var(--border-color); border-bottom: none; padding-top: 40px; margin-top: 80px;">
-                <a href="experience.html" class="btn-glitch"
-                    style="text-decoration: none; display: inline-flex; align-items: center; gap: 10px; border: 1px solid var(--border-color); padding: 15px 30px; border-radius: 8px; color: var(--text-main); font-family: var(--font-mono); font-size: 12px; text-transform: uppercase;">
-                    ← Return to Experience Logs
-                </a>
-            </div>
-
+          </article>
+        </details>
+        <div class="tools">
+          <a class="text-link" href="case-procter.html">Marketplace portfolio strategy for P&amp;G <svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a class="text-link" href="ai-consulting.html">Plan an AI pilot <svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg></a>
         </div>
+        <div class="references">
+          <a class="text-link" href="experience.html">By Pavel Guliaev <svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a class="plain" href="https://www.mondelezinternational.com/media/asset-library/index.html">Photo · Mondelēz International ↗</a>
+        </div>
+      </div>
     </main>
-
-    <script type="module" src="/src/main.js"></script>
+  <footer id="contact">
+      <div class="wrap">
+        <div class="farewell">
+          <span class="emblem" aria-hidden="true"></span>
+          <p>How many versions of each product listing does your team maintain?</p>
+          <a class="cta" href="mailto:hello@gpaul.xyz" data-discuss="Product data management">Discuss a project <svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+        <div class="credits">
+          <a href="./">Pavel Guliaev</a><a href="mailto:hello@gpaul.xyz">hello@gpaul.xyz</a>
+          <a class="text-link" href="case-vivienne.html">Next · Vivienne Sabó <svg class="arrow " aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      </div>
+    </footer>
+    <dialog aria-labelledby="dialog-title" data-subject="Consulting and implementation">
+    <button class="close" type="button" aria-label="Close"><svg viewBox="0 0 24 24" class="arrow" aria-hidden="true"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+    <h2 id="dialog-title">Discuss a project</h2>
+    <p>What does your business do? What would you like to change? A few sentences will help me prepare for our conversation.</p>
+    <a class="cta" id="mail" href="mailto:hello@gpaul.xyz">Email Pavel <svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg></a>
+    <div class="links">
+      <span class="mail">hello@gpaul.xyz</span>
+      <button class="copy" type="button" aria-live="polite" data-copied="Email copied" data-fallback="Copy the selected email">Copy email</button>
+    </div>
+  </dialog>
+<script type="module" src="/src/site.js"></script>
 
 </body>
-
 </html>

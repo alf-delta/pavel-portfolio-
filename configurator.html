@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" type="image/png" href="/favicon.png">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
     <title>Business strategy simulator | Pavel Guliaev</title>
     <link rel="canonical" href="https://www.gpaul.xyz/configurator.html">
     <link rel="alternate" hreflang="en" href="https://www.gpaul.xyz/configurator.html">
@@ -19,14 +19,12 @@
     <meta property="og:type" content="website">
     <meta property="og:locale" content="en_US">
     <meta property="og:locale:alternate" content="ru_RU">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
-        rel="stylesheet">
-
-    <!-- GEO / AI Schema -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;550;600;650&amp;display=swap">
+  <link rel="stylesheet" href="/src/system.css">
+  <link rel="stylesheet" href="/src/cases.css">
+  <link rel="stylesheet" href="/src/reading.css">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -69,7 +67,6 @@
       ]
     }
     </script>
-    <!-- Microsoft Clarity -->
     <script type="text/javascript">
         (function (c, l, a, r, i, t, y) {
             c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments) };
@@ -78,162 +75,79 @@
         })(window, document, "clarity", "script", "ugyxhfwceb");
     </script>
 </head>
-
-<body>
-
-    <div class="bg-wrapper">
-        <canvas id="webgl"></canvas>
-        <div class="glass-overlay"></div>
-    </div>
-
-    <nav class="ui-layer">
-        <div class="lang-switch"><span class="lang-opt active" aria-current="true">EN</span><a class="lang-opt" href="ru/configurator.html" lang="ru" hreflang="ru">RU</a></div>
-
-        <div class="ui-corner top-center">
-            <a href="./" style="text-decoration: none;">
-                <div class="logo-badge-lg">
-                    <span class="status-dot"></span>
-                    PAVEL GULIAEV
-                </div>
-            </a>
-        </div>
-
-        <div class="ui-corner bottom-center">
-            <div class="nav-group">
-                <a href="./" class="nav-item" aria-label="Home">
-                    <svg class="home-icon-svg" viewBox="0 0 24 24">
-                        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
-                        <polyline points="9 22 9 12 15 12 15 22"></polyline>
-                    </svg>
-                </a>
-                <a href="cases.html" class="nav-item item-cases">Cases</a>
-                <a href="experience.html" class="nav-item item-exp">Experience</a>
-                <a href="configurator.html" class="nav-item item-config"
-                    style="opacity: 1; box-shadow: 0 0 15px rgba(251, 113, 133, 0.2);">Logic</a>
-            </div>
-        </div>
-
+<body id="top">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M2 12H21M13 4l8 8-8 8"/></symbol>
+  </svg>
+  <header class="wrap">
+    <a class="brand" href="./" aria-label="Pavel Guliaev, home">
+      <img src="/mark.svg" alt="" width="57" height="29"><span>Pavel Guliaev</span>
+    </a>
+    <nav aria-label="Navigation">
+      <a href="cases.html">Work</a>
+      <a href="./#services">How I work</a>
+      <a href="./#about">About</a>
+      <div class="language" role="group" aria-label="Language"><a href="ru/configurator.html" lang="ru" hreflang="ru" aria-label="Русский">RU</a><span aria-current="true" lang="en" aria-label="English">EN</span></div>
     </nav>
-
-    <main id="smooth-wrapper">
-        <section class="config-container">
-
-            <div style="margin-bottom: 60px;">
-                <div class="hero-tag" style="display: inline-block;">Logic Simulator</div>
-                <h1 style="font-size: 2.5rem; margin-top: 20px; line-height: 1.1;">HOW I THINK<br>SCENARIO MODE</h1>
-
-                <p
-                    style="font-family: var(--font-mono); font-size: 11px; color: var(--text-dim); margin-top: 20px; max-width: 500px;">
-                    This isn't a sales form. It's a demonstration of my architectural approach. Select a scenario to see
-                    how I deconstruct specific business challenges.
-                </p>
-
-                <div class="hero-note">
-                    <strong>NON-LINEARITY NOTICE:</strong> Real ecosystems do not follow templates. Every project
-                    requires a bespoke architecture based on unique constraints and variables. This simulation is a
-                    high-level abstraction of my logic, not a rigid execution plan.
-                </div>
-            </div>
-
-            <!-- THE MAD LIBS FORM -->
-            <form class="config-form">
-
-                <span>If I enter a </span>
-                <div class="config-select-wrapper">
-                    <select id="type" class="config-select">
+    <a class="text-link" href="#contact" data-discuss="">Email Pavel <svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg></a>
+  </header>
+  <main class="wrap simulator">
+      <h1>Business scenarios</h1>
+      <p>Choose your context, challenge and priority to see a sample plan. The figures illustrate a scenario. Actual results depend on your business.</p>
+      <form class="config-form">
+        <label>Business type<select id="type" class="config-select">
                         <option value="" disabled selected>[ ...select context... ]</option>
                         <option value="product">Product-focused</option>
                         <option value="sales">Sales-driven</option>
                         <option value="enterprise">Corporate/Enterprise</option>
-                    </select>
-                </div>
-                <span> environment,</span>
-                <br><br>
-
-                <span>that is suffering from </span>
-                <div class="config-select-wrapper">
-                    <select id="frustration" class="config-select">
+                    </select></label><label>Main challenge<select id="frustration" class="config-select">
                         <option value="" disabled selected>[ ...identify pain... ]</option>
                         <option value="burn">inefficient spend (cash burn)</option>
                         <option value="chaos">operational chaos</option>
                         <option value="stagnation">growth ceiling (stagnation)</option>
-                    </select>
-                </div>
-                <span>,</span>
-                <br><br>
-
-                <span>my primary architectural priority becomes </span>
-                <div class="config-select-wrapper">
-                    <select id="action" class="config-select">
+                    </select></label><label>Priority<select id="action" class="config-select">
                         <option value="" disabled selected>[ ...choose strategy... ]</option>
                         <option value="system">building a scalable system</option>
                         <option value="economics">fixing unit economics</option>
                         <option value="scale">aggressive market expansion</option>
-                    </select>
-                </div>
-                <span>.</span>
-
-                <div class="config-actions">
-                    <button id="generate-btn" class="btn-glitch"
-                        style="font-size: 14px; padding: 20px 40px; cursor: pointer; background: transparent;">
-                        [ GENERATE BLUEPRINT ]
-                    </button>
-                </div>
-
-            </form>
-
-            <!-- OUTPUT TERMINAL -->
-            <div class="projection-output">
-                <div class="processing-line"></div>
-
-                <div class="terminal-content">
-                    <div class="terminal-header">
-                        <span>// ARCHITECTURAL BLUEPRINT</span>
-                        <span>LOGIC: DEFINED</span>
-                    </div>
-
-                    <!-- 1. DIAGNOSIS -->
-                    <div class="diagnosis-block">
-                        <div class="diagnosis-title">THE APPROACH:</div>
-                        <div class="diagnosis-text" id="result-diagnosis">
-                            <!-- JS INJECTED TEXT -->
-                        </div>
-                    </div>
-
-                    <!-- 2. TIMELINE -->
-                    <div class="timeline-tree" id="result-timeline">
-                        <!-- JS INJECTED TIMELINE -->
-                    </div>
-
-                    <!-- 3. TARGET STATE (Outcome) -->
-                    <div id="result-outcome">
-                        <!-- JS INJECTED OUTCOME -->
-                    </div>
-
-                    <!-- 4. CONTINUOUS LOOP (Cycle) -->
-                    <div id="result-cycle">
-                        <!-- JS INJECTED LOOP -->
-                    </div>
-
-                    <!-- FOOTNOTE -->
-                    <div class="result-footnote">
-                        <strong>SYSTEM CALIBRATION:</strong> The specific mix of channels, technology stacks, and
-                        operational leverage is never static. It is derived strictly from market reality and competitive
-                        density. The outputs above represent strategic milestones, not tactical limitations.
-                    </div>
-
-                    <div class="terminal-footer">
-                        <a href="mailto:pavel.gulyaev88@gmail.com" class="nav-item"
-                            style="color: #fff; border-bottom: 1px solid #fff; text-decoration: none;">
-                            [ DISCUSS THIS LOGIC ]
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-        </section>
+                    </select></label>
+        <button type="submit" id="generate-btn" class="cta">Show plan <svg class="arrow down" aria-hidden="true"><use href="#arrow"/></svg></button>
+      </form>
+      <div class="projection-output" aria-live="polite">
+        <div class="terminal-content">
+          <h2>Approach</h2>
+          <p id="result-diagnosis"></p>
+          <div id="result-timeline"></div>
+          <div id="result-outcome"></div>
+          <div id="result-cycle"></div>
+        </div>
+      </div>
+      <div class="tools"><a class="text-link" href="ai-consulting.html#calculator">Estimate payback <svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg></a></div>
     </main>
-
-    <script type="module" src="/src/main.js"></script>
-
+  <footer id="contact">
+      <div class="wrap">
+        <div class="farewell">
+          <span class="emblem" aria-hidden="true"></span>
+          <p>What would you like to work on?</p>
+          <a class="cta" href="mailto:hello@gpaul.xyz" data-discuss="">Discuss a project <svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+        <div class="credits">
+          <a href="./">Pavel Guliaev</a><a href="mailto:hello@gpaul.xyz">hello@gpaul.xyz</a>
+          <a class="text-link" href="#top">Back to top ↑</a>
+        </div>
+      </div>
+    </footer>
+    <dialog aria-labelledby="dialog-title" data-subject="Consulting and implementation">
+    <button class="close" type="button" aria-label="Close"><svg viewBox="0 0 24 24" class="arrow" aria-hidden="true"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+    <h2 id="dialog-title">Discuss a project</h2>
+    <p>What does your business do? What would you like to change? A few sentences will help me prepare for our conversation.</p>
+    <a class="cta" id="mail" href="mailto:hello@gpaul.xyz">Email Pavel <svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg></a>
+    <div class="links">
+      <span class="mail">hello@gpaul.xyz</span>
+      <button class="copy" type="button" aria-live="polite" data-copied="Email copied" data-fallback="Copy the selected email">Copy email</button>
+    </div>
+  </dialog>
+<script type="module" src="/src/site.js"></script>
+  <script type="module" src="/src/simulator.js"></script>
+</body>
 </html>

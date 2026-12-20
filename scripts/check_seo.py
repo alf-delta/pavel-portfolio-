@@ -94,6 +94,17 @@ for url, page in pages.items():
     descriptions.extend(m.get('content') for m in desc)
     check([a.get('href') for a in page.select('link', rel='canonical')] == [url], 'Canonical ' + url)
     check(page.select('meta', property='og:url', content=url), 'OG mismatch ' + url)
+    if url == BASE:
+        tags = page.select('meta', name='business-profile-verification')
+        check(len(tags) == 1 and tags[0].get('content'), 'Missing business profile verification')
+    for tag in page.select('meta', property='og:image'):
+        check((ROOT / tag['content'].removeprefix(BASE)).is_file(), 'Missing preview ' + url)
+    for img in page.select('img'):
+        check('alt' in img, 'No alt attribute ' + url)
+        if 'srcset' in img:
+            for part in img['srcset'].split(','):
+                alternate = urljoin(url, part.split()[0])
+                check((ROOT / alternate.removeprefix(BASE)).is_file(), 'Missing srcset ' + alternate)
     directives = ','.join(m.get('content', '') for m in page.select('meta', name='robots')).lower()
     check(not re.search(r'noindex|nofollow|nosnippet|none|max-snippet:0', directives), 'Robots ' + url)
     actual = {a['hreflang']: a.get('href') for a in page.select('link', rel='alternate') if 'hreflang' in a}
@@ -105,6 +116,7 @@ for url, page in pages.items():
     types = {node.get('@type'): node for node in page.data}
     check(types.get('Person', {}).get('@id') == BASE + '#person', 'Author ' + url)
     if path.removeprefix('ru/').startswith('case-'):
+        check('full' in page.ids and 'result' in page.ids and page.select('img'), 'Incomplete case ' + url)
         check(types.get('Article', {}).get('url') == url and 'BreadcrumbList' in types, 'Article markup ' + url)
     if path.endswith('case-monoblend.html'):
         for target in ['newtothestreet.com/', 'youtube.com/watch', 'investingnews.com/']:

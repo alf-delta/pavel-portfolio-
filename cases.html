@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" type="image/png" href="/favicon.png">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
     <title>AI, product and growth case studies | Pavel Guliaev</title>
     <link rel="canonical" href="https://www.gpaul.xyz/cases.html">
     <link rel="alternate" hreflang="en" href="https://www.gpaul.xyz/cases.html">
@@ -19,14 +19,13 @@
     <meta property="og:type" content="website">
     <meta property="og:locale" content="en_US">
     <meta property="og:locale:alternate" content="ru_RU">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
-        rel="stylesheet">
-
-    <!-- GEO / AI Schema -->
+    <meta property="og:image" content="https://www.gpaul.xyz/images/monoblend-cafe.webp">
+    <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;550;600;650&amp;display=swap">
+  <link rel="stylesheet" href="/src/system.css">
+  <link rel="stylesheet" href="/src/cases.css">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -73,20 +72,20 @@
               {
                 "@type": "ListItem",
                 "position": 3,
-                "url": "https://www.gpaul.xyz/case-borges.html",
-                "name": "Live shopping for Borges olive oil"
+                "url": "https://www.gpaul.xyz/case-procter.html",
+                "name": "Marketplace portfolio strategy for P&G"
               },
               {
                 "@type": "ListItem",
                 "position": 4,
-                "url": "https://www.gpaul.xyz/case-fmcg-mda.html",
-                "name": "Product information management at Mondelēz"
+                "url": "https://www.gpaul.xyz/case-nycwc.html",
+                "name": "NYC Water Cruises product positioning"
               },
               {
                 "@type": "ListItem",
                 "position": 5,
-                "url": "https://www.gpaul.xyz/case-nycwc.html",
-                "name": "NYC Water Cruises product positioning"
+                "url": "https://www.gpaul.xyz/case-fmcg-mda.html",
+                "name": "Product information management at Mondelēz"
               },
               {
                 "@type": "ListItem",
@@ -97,8 +96,8 @@
               {
                 "@type": "ListItem",
                 "position": 7,
-                "url": "https://www.gpaul.xyz/case-procter.html",
-                "name": "Marketplace portfolio strategy for P&G"
+                "url": "https://www.gpaul.xyz/case-borges.html",
+                "name": "Live shopping for Borges olive oil"
               },
               {
                 "@type": "ListItem",
@@ -112,7 +111,6 @@
       ]
     }
     </script>
-    <!-- Microsoft Clarity -->
     <script type="text/javascript">
         (function (c, l, a, r, i, t, y) {
             c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments) };
@@ -121,221 +119,100 @@
         })(window, document, "clarity", "script", "ugyxhfwceb");
     </script>
 </head>
-
-<body>
-
-    <div class="bg-wrapper">
-        <canvas id="webgl"></canvas>
-        <div class="glass-overlay"></div>
-    </div>
-
-    <nav class="ui-layer">
-        <div class="lang-switch"><span class="lang-opt active" aria-current="true">EN</span><a class="lang-opt" href="ru/cases.html" lang="ru" hreflang="ru">RU</a></div>
-        <div class="ui-corner top-center">
-            <a href="./" style="text-decoration: none;">
-                <div class="logo-badge-lg">
-                    <span class="status-dot"></span>
-                    PAVEL GULIAEV
-                </div>
-            </a>
-        </div>
-
-        <div class="ui-corner bottom-center">
-            <div class="nav-group">
-                <a href="./" class="nav-item" aria-label="Home">
-                    <svg class="home-icon-svg" viewBox="0 0 24 24">
-                        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
-                        <polyline points="9 22 9 12 15 12 15 22"></polyline>
-                    </svg>
-                </a>
-                <a href="cases.html" class="nav-item item-cases"
-                    style="opacity: 1; text-shadow: 0 0 10px rgba(52, 211, 153, 0.4);">Cases</a>
-                <a href="experience.html" class="nav-item item-exp">Experience</a>
-                <a href="configurator.html" class="nav-item item-config">Logic</a>
-            </div>
-        </div>
+<body id="top">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M2 12H21M13 4l8 8-8 8"/></symbol>
+  </svg>
+  <header class="wrap">
+    <a class="brand" href="./" aria-label="Pavel Guliaev, home">
+      <img src="/mark.svg" alt="" width="57" height="29"><span>Pavel Guliaev</span>
+    </a>
+    <nav aria-label="Navigation">
+      <a href="./">Home</a>
+      <a href="./#services">How I work</a>
+      <a href="./#about">About</a>
+      <div class="language" role="group" aria-label="Language"><a href="ru/cases.html" lang="ru" hreflang="ru" aria-label="Русский">RU</a><span aria-current="true" lang="en" aria-label="English">EN</span></div>
     </nav>
-
-    <main id="smooth-wrapper">
-        <section class="cases-catalog">
-
-            <div class="catalog-header">
-                <div class="hero-tag">System Logs</div>
-                <h1>CASE<br>MATRIX</h1>
-            </div>
-
-            <div class="catalog-interface">
-                <!-- FILTER PANEL -->
-                <aside class="filter-panel" id="filterPanel">
-                    <div class="mobile-filter-toggle" id="mobileFilterToggle">
-                        <span>FILTER MATRIX</span>
-                        <span class="toggle-icon">+</span>
-                    </div>
-
-                    <div class="filter-content-wrap">
-                        <!-- Group 1 -->
-                        <div class="filter-group">
-                            <div class="filter-label">Problem Pattern</div>
-                            <div class="filter-options">
-                                <button class="filter-btn" data-filter="problem-leakage">
-                                    <span class="chk"></span> Leakage in choice & repeat
-                                </button>
-                                <button class="filter-btn" data-filter="problem-system">
-                                    <span class="chk"></span> Broken route/system
-                                </button>
-                                <button class="filter-btn" data-filter="problem-displaced">
-                                    <span class="chk"></span> Displaced segment
-                                </button>
-                            </div>
-                        </div>
-
-                        <!-- Group 2 -->
-                        <div class="filter-group">
-                            <div class="filter-label">Impact Zone</div>
-                            <div class="filter-options">
-                                <button class="filter-btn" data-filter="impact-market">
-                                    <span class="chk"></span> Market share & dominance
-                                </button>
-                                <button class="filter-btn" data-filter="impact-system">
-                                    <span class="chk"></span> System integrity
-                                </button>
-                                <button class="filter-btn" data-filter="impact-economics">
-                                    <span class="chk"></span> Economics & scalability
-                                </button>
-                            </div>
-                        </div>
-
-                        <!-- Group 3 -->
-                        <div class="filter-group">
-                            <div class="filter-label">System Asset Type</div>
-                            <div class="filter-options">
-                                <button class="filter-btn" data-filter="asset-route">
-                                    <span class="chk"></span> Route/engine
-                                </button>
-                                <button class="filter-btn" data-filter="asset-infra">
-                                    <span class="chk"></span> Infrastructure/platform
-                                </button>
-                                <button class="filter-btn" data-filter="asset-segment">
-                                    <span class="chk"></span> Segment architecture
-                                </button>
-                            </div>
-                        </div>
-
-                        <div class="filter-reset-wrap">
-                            <button class="reset-btn" id="reset-filters">[ RESET VIEW ]</button>
-                        </div>
-                    </div>
-
-                </aside>
-
-                <!-- CASE GRID -->
-                <div class="case-grid">
-
-                    <!-- MONOBLEND -->
-                    <a href="case-monoblend.html" class="case-card"
-                        data-tags="problem-system impact-system impact-economics asset-infra">
-                        <div class="market-badge">HOSPITALITY</div>
-                        <h2 class="card-title">Monoblend</h2>
-                        <div class="card-tags">
-                            <span class="tag-problem">Fragmentation</span>
-                            <span class="tag-impact">Integrity</span>
-                            <span class="tag-asset">Infrastructure</span>
-                        </div>
-                    </a>
-                    <!-- /MONOBLEND -->
-
-                    <!-- CASE 1: BEWELL -->
-                    <a href="case-bewell.html" class="case-card"
-                        data-tags="problem-system impact-system impact-economics asset-infra">
-                        <div class="market-badge">PERS</div>
-                        <h2 class="card-title">BeWell Medical</h2>
-                        <div class="card-tags">
-                            <span class="tag-problem">System Broken</span>
-                            <span class="tag-impact">Integrity</span>
-                            <span class="tag-asset">Infrastructure</span>
-                        </div>
-                    </a>
-
-                    <!-- CASE 2: BORGES -->
-                    <a href="case-borges.html" class="case-card" data-tags="problem-leakage impact-market asset-route">
-                        <div class="market-badge">FMCG</div>
-                        <h2 class="card-title">Borges Olive Oil</h2>
-                        <div class="card-tags">
-                            <span class="tag-problem">Leakage</span>
-                            <span class="tag-impact">Market Share</span>
-                            <span class="tag-asset">Route Engine</span>
-                        </div>
-                    </a>
-
-                    <!-- CASE 3: MONDELEZ (PIM) -->
-                    <a href="case-fmcg-mda.html" class="case-card" data-tags="problem-system impact-system asset-infra">
-                        <div class="market-badge">FMCG</div>
-                        <h2 class="card-title">Mondelez</h2>
-                        <div class="card-tags">
-                            <span class="tag-problem">System Route</span>
-                            <span class="tag-impact">Integrity</span>
-                            <span class="tag-asset">Infrastructure</span>
-                        </div>
-                    </a>
-
-                    <!-- CASE 4: NYC WATER CRUISES -->
-                    <a href="case-nycwc.html" class="case-card"
-                        data-tags="problem-displaced impact-market asset-segment">
-                        <div class="market-badge">TOURISM</div>
-                        <h2 class="card-title">NYC Water Cruises</h2>
-                        <div class="card-tags">
-                            <span class="tag-problem">Displaced</span>
-                            <span class="tag-impact">Market Share</span>
-                            <span class="tag-asset">Segment Arch</span>
-                        </div>
-                    </a>
-
-                    <!-- CASE 5: VIVIENNE SABO -->
-                    <a href="case-vivienne.html" class="case-card"
-                        data-tags="problem-displaced impact-market asset-segment">
-                        <div class="market-badge">BEAUTY</div>
-                        <h2 class="card-title">Vivienne Sabó</h2>
-                        <div class="card-tags">
-                            <span class="tag-problem">Displaced</span>
-                            <span class="tag-impact">Market Share</span>
-                            <span class="tag-asset">Segment Arch</span>
-                        </div>
-                    </a>
-
-                    <!-- CASE 6: PROCTER & GAMBLE -->
-                    <a href="case-procter.html" class="case-card"
-                        data-tags="problem-system impact-economics asset-segment">
-                        <div class="market-badge">FMCG</div>
-                        <h2 class="card-title">Procter & Gamble</h2>
-                        <div class="card-tags">
-                            <span class="tag-problem">System Broken</span>
-                            <span class="tag-impact">Economics</span>
-                            <span class="tag-asset">Segment Arch</span>
-                        </div>
-                    </a>
-
-                    <!-- CASE 7: FRAGRANCE GROUP -->
-                    <a href="case-fragrance.html" class="case-card"
-                        data-tags="problem-leakage impact-market asset-segment">
-                        <div class="market-badge">BEAUTY</div>
-                        <h2 class="card-title">PUIG</h2>
-                        <div class="card-tags">
-                            <span class="tag-problem">Leakage</span>
-                            <span class="tag-impact">Market Share</span>
-                            <span class="tag-asset">Segment Arch</span>
-                        </div>
-                    </a>
-
-                </div>
-
-                <div class="no-results" style="display: none;">
-                    NO SYSTEMS FOUND MATCHING FILTERS.
-                </div>
-            </div>
-        </section>
+    <a class="text-link" href="#contact" data-discuss="">Email Pavel <svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg></a>
+  </header>
+  <main class="wrap catalog">
+      <h1>Projects <sup>08</sup></h1>
+      <details id="filterPanel" class="filter-panel" hidden>
+        <summary>Filter projects <span aria-hidden="true"></span></summary>
+        <div class="filter-grid"><div><h2>Challenge</h2><button type="button" class="filter-btn" aria-pressed="false" data-filter="problem-leakage">Customer retention</button><button type="button" class="filter-btn" aria-pressed="false" data-filter="problem-system">Disconnected processes</button><button type="button" class="filter-btn" aria-pressed="false" data-filter="problem-displaced">Market positioning</button></div><div><h2>Goal</h2><button type="button" class="filter-btn" aria-pressed="false" data-filter="impact-market">Market share</button><button type="button" class="filter-btn" aria-pressed="false" data-filter="impact-system">Reliable data</button><button type="button" class="filter-btn" aria-pressed="false" data-filter="impact-economics">Profitability</button></div><div><h2>Approach</h2><button type="button" class="filter-btn" aria-pressed="false" data-filter="asset-route">Customer journey</button><button type="button" class="filter-btn" aria-pressed="false" data-filter="asset-infra">Platform</button><button type="button" class="filter-btn" aria-pressed="false" data-filter="asset-segment">Segmentation</button></div></div><button type="button" id="reset-filters">Clear all</button></details>
+      <a class="entry case-card" data-tags="problem-system impact-system impact-economics asset-infra" href="case-monoblend.html">
+        <span class="num">01</span>
+        <div class="thumbnail monoblend"><img class="mono" src="/images/monoblend-cafe.webp" srcset="/images/monoblend-cafe-small.webp 880w, /images/monoblend-cafe.webp 2000w" sizes="(max-width:720px) 94vw, 32vw" style="object-position:50% 52%" alt="" loading="lazy"></div>
+        <div><h2>Monoblend</h2><p>How I built an AI system to run a coffee shop</p></div>
+        <svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg>
+      </a>
+    <a class="entry case-card" data-tags="problem-system impact-system impact-economics asset-infra" href="case-bewell.html">
+        <span class="num">02</span>
+        <div class="thumbnail bewell"><img class="mono" src="/images/bewell-watch.webp" srcset="/images/bewell-watch-small.webp 880w, /images/bewell-watch.webp 2000w" sizes="(max-width:720px) 94vw, 32vw" style="object-position:56% 49%" alt="" loading="lazy"></div>
+        <div><h2>BeWell Medical</h2><p>Launching a portal for patients and partners</p></div>
+        <svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg>
+      </a>
+    <a class="entry case-card" data-tags="problem-system impact-economics asset-segment" href="case-procter.html">
+        <span class="num">03</span>
+        <div class="thumbnail procter"><img class="mono" src="/images/pg-products.webp" srcset="/images/pg-products-small.webp 820w, /images/pg-products.webp 1920w" sizes="(max-width:720px) 94vw, 32vw" style="object-position:50% 50%" alt="" loading="lazy"></div>
+        <div><h2>P&amp;G / ALIDI</h2><p>Choosing which products to advertise on marketplaces</p></div>
+        <svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg>
+      </a>
+    <a class="entry case-card" data-tags="problem-displaced impact-market asset-segment" href="case-nycwc.html">
+        <span class="num">04</span>
+        <div class="thumbnail nycwc"><img class="mono" src="/images/cruise.webp" srcset="/images/cruise-small.webp 820w, /images/cruise.webp 1600w" sizes="(max-width:720px) 94vw, 32vw" style="object-position:50% 64%" alt="" loading="lazy"></div>
+        <div><h2>NYC Water Cruises</h2><p>A sightseeing cruise and a night to celebrate</p></div>
+        <svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg>
+      </a>
+    <a class="entry case-card" data-tags="problem-system impact-system asset-infra" href="case-fmcg-mda.html">
+        <span class="num">05</span>
+        <div class="thumbnail fmcg-mda"><img class="mono" src="/images/mondelez-range.webp"  style="object-position:50% 68%" alt="" loading="lazy"></div>
+        <div><h2>Mondelēz</h2><p>Keeping product descriptions consistent across retailers</p></div>
+        <svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg>
+      </a>
+    <a class="entry case-card" data-tags="problem-displaced impact-market asset-segment" href="case-vivienne.html">
+        <span class="num">06</span>
+        <div class="thumbnail vivienne"><img class="mono" src="/images/cabaret.webp"  style="object-position:50% 53%" alt="" loading="lazy"></div>
+        <div><h2>Vivienne Sabó</h2><p>Finding room to grow in mid-priced cosmetics</p></div>
+        <svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg>
+      </a>
+    <a class="entry case-card" data-tags="problem-leakage impact-market asset-route" href="case-borges.html">
+        <span class="num">07</span>
+        <div class="thumbnail borges"><img class="mono" src="/images/borges-oil.webp" srcset="/images/borges-oil-small.webp 820w, /images/borges-oil.webp 1142w" sizes="(max-width:720px) 94vw, 32vw" style="object-position:50% 62%" alt="" loading="lazy"></div>
+        <div><h2>Borges</h2><p>Selling olive oil during a live cooking show</p></div>
+        <svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg>
+      </a>
+    <a class="entry case-card" data-tags="problem-leakage impact-market asset-segment" href="case-fragrance.html">
+        <span class="num">08</span>
+        <div class="thumbnail fragrance"><img class="mono" src="/images/le-male.webp" srcset="/images/le-male-small.webp 820w, /images/le-male.webp 1700w" sizes="(max-width:720px) 94vw, 32vw" style="object-position:50% 47%" alt="" loading="lazy"></div>
+        <div><h2>PUIG</h2><p>Helping shoppers choose a scent online</p></div>
+        <svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg>
+      </a>
     </main>
-
-    <script type="module" src="/src/main.js"></script>
+  <footer id="contact">
+      <div class="wrap">
+        <div class="farewell">
+          <span class="emblem" aria-hidden="true"></span>
+          <p>What would you like to work on?</p>
+          <a class="cta" href="mailto:hello@gpaul.xyz" data-discuss="">Discuss a project <svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+        <div class="credits">
+          <a href="./">Pavel Guliaev</a><a href="mailto:hello@gpaul.xyz">hello@gpaul.xyz</a>
+          <a class="text-link" href="#top">Back to top ↑</a>
+        </div>
+      </div>
+    </footer>
+    <dialog aria-labelledby="dialog-title" data-subject="Consulting and implementation">
+    <button class="close" type="button" aria-label="Close"><svg viewBox="0 0 24 24" class="arrow" aria-hidden="true"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+    <h2 id="dialog-title">Discuss a project</h2>
+    <p>What does your business do? What would you like to change? A few sentences will help me prepare for our conversation.</p>
+    <a class="cta" id="mail" href="mailto:hello@gpaul.xyz">Email Pavel <svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg></a>
+    <div class="links">
+      <span class="mail">hello@gpaul.xyz</span>
+      <button class="copy" type="button" aria-live="polite" data-copied="Email copied" data-fallback="Copy the selected email">Copy email</button>
+    </div>
+  </dialog>
+<script type="module" src="/src/site.js"></script>
+  <script type="module" src="/src/catalog.js"></script>
 </body>
-
 </html>

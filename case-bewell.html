@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" type="image/png" href="/favicon.png">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
     <title>BeWell Medical patient and partner portal | Pavel Guliaev</title>
     <link rel="canonical" href="https://www.gpaul.xyz/case-bewell.html">
     <link rel="alternate" hreflang="en" href="https://www.gpaul.xyz/case-bewell.html">
@@ -21,14 +21,14 @@
     <meta property="og:locale:alternate" content="ru_RU">
     <meta property="article:published_time" content="2024-01-15">
     <meta property="article:modified_time" content="2026-12-20">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,600;1,600&display=swap"
-        rel="stylesheet">
-
-    <!-- GEO / AI Schema -->
+    <meta property="og:image" content="https://www.gpaul.xyz/images/bewell-watch.webp">
+    <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;550;600;650&amp;display=swap">
+  <link rel="stylesheet" href="/src/system.css">
+  <link rel="stylesheet" href="/src/cases.css">
+  <link rel="stylesheet" href="/src/reading.css">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -81,7 +81,8 @@
           "dateModified": "2026-12-20",
           "workTranslation": {
             "@id": "https://www.gpaul.xyz/ru/case-bewell.html#article"
-          }
+          },
+          "image": "https://www.gpaul.xyz/images/bewell-watch.webp"
         },
         {
           "@type": "BreadcrumbList",
@@ -130,163 +131,6 @@
       ]
     }
     </script>
-
-    <style>
-        .article-wrapper {
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 120px 20px 100px 20px;
-            position: relative;
-            z-index: 2;
-        }
-
-        .article-header {
-            margin-bottom: 80px;
-            border-bottom: 1px solid var(--border-color);
-            padding-bottom: 40px;
-        }
-
-        .article-meta {
-            display: flex;
-            gap: 20px;
-            font-family: var(--font-mono);
-            font-size: 10px;
-            color: var(--accent-green);
-            text-transform: uppercase;
-            letter-spacing: 0.1em;
-            margin-bottom: 20px;
-        }
-
-        h1.article-title {
-            font-family: 'Inter', sans-serif;
-            font-size: clamp(2.5rem, 5vw, 4rem);
-            font-weight: 700;
-            letter-spacing: -0.03em;
-            line-height: 1.1;
-            color: var(--text-main);
-            margin-bottom: 30px;
-        }
-
-        .article-lead {
-            font-size: 1.2rem;
-            line-height: 1.6;
-            color: var(--text-muted);
-            font-weight: 400;
-            max-width: 90%;
-        }
-
-        .chapter {
-            margin-bottom: 100px;
-            position: relative;
-            scroll-margin-top: 20vh;
-        }
-
-        .chapter-marker {
-            font-family: var(--font-mono);
-            font-size: 10px;
-            color: var(--text-dim);
-            text-transform: uppercase;
-            letter-spacing: 0.1em;
-            margin-bottom: 20px;
-            display: block;
-            border-left: 2px solid var(--accent-purple);
-            padding-left: 10px;
-        }
-
-        .chapter h2 {
-            font-size: 2rem;
-            color: var(--text-main);
-            margin-bottom: 30px;
-            font-weight: 600;
-        }
-
-        .text-block {
-            font-family: 'Inter', sans-serif;
-            font-size: 1.05rem;
-            line-height: 1.7;
-            color: #d1d5db;
-            margin-bottom: 30px;
-        }
-
-        .highlight-quote {
-            border-left: 2px solid var(--accent-green);
-            padding-left: 30px;
-            margin: 40px 0;
-            font-family: 'Playfair Display', serif;
-            font-size: 1.5rem;
-            font-style: italic;
-            color: #fff;
-            line-height: 1.4;
-        }
-
-        .stat-panel {
-            background: rgba(30, 41, 59, 0.4);
-            border: 1px solid rgba(148, 163, 184, 0.2);
-            border-radius: 12px;
-            padding: 30px;
-            margin: 40px 0;
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-            gap: 20px;
-        }
-
-        .stat-box .val {
-            font-family: var(--font-mono);
-            font-size: 2rem;
-            font-weight: 700;
-            color: var(--accent-green);
-        }
-
-        .stat-box .lbl {
-            font-family: var(--font-mono);
-            font-size: 10px;
-            color: var(--text-dim);
-            text-transform: uppercase;
-            margin-top: 5px;
-        }
-
-        .back-nav {
-            position: fixed;
-            top: 50%;
-            left: 40px;
-            transform: translateY(-50%);
-            display: flex;
-            flex-direction: column;
-            gap: 15px;
-            z-index: 20;
-        }
-
-        .nav-dot {
-            width: 8px;
-            height: 8px;
-            background: rgba(255, 255, 255, 0.2);
-            border-radius: 50%;
-            cursor: pointer;
-            transition: 0.3s;
-            border: 1px solid transparent;
-        }
-
-        .nav-dot:hover {
-            background: rgba(255, 255, 255, 0.5);
-        }
-
-        .nav-dot.active {
-            background: var(--accent-purple);
-            box-shadow: 0 0 10px var(--accent-purple);
-            transform: scale(1.2);
-        }
-
-        @media (max-width: 1024px) {
-            .back-nav {
-                display: none;
-            }
-
-            .article-wrapper {
-                padding-top: 100px;
-            }
-        }
-    </style>
-    <!-- Microsoft Clarity -->
     <script type="text/javascript">
         (function (c, l, a, r, i, t, y) {
             c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments) };
@@ -295,77 +139,76 @@
         })(window, document, "clarity", "script", "ugyxhfwceb");
     </script>
 </head>
-
-<body>
-
-    <div class="bg-wrapper">
-        <canvas id="webgl"></canvas>
-        <div class="glass-overlay"></div>
-    </div>
-
-    <nav class="ui-layer">
-        <div class="lang-switch"><span class="lang-opt active" aria-current="true">EN</span><a class="lang-opt" href="ru/case-bewell.html" lang="ru" hreflang="ru">RU</a></div>
-
-        <div class="ui-corner top-center">
-            <a href="./" style="text-decoration: none;">
-                <div class="logo-badge-lg">
-                    <span class="status-dot"></span>
-                    PAVEL GULIAEV
-                </div>
-            </a>
-        </div>
-
-        <div class="ui-corner bottom-center">
-            <div class="nav-group">
-                <a href="./" class="nav-item" aria-label="Home">
-                    <svg class="home-icon-svg" viewBox="0 0 24 24">
-                        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
-                        <polyline points="9 22 9 12 15 12 15 22"></polyline>
-                    </svg>
-                </a>
-                <a href="cases.html" class="nav-item item-cases">Cases</a>
-                <a href="experience.html" class="nav-item item-exp">Experience</a>
-                <a href="configurator.html" class="nav-item item-config">Logic</a>
-            </div>
-        </div>
-
-        <div class="ui-corner top-right">
-            <a href="experience.html" class="nav-item"
-                style="color: var(--text-dim); text-transform: uppercase; text-decoration: none;">[ CLOSE LOG ]</a>
-        </div>
-
+<body id="top">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M2 12H21M13 4l8 8-8 8"/></symbol>
+  </svg>
+  <header class="wrap">
+    <a class="brand" href="./" aria-label="Pavel Guliaev, home">
+      <img src="/mark.svg" alt="" width="57" height="29"><span>Pavel Guliaev</span>
+    </a>
+    <nav aria-label="Navigation">
+      <a href="cases.html">Work</a>
+      <a href="./#services">How I work</a>
+      <a href="./#about">About</a>
+      <div class="language" role="group" aria-label="Language"><a href="ru/case-bewell.html" lang="ru" hreflang="ru" aria-label="Русский">RU</a><span aria-current="true" lang="en" aria-label="English">EN</span></div>
     </nav>
-
-    <!-- Side Navigation Indicators -->
-    <div class="back-nav">
-        <div class="nav-dot active" data-target="intro"></div>
-        <div class="nav-dot" data-target="ch1"></div>
-        <div class="nav-dot" data-target="ch2"></div>
-        <div class="nav-dot" data-target="ch3"></div>
-        <div class="nav-dot" data-target="ch4"></div>
-        <div class="nav-dot" data-target="ch5"></div>
-        <div class="nav-dot" data-target="summary"></div>
+    <a class="text-link" href="#contact" data-discuss="Product and growth strategy">Email Pavel <svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg></a>
+  </header>
+  <main class="study bewell">
+      <div class="cover" id="intro">
+        <img class="mono" src="/images/bewell-watch.webp" srcset="/images/bewell-watch-small.webp 880w, /images/bewell-watch.webp 2000w" sizes="100vw" style="object-position:56% 49%" alt="A BeWell watch on a wrist" fetchpriority="high">
+        <div class="wrap">
+          <div class="folio"><a href="cases.html">Project 02 / 08</a><span>Medical devices · USA</span></div>
+          <h1>BeWell Medical</h1><a href="#brief" class="jump" aria-label="Skip to the brief"><svg class="arrow down" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      </div>
+      <article id="brief" class="wrap">
+        <div class="lead">
+          <div class="outcome"><strong>+30%</strong><span>sales growth at BeWell in six months</span></div>
+          <div><h2>Launching a portal for patients and partners</h2><p>BeWell makes emergency response devices. Older adults can sign up directly or through their insurer. I was responsible for growing both channels and leading the development of a portal for families and partners.</p></div>
+        </div>
+        <figure class="devices">
+    <div><img src="/images/bewell-base.webp" alt="" loading="lazy">
+      <span><small>01</small> Home base unit</span></div><div><img src="/images/bewell-pendant.webp" alt="" loading="lazy">
+      <span><small>02</small> SOS pendant</span></div><div><img src="/images/bewell-wrist.webp" alt="" loading="lazy">
+      <span><small>03</small> Watch</span></div>
+  </figure>
+        <div class="interventions">
+          <h2>What changed</h2>
+          <div><h3><span>01</span>Product development</h3><p>I mapped what patients and partners needed to do in their accounts, wrote the requirements and led the engineering team through the initial release. We connected the portal to device data through an API.</p></div><div><h3><span>02</span>Growth strategy</h3><p>I built the marketing function from scratch. Alongside our work with insurers and senior centers, we launched direct online sales, simplified checkout and tailored our emails to different customer groups.</p></div>
+        </div>
+      </article>
+      <section class="dark insight" id="result">
+        <figure class="wrap">
+          <h2>Six months at BeWell</h2>
+          <div class="balance">
+      <div class="balance-line">
+        <span>Sales</span><strong>+30%</strong>
+        <div class="balance-track" aria-hidden="true"><i style="left:33.333333333333336%;width:50%"></i></div>
+      </div><div class="balance-line">
+        <span>Return on investment (ROI)</span><strong>+40%</strong>
+        <div class="balance-track" aria-hidden="true"><i style="left:33.333333333333336%;width:66.66666666666667%"></i></div>
+      </div><div class="balance-line">
+        <span>Checkout abandonment</span><strong>−15%</strong>
+        <div class="balance-track" aria-hidden="true"><i style="left:8.333333333333334%;width:25%"></i></div>
+      </div>
+      <div class="balance-scale" aria-hidden="true"><span>−20%</span><span>0</span><span>+20%</span><span>+40%</span></div>
     </div>
+          <figcaption><span>BeWell reports for Q3 and Q4</span><p>We launched several initiatives during this period. The chart shows the combined results of changes to the product and marketing.</p></figcaption>
+        </figure>
+      </section>
+      <div class="wrap">
+        <div class="diptych"><img loading="lazy" src="/images/bewell-outdoors.webp" alt="BeWell watch and pendant on a walk by the water"><img loading="lazy" src="/images/bewell-home.webp" alt="A BeWell home base unit in a living room"></div>
 
-    <main id="smooth-wrapper">
-        <div class="article-wrapper">
-
-            <header class="article-header" id="intro">
-                <div class="article-meta">
-                    <span>CASE STUDY</span>
-                    <span>//</span>
-                    <span>MEDTECH</span>
-                    <span>//</span>
-                    <span>2024</span>
-                </div>
-                <h1 class="article-title">BeWell Medical patient and partner portal</h1>
-                <p class="article-lead">
+        <details class="long-read" id="full">
+          <summary>Full case study<span aria-hidden="true"></span></summary>
+          <article class="manuscript">
+            <h2>BeWell Medical patient and partner portal</h2>
+            <p class="article-lead">
                     How we turned a hardware startup into an ecosystem by fixing the route, not the engine. This is a
                     story about "The Void," physical billboards, and the shift from B2C gadgets to B2B infrastructure.
                 </p>
-            </header>
-
-            <article>
                 <p class="text-block">I led growth at BeWell and managed the engineering team that built the patient and partner portal. I wrote the requirements and led the first release. Across six months of product and marketing changes, sales grew 30%.</p>
                 <div class="chapter" id="ch1">
                     <span class="chapter-marker">01 // THE ESSENCE</span>
@@ -382,8 +225,7 @@
                     <div class="diagram-container">
                         <span class="diagram-label">FIG 1.0 // VALUE ARCHITECTURE</span>
                         <div class="stack-visual">
-                            <div class="stack-layer"
-                                style="border-color: var(--accent-purple); background: rgba(168,85,247,0.05);">
+                            <div class="stack-layer">
                                 <span class="layer-name">THE PORTAL (ECOSYSTEM)</span>
                                 <span class="layer-val">High Margin / B2B</span>
                             </div>
@@ -393,7 +235,7 @@
                                 <span class="layer-val">Recurring Revenue</span>
                             </div>
                             <div class="stack-arrow"></div>
-                            <div class="stack-layer" style="opacity: 0.7;">
+                            <div class="stack-layer">
                                 <span class="layer-name">HARDWARE (ENTRY POINT)</span>
                                 <span class="layer-val">Commodity</span>
                             </div>
@@ -406,8 +248,6 @@
                     </p>
                 </div>
 
-                <!-- ... Rest of content same as before ... -->
-                <!-- Copy pasting previous chapters 2-5 and summary to ensure full file integrity -->
                 <div class="chapter" id="ch2">
                     <span class="chapter-marker">02 // THE VOID</span>
                     <h2>An Empty Construction Site</h2>
@@ -422,7 +262,6 @@
                         of our new ambition. It wasn't about drama; it was the realization that if I didn't architect
                         the system, it simply wouldn't exist.</p>
                 </div>
-
                 <div class="chapter" id="ch3">
                     <span class="chapter-marker">03 // THE ARCHITECTURE</span>
                     <h2>Repairing the Route, Not the Engine</h2>
@@ -434,18 +273,15 @@
                             the product. Fix the route.</strong></p>
                     <div class="diagram-container">
                         <span class="diagram-label">FIG 2.0 // THE "BROKEN ROUTE" FIX</span>
-                        <div style="margin-bottom: 15px; font-size: 11px; color: #64748b;"><strong
-                                style="color: #ef4444;">BEFORE:</strong> Traffic → Landing Page → <span
-                                style="text-decoration: line-through;">Black Hole</span></div>
+                        <div><strong>BEFORE:</strong> Traffic → Landing Page → <span>Black Hole</span></div>
                         <div class="flow-visual">
                             <div class="flow-node">R&D DATA</div>
                             <div class="flow-connector"></div>
-                            <div class="flow-node" style="border-color: #fff; color: #fff;">END-TO-END ANALYTICS</div>
+                            <div class="flow-node">END-TO-END ANALYTICS</div>
                             <div class="flow-connector"></div>
                             <div class="flow-node">CRM ACTION</div>
                         </div>
-                        <div style="margin-top: 15px; font-size: 11px; color: #64748b; text-align: right;"><strong
-                                style="color: var(--accent-green);">AFTER:</strong> Seamless Feedback Loop</div>
+                        <div><strong>AFTER:</strong> Seamless Feedback Loop</div>
                     </div>
                     <p class="text-block">I connected the R&D data flow directly into our CRM. I aligned the contractors
                         so they weren't just executing tasks but building a cohesive journey. We didn't just "get
@@ -462,7 +298,6 @@
                         </div>
                     </div>
                 </div>
-
                 <div class="chapter" id="ch4">
                     <span class="chapter-marker">04 // PHYSICAL FRICTION</span>
                     <h2>The Permanent Billboard</h2>
@@ -472,7 +307,6 @@
                         a website is transient. A kiosk standing in a hallway is a fact. It is a permanent billboard
                         that lives where the problem is most acute.</p>
                 </div>
-
                 <div class="chapter" id="ch5">
                     <span class="chapter-marker">05 // THE SCALE</span>
                     <h2>From Gadget to Infrastructure</h2>
@@ -485,7 +319,6 @@
                         being a "vendor of boxes" to an "infrastructure provider." We moved from selling devices to
                         selling the ecosystem that manages safety. That is where the scale lies.</p>
                 </div>
-
                 <div class="summary-section" id="summary">
                     <div class="summary-header"><span>// FINAL EXECUTION LOG</span><span>STATUS: ALL SYSTEMS
                             OPERATIONAL</span></div>
@@ -537,7 +370,7 @@
                                 <div class="result-context">Driven by automated email flows and segmented retention
                                     logic.</div>
                             </div>
-                            <div style="margin-top: 20px;">
+                            <div>
                                 <div class="result-val">+40% <span class="trend-up">▲</span></div>
                                 <div class="result-lbl">ROI Efficiency</div>
                                 <div class="result-context">Cut wasteful spend on broad targeting.</div>
@@ -550,7 +383,7 @@
                                 <div class="result-lbl">Tier-1 Publications</div>
                                 <div class="result-context">Secured coverage in key medical & tech outlets.</div>
                             </div>
-                            <div style="margin-top: 20px;">
+                            <div>
                                 <div class="result-val">3M+ <span class="trend-up">▲</span></div>
                                 <div class="result-lbl">Monthly Reach</div>
                                 <div class="result-context">Cumulative audience exposure via articles and events.</div>
@@ -564,7 +397,7 @@
                                 <div class="result-context">Moved from "Invisible" to "Top 3" for high-intent keywords.
                                 </div>
                             </div>
-                            <div style="margin-top: 20px;">
+                            <div>
                                 <div class="result-val">-15% <span class="trend-up">▼</span></div>
                                 <div class="result-lbl">Checkout Drop-off</div>
                                 <div class="result-context">UX optimization of the cart flow.</div>
@@ -572,26 +405,42 @@
                         </div>
                     </div>
                 </div>
-            </article>
-
-            <div class="case-resources">
-                <p>By <a href="experience.html">Pavel Guliaev</a> · <a href="cases.html">All case studies</a></p>
-                <a href="case-monoblend.html">AI for coffee shop operations at Monoblend in NYC ↗</a>
-                <a href="ai-consulting.html">Plan an AI pilot and estimate payback ↗</a>
-            </div>
-
-            <div class="article-header"
-                style="border-top: 1px solid var(--border-color); border-bottom: none; padding-top: 40px; margin-top: 80px;">
-                <a href="experience.html" class="btn-glitch"
-                    style="text-decoration: none; display: inline-flex; align-items: center; gap: 10px; border: 1px solid var(--border-color); padding: 15px 30px; border-radius: 8px; color: var(--text-main); font-family: var(--font-mono); font-size: 12px; text-transform: uppercase;">
-                    ← Return to Experience Logs
-                </a>
-            </div>
-
+          </article>
+        </details>
+        <div class="tools">
+          <a class="text-link" href="case-monoblend.html">AI for coffee shop operations at Monoblend in NYC <svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a class="text-link" href="ai-consulting.html">Plan an AI pilot <svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg></a>
         </div>
+        <div class="references">
+          <a class="text-link" href="experience.html">By Pavel Guliaev <svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg></a>
+          <span>Photography by BeWell Medical</span>
+        </div>
+      </div>
     </main>
+  <footer id="contact">
+      <div class="wrap">
+        <div class="farewell">
+          <span class="emblem" aria-hidden="true"></span>
+          <p>What would your customers and partners like to do online?</p>
+          <a class="cta" href="mailto:hello@gpaul.xyz" data-discuss="Product and growth strategy">Discuss a project <svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+        <div class="credits">
+          <a href="./">Pavel Guliaev</a><a href="mailto:hello@gpaul.xyz">hello@gpaul.xyz</a>
+          <a class="text-link" href="case-procter.html">Next · P&amp;G / ALIDI <svg class="arrow " aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      </div>
+    </footer>
+    <dialog aria-labelledby="dialog-title" data-subject="Consulting and implementation">
+    <button class="close" type="button" aria-label="Close"><svg viewBox="0 0 24 24" class="arrow" aria-hidden="true"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+    <h2 id="dialog-title">Discuss a project</h2>
+    <p>What does your business do? What would you like to change? A few sentences will help me prepare for our conversation.</p>
+    <a class="cta" id="mail" href="mailto:hello@gpaul.xyz">Email Pavel <svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg></a>
+    <div class="links">
+      <span class="mail">hello@gpaul.xyz</span>
+      <button class="copy" type="button" aria-live="polite" data-copied="Email copied" data-fallback="Copy the selected email">Copy email</button>
+    </div>
+  </dialog>
+<script type="module" src="/src/site.js"></script>
 
-    <script type="module" src="/src/main.js"></script>
 </body>
-
 </html>

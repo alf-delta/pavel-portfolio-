@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" type="image/png" href="/favicon.png">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
     <title>Experience in AI systems, product and growth | Pavel Guliaev</title>
     <link rel="canonical" href="https://www.gpaul.xyz/experience.html">
     <link rel="alternate" hreflang="en" href="https://www.gpaul.xyz/experience.html">
@@ -19,14 +19,12 @@
     <meta property="og:type" content="website">
     <meta property="og:locale" content="en_US">
     <meta property="og:locale:alternate" content="ru_RU">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
-        rel="stylesheet">
-
-    <!-- GEO / AI Schema -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;550;600;650&amp;display=swap">
+  <link rel="stylesheet" href="/src/system.css">
+  <link rel="stylesheet" href="/src/cases.css">
+  <link rel="stylesheet" href="/src/reading.css">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -90,30 +88,6 @@
       ]
     }
     </script>
-
-    <style>
-        /* keep "EXPERIENCE" inside narrow screens */
-        .hero h1 {
-            font-size: clamp(2.6rem, 10vw, 9rem);
-        }
-
-        .job-site {
-            display: block;
-            font-family: var(--font-mono);
-            font-size: 11px;
-            color: var(--text-dim);
-            margin-top: 8px;
-            text-decoration: none;
-            letter-spacing: 0.05em;
-            transition: color 0.2s;
-        }
-
-        .job-site:hover {
-            color: var(--accent-purple);
-            text-shadow: 0 0 10px rgba(168, 85, 247, 0.4);
-        }
-    </style>
-    <!-- Microsoft Clarity -->
     <script type="text/javascript">
         (function (c, l, a, r, i, t, y) {
             c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments) };
@@ -122,62 +96,27 @@
         })(window, document, "clarity", "script", "ugyxhfwceb");
     </script>
 </head>
-
-<body>
-
-    <div class="bg-wrapper">
-        <canvas id="webgl"></canvas>
-        <div class="glass-overlay"></div>
-    </div>
-
-    <nav class="ui-layer">
-        <div class="lang-switch"><span class="lang-opt active" aria-current="true">EN</span><a class="lang-opt" href="ru/experience.html" lang="ru" hreflang="ru">RU</a></div>
-
-        <div class="ui-corner top-center">
-            <a href="./" style="text-decoration: none;">
-                <div class="logo-badge-lg">
-                    <span class="status-dot"></span>
-                    PAVEL GULIAEV
-                </div>
-            </a>
-        </div>
-
-        <div class="ui-corner bottom-center">
-            <div class="nav-group">
-                <a href="./" class="nav-item" aria-label="Home">
-                    <svg class="home-icon-svg" viewBox="0 0 24 24">
-                        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
-                        <polyline points="9 22 9 12 15 12 15 22"></polyline>
-                    </svg>
-                </a>
-                <a href="cases.html" class="nav-item item-cases">Cases</a>
-                <a href="experience.html" class="nav-item item-exp"
-                    style="opacity: 1; text-shadow: 0 0 10px rgba(52, 211, 153, 0.4);">Experience</a>
-                <a href="configurator.html" class="nav-item item-config">Logic</a>
-            </div>
-        </div>
-
-        <div class="ui-corner bottom-left">
-            MODE: <span class="loader-counter">READING</span>
-        </div>
-        <div class="ui-corner bottom-right">
-            SCROLL TO READ
-        </div>
+<body id="top">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M2 12H21M13 4l8 8-8 8"/></symbol>
+  </svg>
+  <header class="wrap">
+    <a class="brand" href="./" aria-label="Pavel Guliaev, home">
+      <img src="/mark.svg" alt="" width="57" height="29"><span>Pavel Guliaev</span>
+    </a>
+    <nav aria-label="Navigation">
+      <a href="cases.html">Work</a>
+      <a href="./#services">How I work</a>
+      <a href="./#about">About</a>
+      <div class="language" role="group" aria-label="Language"><a href="ru/experience.html" lang="ru" hreflang="ru" aria-label="Русский">RU</a><span aria-current="true" lang="en" aria-label="English">EN</span></div>
     </nav>
+    <a class="text-link" href="#contact" data-discuss="">Email Pavel <svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg></a>
+  </header>
+  <main class="wrap background">
+      <h1>Experience</h1>
+      <div class="tools"><a class="text-link" href="cases.html">All case studies <svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg></a><a class="text-link" href="ai-consulting.html">AI consulting <svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg></a></div>
+      <section class="experience-feed" id="experience">
 
-    <main id="smooth-wrapper">
-
-        <section class="hero" style="height: 60vh; min-height: 500px;">
-            <h1>PROFESSIONAL<br>EXPERIENCE</h1>
-            <p class="hero-desc">
-                A detailed breakdown of systems built, crises managed, and revenue generated across key roles.
-            </p>
-            <div class="scroll-down-line"></div>
-        </section>
-
-        <section class="experience-feed" id="experience" style="padding-top: 50px;">
-
-            <!-- MONOBLEND -->
             <div class="job-block">
                 <div class="job-sticky-side">
                     <div class="timeline-visual">
@@ -186,22 +125,19 @@
                     </div>
                     <div class="job-meta">
                         <div class="case-id">HOSPITALITY // AI-NATIVE OPERATIONS</div>
-                        <h3 class="job-company">Monoblend</h3>
+                        <h2 class="job-company">Monoblend</h2>
                         <div class="job-title">Business Systems Architect &amp; Operator</div>
                     </div>
                 </div>
-
                 <div class="job-scroll-content">
                     <div class="content-card">
                         <div class="card-label">THE CONTEXT</div>
                         <p>Independent food service businesses usually run on a patchwork of third-party tools: POS, inventory, finance, staff management, training and production each sit in a separate environment. The business adapts its processes to those tools, pays for a stack of subscriptions and connects the systems by hand. At Monoblend, a specialty coffee shop and roastery in Chelsea, NYC, I took a different approach before opening day: build the infrastructure around the business itself.</p>
                     </div>
-
                     <div class="content-card">
                         <div class="card-label">THE ARCHITECTURE</div>
                         <p>I designed, built and deployed the company's own management ecosystem, using AI both as the development tool and, through LLM API integrations, as a working component inside the systems. It covers five domains: Financial Intelligence (Square integration, P&amp;L, natural-language AI assistant), Inventory &amp; Procurement, Workforce &amp; Operations, Production &amp; Knowledge Management, and Brand &amp; Physical Infrastructure. In our <a class="case-link" href="case-monoblend.html#media">New to The Street interview on Bloomberg Television</a>, we explained how SyncMeOn turns inventory data into a draft order for the team to approve.</p>
                     </div>
-
                     <div class="content-card kpi-highlight">
                         <div class="card-label">SYSTEM OUTPUT</div>
                         <div class="kpi-grid">
@@ -219,17 +155,14 @@
                             </div>
                         </div>
                     </div>
-
-                    <div style="margin-top: 10px; display: flex;">
-                        <a href="case-monoblend.html" class="btn-glitch" style="width: 100%; justify-content: center;">
+                    <div>
+                        <a href="case-monoblend.html" class="btn-glitch">
                             [ OPEN CASE STUDY ]
                         </a>
                     </div>
                 </div>
             </div>
-            <!-- /MONOBLEND -->
 
-            <!-- 1. BeWell -->
             <div class="job-block">
                 <div class="job-sticky-side">
                     <div class="timeline-visual">
@@ -238,12 +171,11 @@
                     </div>
                     <div class="job-meta">
                         <div class="case-id">MEDTECH // NEW YORK, NY</div>
-                        <h3 class="job-company">BeWell Medical</h3>
+                        <h2 class="job-company">BeWell Medical</h2>
                         <div class="job-title">Senior Manager of<br>Marketing Strategy</div>
                         <a href="https://bewellalert.com" target="_blank" class="job-site">bewellalert.com ↗</a>
                     </div>
                 </div>
-
                 <div class="job-scroll-content">
                     <div class="content-card">
                         <div class="card-label">THE CONTEXT</div>
@@ -253,7 +185,6 @@
                             like a scalable enterprise.
                         </p>
                     </div>
-
                     <div class="content-card">
                         <div class="card-label">THE ARCHITECTURE</div>
                         <p>
@@ -262,7 +193,6 @@
                             capture enterprise clients, and automated the entire user journey.
                         </p>
                     </div>
-
                     <div class="content-card kpi-highlight">
                         <div class="card-label">SYSTEM OUTPUT</div>
                         <div class="kpi-grid">
@@ -280,20 +210,15 @@
                             </div>
                         </div>
                     </div>
-
-                    <div style="margin-top: 10px; display: flex;">
-                        <a href="case-bewell.html" class="btn-glitch" style="width: 100%; justify-content: center;">
+                    <div>
+                        <a href="case-bewell.html" class="btn-glitch">
                             [ OPEN CASE STUDY ]
                         </a>
                     </div>
                 </div>
             </div>
 
-            <!-- Other jobs follow similar structure (shortened for brevity, use previous experience.html content for other blocks) -->
-            <!-- ... -->
 
-            <!-- 2. Yandex -->
-            <!-- 2. Yandex -->
             <div class="job-block">
                 <div class="job-sticky-side">
                     <div class="timeline-visual">
@@ -302,7 +227,7 @@
                     </div>
                     <div class="job-meta">
                         <div class="case-id">EDTECH // METHODOLOGY</div>
-                        <h3 class="job-company">Yandex Practicum</h3>
+                        <h2 class="job-company">Yandex Practicum</h2>
                         <div class="job-title">Author & Methodologist</div>
                         <a href="https://practicum.yandex.ru" target="_blank" class="job-site">practicum.yandex.ru ↗</a>
                     </div>
@@ -314,7 +239,6 @@
                             marketing actually generates revenue. Yandex needed a curriculum that moved beyond basics to
                             teach real operational logic: how to count, how to plan, and how to convert.</p>
                     </div>
-
                     <div class="content-card">
                         <div class="card-label">THE ARCHITECTURE</div>
                         <p>I focused on the fundamental math and logic of marketing. Instead of abstract theory, I
@@ -322,7 +246,6 @@
                             Unit Economics, and Performance Metrics. The goal was to teach students to build strategies
                             based on data, not just intuition.</p>
                     </div>
-
                     <div class="content-card kpi-highlight">
                         <div class="card-label">SYSTEM OUTPUT</div>
                         <div class="kpi-grid">
@@ -340,17 +263,13 @@
                             </div>
                         </div>
                     </div>
-
-                    <div style="margin-top: 10px; display: flex;">
-                        <a href="#" class="btn-glitch"
-                            style="width: 100%; justify-content: center; opacity: 0.5; pointer-events: none;">[ LOG
+                    <div>
+                        <a href="#" class="btn-glitch">[ LOG
                             LOCKED ]</a>
                     </div>
                 </div>
             </div>
 
-            <!-- 3. NYC Water Cruises -->
-            <!-- 3. NYC Water Cruises -->
             <div class="job-block">
                 <div class="job-sticky-side">
                     <div class="timeline-visual">
@@ -359,7 +278,7 @@
                     </div>
                     <div class="job-meta">
                         <div class="case-id">TOURISM // REPUTATION ARCHITECTURE</div>
-                        <h3 class="job-company">NYC Water Cruises</h3>
+                        <h2 class="job-company">NYC Water Cruises</h2>
                         <div class="job-title">Head of Growth<br>/ Strategist</div>
                         <a href="https://nycwatercruises.com" target="_blank" class="job-site">nycwatercruises.com ↗</a>
                     </div>
@@ -372,7 +291,6 @@
                             fleets. The challenge was to manufacture demand in a market where consumers operate on
                             "autopilot."</p>
                     </div>
-
                     <div class="content-card">
                         <div class="card-label">THE ARCHITECTURE</div>
                         <p>I engineered a "Dual-Layer" Brand Strategy. Instead of selling one service, I split the user
@@ -380,7 +298,6 @@
                             forced aggregators and media (like Time Out) to list the company twice, capturing both mass
                             traffic and high-margin emotional demand simultaneously.</p>
                     </div>
-
                     <div class="content-card kpi-highlight">
                         <div class="card-label">SYSTEM OUTPUT</div>
                         <div class="kpi-grid">
@@ -398,17 +315,14 @@
                             </div>
                         </div>
                     </div>
-
-                    <div style="margin-top: 10px; display: flex;">
-                        <a href="case-nycwc.html" class="btn-glitch" style="width: 100%; justify-content: center;">
+                    <div>
+                        <a href="case-nycwc.html" class="btn-glitch">
                             [ OPEN CASE STUDY ]
                         </a>
                     </div>
                 </div>
             </div>
 
-            <!-- 4. ALIDI -->
-            <!-- 4. ALIDI -->
             <div class="job-block">
                 <div class="job-sticky-side">
                     <div class="timeline-visual">
@@ -417,7 +331,7 @@
                     </div>
                     <div class="job-meta">
                         <div class="case-id">FMCG // INFRASTRUCTURE</div>
-                        <h3 class="job-company">ALIDI Group</h3>
+                        <h2 class="job-company">ALIDI Group</h2>
                         <div class="job-title">Digital Strategy Lead</div>
                         <a href="https://alidi.ru" target="_blank" class="job-site">alidi.ru ↗</a>
                     </div>
@@ -430,22 +344,19 @@
                             (P&G), and a 6-month data lag in Global Confectionery. The task was to turn a heavy
                             distributor into a agile digital operator.</p>
                     </div>
-
                     <div class="content-card">
                         <div class="card-label">THE ARCHITECTURE</div>
                         <p>I deployed three specific protocols for different asset classes:</p>
-                        <ul
-                            style="margin-top: 10px; padding-left: 20px; list-style-type: none; border-left: 2px solid var(--accent-purple);">
-                            <li style="margin-bottom: 8px;"><strong style="color: var(--text-main);">Demand
+                        <ul>
+                            <li><strong>Demand
                                     Engineering</strong>: Cleared Borges stock via "Live Commerce Waves" with
                                 trigger-based discounts.</li>
-                            <li style="margin-bottom: 8px;"><strong style="color: var(--text-main);">Portfolio
+                            <li><strong>Portfolio
                                     Repair</strong>: Used ABC/XYZ logic to fix P&G's funnel, cutting SKU clutter.</li>
-                            <li><strong style="color: var(--text-main);">Data Spine</strong>: Built a PIM backbone for
+                            <li><strong>Data Spine</strong>: Built a PIM backbone for
                                 Confectionery, reducing catalog latency from months to hours.</li>
                         </ul>
                     </div>
-
                     <div class="content-card kpi-highlight">
                         <div class="card-label">SYSTEM OUTPUT</div>
                         <div class="kpi-grid">
@@ -463,23 +374,20 @@
                             </div>
                         </div>
                     </div>
-
-                    <div style="margin-top: 10px; display: flex; flex-direction: column; gap: 8px;">
-                        <a href="case-procter.html" class="btn-glitch" style="width: 100%; justify-content: center;">
+                    <div>
+                        <a href="case-procter.html" class="btn-glitch">
                             CASE - PROCTER & GAMBLE ↗
                         </a>
-                        <a href="case-borges.html" class="btn-glitch" style="width: 100%; justify-content: center;">
+                        <a href="case-borges.html" class="btn-glitch">
                             CASE - BORGES STREAMS ↗
                         </a>
-                        <a href="case-fmcg-mda.html" class="btn-glitch" style="width: 100%; justify-content: center;">
+                        <a href="case-fmcg-mda.html" class="btn-glitch">
                             CASE - MONDELEZ PIM ↗
                         </a>
                     </div>
                 </div>
             </div>
 
-            <!-- 5. Socialist -->
-            <!-- 5. Socialist / Vivienne Sabó -->
             <div class="job-block">
                 <div class="job-sticky-side">
                     <div class="timeline-visual">
@@ -488,7 +396,7 @@
                     </div>
                     <div class="job-meta">
                         <div class="case-id">BEAUTY // CRISIS STRATEGY</div>
-                        <h3 class="job-company">Socialist Agency</h3>
+                        <h2 class="job-company">Socialist Agency</h2>
                         <div class="job-title">Head of E-com Department</div>
                         <a href="https://socialist.pro" target="_blank" class="job-site">socialist.pro ↗</a>
                     </div>
@@ -501,7 +409,6 @@
                             "mid-price vacuum" opened up between these extremes. While competitors engaged in a race to
                             the bottom, we saw a structural opportunity to own the middle ground.</p>
                     </div>
-
                     <div class="content-card">
                         <div class="card-label">THE ARCHITECTURE</div>
                         <p>I deployed a Segment-First Architecture. Instead of traditional brand bidding, I
@@ -510,7 +417,6 @@
                             vacuum where price met trust, we captured the audience migrating from both expensive and
                             cheap tiers.</p>
                     </div>
-
                     <div class="content-card kpi-highlight">
                         <div class="card-label">SYSTEM OUTPUT</div>
                         <div class="kpi-grid">
@@ -528,17 +434,14 @@
                             </div>
                         </div>
                     </div>
-
-                    <div style="margin-top: 10px; display: flex;">
-                        <a href="case-vivienne.html" class="btn-glitch" style="width: 100%; justify-content: center;">
+                    <div>
+                        <a href="case-vivienne.html" class="btn-glitch">
                             [ OPEN CASE STUDY ]
                         </a>
                     </div>
                 </div>
             </div>
 
-            <!-- 6. Publicis -->
-            <!-- 6. Publicis -->
             <div class="job-block">
                 <div class="job-sticky-side">
                     <div class="timeline-visual">
@@ -547,7 +450,7 @@
                     </div>
                     <div class="job-meta">
                         <div class="case-id">BEAUTY // JOURNEY ENGINEERING</div>
-                        <h3 class="job-company">Publicis Groupe</h3>
+                        <h2 class="job-company">Publicis Groupe</h2>
                         <div class="job-title">Group Head of Ecommerce Practice</div>
                         <a href="https://publicisgroupe.com" target="_blank" class="job-site">publicisgroupe.com ↗</a>
                     </div>
@@ -560,7 +463,6 @@
                             choice. The digital shelf was treated as a static catalog, failing to transmit the sensory
                             reality of the scent or trigger repeat purchases.</p>
                     </div>
-
                     <div class="content-card">
                         <div class="card-label">THE ARCHITECTURE</div>
                         <p>I deployed a Sensory Content Framework to translate olfactory notes into visual data, fixing
@@ -568,7 +470,6 @@
                             simple listings into Loyalty Loops. We stopped treating retail ecosystems as backdrops and
                             started using them as active retention engines with automated trigger mechanics.</p>
                     </div>
-
                     <div class="content-card kpi-highlight">
                         <div class="card-label">SYSTEM OUTPUT</div>
                         <div class="kpi-grid">
@@ -586,20 +487,39 @@
                             </div>
                         </div>
                     </div>
-
-                    <div style="margin-top: 10px; display: flex;">
-                        <a href="case-fragrance.html" class="btn-glitch" style="width: 100%; justify-content: center;">
+                    <div>
+                        <a href="case-fragrance.html" class="btn-glitch">
                             [ OPEN CASE STUDY ]
                         </a>
                     </div>
                 </div>
             </div>
-
         </section>
-
     </main>
+  <footer id="contact">
+      <div class="wrap">
+        <div class="farewell">
+          <span class="emblem" aria-hidden="true"></span>
+          <p>What would you like to work on?</p>
+          <a class="cta" href="mailto:hello@gpaul.xyz" data-discuss="">Discuss a project <svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+        <div class="credits">
+          <a href="./">Pavel Guliaev</a><a href="mailto:hello@gpaul.xyz">hello@gpaul.xyz</a>
+          <a class="text-link" href="#top">Back to top ↑</a>
+        </div>
+      </div>
+    </footer>
+    <dialog aria-labelledby="dialog-title" data-subject="Consulting and implementation">
+    <button class="close" type="button" aria-label="Close"><svg viewBox="0 0 24 24" class="arrow" aria-hidden="true"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+    <h2 id="dialog-title">Discuss a project</h2>
+    <p>What does your business do? What would you like to change? A few sentences will help me prepare for our conversation.</p>
+    <a class="cta" id="mail" href="mailto:hello@gpaul.xyz">Email Pavel <svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg></a>
+    <div class="links">
+      <span class="mail">hello@gpaul.xyz</span>
+      <button class="copy" type="button" aria-live="polite" data-copied="Email copied" data-fallback="Copy the selected email">Copy email</button>
+    </div>
+  </dialog>
+<script type="module" src="/src/site.js"></script>
 
-    <script type="module" src="/src/main.js"></script>
 </body>
-
 </html>

@@ -1,5 +1,3 @@
-import gsap from 'gsap';
-
 export class Configurator {
     constructor() {
         this.generateBtn = document.getElementById('generate-btn');
@@ -129,7 +127,7 @@ export class Configurator {
             }
         };
 
-        this.generateBtn.addEventListener('click', (e) => {
+        this.generateBtn.form.addEventListener('submit', (e) => {
             e.preventDefault();
 
             const type = document.getElementById('type').value;
@@ -170,7 +168,7 @@ export class Configurator {
                     <div class="outcome-block">
                         <div class="outcome-header">
                             <span>${out.titleHeader}</span>
-                            <span>PROJECTION</span>
+                            <span>${this.lang === 'ru' ? 'ПРОГНОЗ' : 'PROJECTION'}</span>
                         </div>
                         <div class="outcome-title">${out.title}</div>
                         <div class="outcome-desc">${out.desc}</div>
@@ -201,25 +199,7 @@ export class Configurator {
 
             this.outputDiv.style.display = 'block';
 
-            if (window.lenis) {
-                window.lenis.scrollTo(this.outputDiv, { offset: -50 });
-            } else {
-                this.outputDiv.scrollIntoView({ behavior: "smooth" });
-            }
-
-            const bar = document.querySelector('.processing-line');
-            const contentDiv = document.querySelector('.terminal-content');
-
-            if (contentDiv) contentDiv.style.opacity = '0';
-            if (bar) bar.style.width = '0%';
-
-            if (bar) {
-                gsap.to(bar, {
-                    width: '100%', duration: 1.0, ease: "power2.inOut", onComplete: () => {
-                        if (contentDiv) gsap.to(contentDiv, { opacity: 1, duration: 0.5 });
-                    }
-                });
-            }
+            this.outputDiv.scrollIntoView({ block: 'start' });
         });
     }
 }

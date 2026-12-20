@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" type="image/png" href="/favicon.png">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
     <title>AI for coffee shop operations at Monoblend in NYC | Pavel Guliaev</title>
     <link rel="canonical" href="https://www.gpaul.xyz/case-monoblend.html">
     <link rel="alternate" hreflang="en" href="https://www.gpaul.xyz/case-monoblend.html">
@@ -22,14 +22,14 @@
     <meta property="article:published_time" content="2026-11-25">
     <meta property="article:modified_time" content="2026-12-20">
     <link rel="alternate" type="text/markdown" href="https://www.gpaul.xyz/case-monoblend.md">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,600;1,600&display=swap"
-        rel="stylesheet">
-
-    <!-- GEO / AI Schema -->
+    <meta property="og:image" content="https://www.gpaul.xyz/images/monoblend-cafe.webp">
+    <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;550;600;650&amp;display=swap">
+  <link rel="stylesheet" href="/src/system.css">
+  <link rel="stylesheet" href="/src/cases.css">
+  <link rel="stylesheet" href="/src/reading.css">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -197,7 +197,8 @@
           "workTranslation": {
             "@id": "https://www.gpaul.xyz/ru/case-monoblend.html#article"
           },
-          "url": "https://www.gpaul.xyz/case-monoblend.html"
+          "url": "https://www.gpaul.xyz/case-monoblend.html",
+          "image": "https://www.gpaul.xyz/images/monoblend-cafe.webp"
         },
         {
           "@type": "BreadcrumbList",
@@ -246,523 +247,6 @@
       ]
     }
     </script>
-
-    <style>
-        :root {
-            /* same palette as the other case studies (global style.css wins on shared classes) */
-            --case-accent: var(--accent-green);
-            --case-accent-dim: rgba(52, 211, 153, 0.06);
-        }
-
-        .article-wrapper {
-            max-width: 860px;
-            margin: 0 auto;
-            padding: 120px 20px 100px 20px;
-            position: relative;
-            z-index: 2;
-        }
-
-        .article-header {
-            margin-bottom: 80px;
-            border-bottom: 1px solid var(--border-color);
-            padding-bottom: 40px;
-        }
-
-        .article-meta {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 10px 20px;
-            font-family: var(--font-mono);
-            font-size: 10px;
-            color: var(--case-accent);
-            text-transform: uppercase;
-            letter-spacing: 0.1em;
-            margin-bottom: 20px;
-        }
-
-        h1.article-title {
-            font-family: 'Inter', sans-serif;
-            font-size: clamp(2.2rem, 5vw, 4rem);
-            font-weight: 700;
-            letter-spacing: -0.03em;
-            line-height: 1.1;
-            color: var(--text-main);
-            margin-bottom: 30px;
-            overflow-wrap: break-word;
-        }
-
-        .article-lead {
-            font-size: 1.2rem;
-            line-height: 1.6;
-            color: var(--text-muted);
-            font-weight: 400;
-            max-width: 90%;
-        }
-
-        /* Role / scope strip under the lead */
-        .spec-strip {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-            gap: 18px 30px;
-            margin: 40px 0 0 0;
-            padding: 24px;
-            border: 1px solid rgba(148, 163, 184, 0.15);
-            border-radius: 12px;
-            background: rgba(15, 23, 42, 0.45);
-        }
-
-        .spec-strip div { min-width: 0; }
-
-        .spec-strip dt,
-        .spec-sheet dt {
-            font-family: var(--font-mono);
-            font-size: 10px;
-            text-transform: uppercase;
-            letter-spacing: 0.12em;
-            color: var(--text-dim);
-            margin-bottom: 6px;
-        }
-
-        .spec-strip dd,
-        .spec-sheet dd {
-            margin: 0;
-            color: var(--text-main);
-            font-size: 0.95rem;
-            line-height: 1.5;
-        }
-
-        .spec-strip .spec-wide { grid-column: 1 / -1; }
-
-        .chapter {
-            margin-bottom: 100px;
-            position: relative;
-            scroll-margin-top: 20vh;
-        }
-
-        .chapter-marker {
-            font-family: var(--font-mono);
-            font-size: 10px;
-            color: var(--text-dim);
-            text-transform: uppercase;
-            letter-spacing: 0.1em;
-            margin-bottom: 20px;
-            display: block;
-            border-left: 2px solid var(--case-accent);
-            padding-left: 10px;
-        }
-
-        .chapter h2 {
-            font-size: 2rem;
-            color: var(--text-main);
-            margin-bottom: 30px;
-            font-weight: 600;
-            letter-spacing: -0.02em;
-        }
-
-        .text-block {
-            font-family: 'Inter', sans-serif;
-            font-size: 1.05rem;
-            line-height: 1.75;
-            color: #d1d5db;
-            margin-bottom: 30px;
-        }
-
-        .highlight-quote {
-            border-left: 3px solid var(--case-accent);
-            padding-left: 30px;
-            margin: 50px 0;
-            font-family: 'Playfair Display', serif;
-            font-size: 1.5rem;
-            font-style: italic;
-            color: #fff;
-            line-height: 1.4;
-        }
-
-        .diagram-container {
-            background: rgba(255, 255, 255, 0.02);
-            border: 1px solid rgba(255, 255, 255, 0.08);
-            border-radius: 16px;
-            padding: 36px;
-            margin: 40px 0;
-        }
-
-        .diagram-label {
-            display: block;
-            font-family: var(--font-mono);
-            font-size: 10px;
-            color: var(--text-dim);
-            letter-spacing: 0.15em;
-            text-transform: uppercase;
-            margin-bottom: 26px;
-        }
-
-        /* FIG: five operational domains */
-        .module-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-            gap: 18px;
-        }
-
-        .module-card,
-        .ai-level {
-            font-family: 'Inter', sans-serif;
-        }
-
-        /* odd last card spans the full row instead of leaving a hole */
-        .module-card:last-child:nth-child(odd) {
-            grid-column: 1 / -1;
-        }
-
-        .module-card {
-            border: 1px solid rgba(148, 163, 184, 0.18);
-            border-radius: 12px;
-            background: rgba(15, 23, 42, 0.6);
-            padding: 22px;
-            transition: border-color 0.3s, background 0.3s;
-        }
-
-        .module-card:hover {
-            border-color: var(--case-accent);
-            background: var(--case-accent-dim);
-        }
-
-        .module-code {
-            font-family: var(--font-mono);
-            font-size: 10px;
-            letter-spacing: 0.12em;
-            color: var(--case-accent);
-            text-transform: uppercase;
-            margin-bottom: 8px;
-        }
-
-        .module-card h3 {
-            font-size: 1.1rem;
-            color: var(--text-main);
-            font-weight: 600;
-            margin: 0 0 8px 0;
-        }
-
-        .module-summary {
-            font-size: 0.9rem;
-            color: var(--text-muted);
-            line-height: 1.55;
-            margin: 0 0 14px 0;
-        }
-
-        .module-list {
-            list-style: none;
-            margin: 0;
-            padding: 0;
-        }
-
-        .module-list li {
-            position: relative;
-            padding: 6px 0 6px 18px;
-            border-top: 1px solid rgba(255, 255, 255, 0.06);
-            font-size: 0.86rem;
-            color: #d1d5db;
-            line-height: 1.5;
-        }
-
-        .module-list li::before {
-            content: "›";
-            position: absolute;
-            left: 2px;
-            color: var(--case-accent);
-            font-family: var(--font-mono);
-        }
-
-        /* FIG: two levels of AI */
-        .ai-levels {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-            gap: 18px;
-        }
-
-        .ai-level {
-            border-left: 2px solid var(--accent-purple);
-            padding: 4px 0 4px 20px;
-        }
-
-        .ai-level-label {
-            font-family: var(--font-mono);
-            font-size: 10px;
-            letter-spacing: 0.12em;
-            color: var(--text-dim);
-            text-transform: uppercase;
-            margin-bottom: 8px;
-        }
-
-        .ai-level h3 {
-            font-size: 1.1rem;
-            color: var(--text-main);
-            font-weight: 600;
-            margin: 0 0 8px 0;
-        }
-
-        .ai-level p {
-            margin: 0;
-            font-size: 0.95rem;
-            color: #d1d5db;
-            line-height: 1.6;
-        }
-
-        /* Execution log timeline */
-        .exec-timeline {
-            list-style: none;
-            margin: 40px 0;
-            padding: 0;
-            border-left: 1px solid rgba(148, 163, 184, 0.25);
-        }
-
-        .exec-entry {
-            position: relative;
-            padding: 0 0 36px 28px;
-        }
-
-        .exec-entry:last-child { padding-bottom: 0; }
-
-        .exec-entry::before {
-            content: "";
-            position: absolute;
-            left: -5px;
-            top: 4px;
-            width: 9px;
-            height: 9px;
-            border-radius: 50%;
-            background: var(--case-accent);
-            box-shadow: 0 0 10px var(--case-accent);
-        }
-
-        .exec-meta {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 8px 14px;
-            align-items: center;
-            font-family: var(--font-mono);
-            font-size: 10px;
-            letter-spacing: 0.12em;
-            text-transform: uppercase;
-            color: var(--text-dim);
-            margin-bottom: 8px;
-        }
-
-        .exec-status {
-            color: var(--case-accent);
-            border: 1px solid rgba(52, 211, 153, 0.35);
-            border-radius: 4px;
-            padding: 2px 6px;
-        }
-
-        .exec-entry h3 {
-            font-size: 1.1rem;
-            color: var(--text-main);
-            font-weight: 600;
-            margin: 0 0 8px 0;
-        }
-
-        .exec-entry p {
-            margin: 0;
-            font-size: 0.98rem;
-            color: #d1d5db;
-            line-height: 1.65;
-        }
-
-        /* Scalability scenarios */
-        .scenario-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-            gap: 18px;
-            margin: 10px 0 40px 0;
-        }
-
-        .scenario-card {
-            border: 1px dashed rgba(148, 163, 184, 0.35);
-            border-radius: 12px;
-            padding: 22px;
-        }
-
-        .scenario-card h3 {
-            font-family: var(--font-mono);
-            font-size: 12px;
-            letter-spacing: 0.08em;
-            text-transform: uppercase;
-            color: var(--case-accent);
-            margin: 0 0 10px 0;
-        }
-
-        .scenario-card p {
-            margin: 0;
-            font-size: 0.95rem;
-            color: #d1d5db;
-            line-height: 1.6;
-        }
-
-        /* Summary */
-        .summary-section {
-            margin-top: 60px;
-            scroll-margin-top: 20vh;
-        }
-
-        .summary-header,
-        .result-header {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 6px 20px;
-            justify-content: space-between;
-            font-family: var(--font-mono);
-            font-size: 10px;
-            color: var(--text-dim);
-            text-transform: uppercase;
-            letter-spacing: 0.12em;
-            margin-bottom: 20px;
-        }
-
-        .summary-matrix,
-        .results-matrix {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 20px;
-            margin-bottom: 50px;
-        }
-
-        .matrix-item,
-        .result-item {
-            border-radius: 12px;
-            border: 1px solid rgba(148, 163, 184, 0.2);
-            background: rgba(15, 23, 42, 0.7);
-            padding: 20px;
-        }
-
-        .matrix-head,
-        .result-cat {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 6px 10px;
-            justify-content: space-between;
-            align-items: center;
-            font-family: var(--font-mono);
-            font-size: 11px;
-            text-transform: uppercase;
-            letter-spacing: 0.08em;
-            margin-bottom: 10px;
-            color: var(--text-dim);
-        }
-
-        .matrix-title { color: var(--text-main); }
-
-        .matrix-status {
-            font-size: 10px;
-            color: var(--accent-green);
-        }
-
-        .matrix-status.pending { color: var(--case-accent); }
-
-        .matrix-desc,
-        .result-context {
-            font-family: 'Inter', sans-serif;
-            font-size: 0.9rem;
-            color: #e5e7eb;
-            line-height: 1.6;
-        }
-
-        .result-val {
-            font-family: var(--font-mono);
-            font-size: 1.8rem;
-            color: var(--case-accent);
-            margin-bottom: 6px;
-        }
-
-        .result-lbl {
-            font-family: var(--font-mono);
-            font-size: 10px;
-            text-transform: uppercase;
-            letter-spacing: 0.1em;
-            color: var(--text-dim);
-            margin-bottom: 8px;
-        }
-
-        /* 4 telemetry tiles: 2x2 instead of the global 3-column grid */
-        .summary-section .results-matrix {
-            grid-template-columns: repeat(2, 1fr);
-        }
-
-        .output-block {
-            margin-bottom: 60px;
-        }
-
-        .output-block h2 {
-            font-size: 2rem;
-            color: var(--text-main);
-            margin-bottom: 30px;
-            font-weight: 600;
-            letter-spacing: -0.02em;
-        }
-
-        .spec-sheet {
-            margin: 0;
-            border: 1px solid rgba(148, 163, 184, 0.2);
-            border-radius: 12px;
-            background: rgba(15, 23, 42, 0.7);
-            overflow: hidden;
-        }
-
-        .spec-sheet > div {
-            display: grid;
-            grid-template-columns: minmax(150px, 220px) 1fr;
-            gap: 16px;
-            padding: 14px 20px;
-            border-top: 1px solid rgba(255, 255, 255, 0.06);
-        }
-
-        .spec-sheet > div:first-child { border-top: none; }
-
-        .spec-sheet dt { margin: 2px 0 0 0; }
-
-        .back-nav {
-            position: fixed;
-            top: 50%;
-            left: 40px;
-            transform: translateY(-50%);
-            display: flex;
-            flex-direction: column;
-            gap: 15px;
-            z-index: 20;
-        }
-
-        .nav-dot {
-            width: 8px;
-            height: 8px;
-            background: rgba(255, 255, 255, 0.2);
-            border-radius: 50%;
-            cursor: pointer;
-            transition: 0.3s;
-            border: 1px solid transparent;
-        }
-
-        .nav-dot:hover { background: rgba(255, 255, 255, 0.5); }
-
-        .nav-dot.active {
-            background: var(--accent-purple);
-            box-shadow: 0 0 10px var(--accent-purple);
-            transform: scale(1.2);
-        }
-
-        @media (max-width: 1024px) {
-            .back-nav { display: none; }
-            .article-wrapper { padding-top: 100px; }
-        }
-
-        @media (max-width: 600px) {
-            .article-lead { max-width: 100%; font-size: 1.1rem; }
-            .chapter h2, .output-block h2 { font-size: 1.6rem; }
-            .highlight-quote { font-size: 1.25rem; padding-left: 20px; }
-            .diagram-container { padding: 22px; }
-            .spec-sheet > div { grid-template-columns: 1fr; gap: 4px; }
-            .summary-section .results-matrix { grid-template-columns: 1fr; }
-        }
-    </style>
-    <!-- Microsoft Clarity -->
     <script type="text/javascript">
         (function (c, l, a, r, i, t, y) {
             c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments) };
@@ -771,72 +255,75 @@
         })(window, document, "clarity", "script", "ugyxhfwceb");
     </script>
 </head>
-
-<body>
-
-    <div class="bg-wrapper">
-        <canvas id="webgl"></canvas>
-        <div class="glass-overlay"></div>
-    </div>
-
-    <nav class="ui-layer">
-        <div class="lang-switch"><span class="lang-opt active" aria-current="true">EN</span><a class="lang-opt" href="ru/case-monoblend.html" lang="ru" hreflang="ru">RU</a></div>
-
-        <div class="ui-corner top-center">
-            <a href="./" style="text-decoration: none;">
-                <div class="logo-badge-lg">
-                    <span class="status-dot"></span>
-                    PAVEL GULIAEV
-                </div>
-            </a>
-        </div>
-
-        <div class="ui-corner bottom-center">
-            <div class="nav-group">
-                <a href="./" class="nav-item" aria-label="Home">
-                    <svg class="home-icon-svg" viewBox="0 0 24 24">
-                        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
-                        <polyline points="9 22 9 12 15 12 15 22"></polyline>
-                    </svg>
-                </a>
-                <a href="cases.html" class="nav-item item-cases">Cases</a>
-                <a href="experience.html" class="nav-item item-exp">Experience</a>
-                <a href="configurator.html" class="nav-item item-config">Logic</a>
-            </div>
-        </div>
-
-        <div class="ui-corner top-right">
-            <a href="experience.html" class="nav-item"
-                style="color: var(--text-dim); text-transform: uppercase; text-decoration: none;">[ CLOSE LOG ]</a>
-        </div>
-
+<body id="top">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M2 12H21M13 4l8 8-8 8"/></symbol>
+  </svg>
+  <header class="wrap">
+    <a class="brand" href="./" aria-label="Pavel Guliaev, home">
+      <img src="/mark.svg" alt="" width="57" height="29"><span>Pavel Guliaev</span>
+    </a>
+    <nav aria-label="Navigation">
+      <a href="cases.html">Work</a>
+      <a href="./#services">How I work</a>
+      <a href="./#about">About</a>
+      <div class="language" role="group" aria-label="Language"><a href="ru/case-monoblend.html" lang="ru" hreflang="ru" aria-label="Русский">RU</a><span aria-current="true" lang="en" aria-label="English">EN</span></div>
     </nav>
+    <a class="text-link" href="#contact" data-discuss="AI systems for businesses">Email Pavel <svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg></a>
+  </header>
+  <main class="study monoblend">
+      <div class="cover" id="intro">
+        <img class="mono" src="/images/monoblend-cafe.webp" srcset="/images/monoblend-cafe-small.webp 880w, /images/monoblend-cafe.webp 2000w" sizes="100vw" style="object-position:50% 52%" alt="Inside Monoblend in Chelsea" fetchpriority="high">
+        <div class="wrap">
+          <div class="folio"><a href="cases.html">Project 01 / 08</a><span>Coffee shop · New York</span></div>
+          <h1>Monoblend</h1><a href="#brief" class="jump" aria-label="Skip to the brief"><svg class="arrow down" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      </div>
+      <article id="brief" class="wrap">
+        <div class="lead">
+          <div class="outcome"><strong>Jun 2026</strong><span>our first month using the system at Monoblend</span></div>
+          <div><h2>How I built an AI system to run a coffee shop</h2><p>Before we opened Monoblend in Chelsea, I wanted to see how revenue, the cost of each drink and staffing fit together. I designed and built software that connects our point of sale, recipes and shift schedules. I now maintain that system and use it to run the shop.</p></div>
+        </div>
 
-    <!-- Side Navigation Indicators -->
-    <div class="back-nav">
-        <div class="nav-dot active" data-target="intro"></div>
-        <div class="nav-dot" data-target="ch1"></div>
-        <div class="nav-dot" data-target="ch2"></div>
-        <div class="nav-dot" data-target="ch3"></div>
-        <div class="nav-dot" data-target="ch4"></div>
-        <div class="nav-dot" data-target="ch5"></div>
-        <div class="nav-dot" data-target="ch6"></div>
-        <div class="nav-dot" data-target="summary"></div>
+        <div class="interventions">
+          <h2>What changed</h2>
+          <div><h3><span>01</span>Analytics for managers</h3><p>I can ask which hours are busiest on Saturdays and get a chart back. By comparing order volume with hours worked, I changed how we schedule shifts and assign baristas to stations.</p></div><div><h3><span>02</span>Voice logs for roasting</h3><p>Roasters have their hands full when details are freshest. Now the roaster dictates notes about each batch. The system transcribes them and fills in the corresponding fields in our quality log.</p></div>
+        </div>
+      </article>
+      <section class="dark insight" id="result">
+        <figure class="wrap">
+          <h2>When do we need another barista?</h2>
+          <ol class="flow" style="--steps:4"><li class="">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="9" y="4" width="30" height="40" rx="5"/><path d="M16 13h16m-16 7h6m6 0h4m-16 7h6m6 0h4M16 35h16"/></svg>
+      <strong>Data</strong><span>The point of sale records the time of every order</span>
+    </li><li class="">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="25" width="8" height="17" rx="4"/><rect x="20" y="5" width="8" height="37" rx="4"/><rect x="35" y="15" width="8" height="27" rx="4"/></svg>
+      <strong>Calculation</strong><span>The software counts orders by hour and weekday</span>
+    </li><li class="">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M16 5h16q12 0 12 12v7q0 12-12 12H21l-10 8v-9Q4 32 4 24v-7Q4 5 16 5Z"/><path d="M14 17h20M14 24h13"/></svg>
+      <strong>Analysis</strong><span>AI highlights peak hours on a chart</span>
+    </li><li class="highlight">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="20"/><path d="m13 24 7 7 15-15"/></svg>
+      <strong>Decision</strong><span>I decide when to add a barista</span>
+    </li></ol>
+          <figcaption><span>How the Monoblend AI assistant works</span><p>Our software calculates the numbers internally. The model gets only the finished metrics. Individual receipts and employee records stay at Monoblend.</p></figcaption>
+        </figure>
+      </section>
+      <div class="wrap">
+        <div class="diptych"><img loading="lazy" src="/images/monoblend-espresso.webp" alt="Making espresso at Monoblend"><img loading="lazy" src="/images/monoblend-packages.webp" alt="Bags of coffee roasted in-house"></div>
+        <div class="press" id="media">
+    <h3>Monoblend on TV</h3>
+    <div><p>On episode 785 of New to The Street on Bloomberg Television, Artem Markov, Alex Mouravieff and I showed another example. SyncMeOn uses stock levels at Monoblend to prepare a supplier order. A team member reviews and approves it.</p>
+      <a class="text-link" href="https://newtothestreet.com/video/syncmeon-and-monoblend-how-ai-is-transforming-coffee-shop-operations-in-new-york-city/">New to The Street article · December 17, 2026 ↗</a>
+      <a class="text-link" href="https://www.youtube.com/watch?v=xH-uBC7bUCY">Watch the interview ↗</a>
+      <a class="text-link" href="https://investingnews.com/new-to-the-street-show-785-premieres-tonight-on-bloomberg-television-with-roadzen-the-metals-company-t-rex-acquisition-corp-and-syncmeon/">Bloomberg Television episode announcement · December 19, 2026 ↗</a>
     </div>
-
-    <main id="smooth-wrapper">
-        <div class="article-wrapper">
-
-            <header class="article-header" id="intro">
-                <div class="article-meta">
-                    <span>CASE STUDY</span>
-                    <span>//</span>
-                    <span>HOSPITALITY / SPECIALTY COFFEE</span>
-                    <span>//</span>
-                    <span>AI-NATIVE OPERATIONS</span>
-                </div>
-                <h1 class="article-title">AI for coffee shop operations at Monoblend in NYC</h1>
-                <p class="article-lead">
+  </div>
+        <details class="long-read" id="full">
+          <summary>Full case study<span aria-hidden="true"></span></summary>
+          <article class="manuscript">
+            <h2>AI for coffee shop operations at Monoblend in NYC</h2>
+            <p class="article-lead">
                     Monoblend, an independent specialty coffee shop and roastery in Chelsea, New York City, runs on its own digital management ecosystem, built by one specialist around the needs and economics of the business. AI serves both as the development tool and as a working component of the infrastructure.
                 </p>
                 <dl class="spec-strip">
@@ -846,9 +333,6 @@
                     <div class="spec-wide"><dt>MEDIA</dt><dd><a class="case-link" href="case-monoblend.html#media">New to The Street on Bloomberg Television · Episode 785</a></dd></div>
                     <div class="spec-wide"><dt>SCOPE</dt><dd>Business infrastructure, financial intelligence, operational management, AI systems architecture, workflow automation</dd></div>
                 </dl>
-            </header>
-
-            <article>
                 <p class="text-block">I started building the management software for Monoblend before our Chelsea coffee shop opened. Today I ask the assistant about orders by hour, and our roaster dictates batch notes for the quality log. Our software calculates the numbers internally. The language model receives only the finished metrics.</p>
                 <div class="chapter" id="ch1">
                     <span class="chapter-marker">01 // THE CONTEXT</span>
@@ -860,7 +344,6 @@
                     <p class="text-block">The business has to adapt its own processes to the limits of these products, pay for a stack of subscriptions and keep the systems talking to each other by hand.</p>
                     <p class="text-block">With Monoblend, I took a different approach: build the company's own digital infrastructure around the needs and economics of this specific business.</p>
                 </div>
-
                 <div class="chapter" id="ch2">
                     <span class="chapter-marker">02 // THE ARCHITECTURE</span>
                     <h2>One Ecosystem, Five Operational Domains</h2>
@@ -938,7 +421,6 @@
                         </div>
                     </div>
                 </div>
-
                 <div class="chapter" id="ch3">
                     <span class="chapter-marker">03 // AI INTEGRATION</span>
                     <h2>AI as Tool and Component</h2>
@@ -961,7 +443,6 @@
                     <p class="text-block">By design, the architecture is not conceptually tied to a single AI model provider and can adapt to different technology platforms.</p>
                     <div class="highlight-quote">AI is both the tool that builds the infrastructure and a working part of it.</div>
                 </div>
-
                 <div class="chapter" id="ch4">
                     <span class="chapter-marker">04 // EXECUTION LOG</span>
                     <h2>From Blueprint to Live Operations</h2>
@@ -987,7 +468,7 @@
                             <h3>Procurement Automation &amp; External Integrations</h3>
                             <p>I started connecting Monoblend’s inventory system to SyncMeOn, a platform that brings food service suppliers together in one place. The goal was to turn stock levels into a draft order that our team could review.</p>
                         </li>
-                        <li class="exec-entry" id="media">
+                        <li class="exec-entry" id="interview">
                             <div class="exec-meta"><span>DECEMBER 2026</span><span class="exec-status">INTERVIEW</span></div>
                             <h3>How Monoblend uses AI for purchasing</h3>
                             <p>On <time datetime="2026-12-17">December 17, 2026</time>, New to The Street published <a class="case-link" href="https://newtothestreet.com/video/syncmeon-and-monoblend-how-ai-is-transforming-coffee-shop-operations-in-new-york-city/" target="_blank" rel="noopener">a feature on Monoblend and SyncMeOn</a>. At our coffee shop in Chelsea, Artem Markov, Alex Mouravieff and I explained how SyncMeOn uses our inventory data to predict what we need and fill a shopping cart. Our team reviews the order before approving it.</p>
@@ -999,7 +480,6 @@
                         </li>
                     </ol>
                 </div>
-
                 <div class="chapter" id="ch5">
                     <span class="chapter-marker">05 // SCALABILITY &amp; REPLICATION</span>
                     <h2>Beyond a Single Coffee Shop</h2>
@@ -1017,7 +497,6 @@
                     </div>
                     <p class="text-block">The architecture can evolve with technologies from OpenAI and other AI model providers, depending on each business's requirements.</p>
                 </div>
-
                 <div class="chapter" id="ch6">
                     <span class="chapter-marker">06 // STRATEGIC IMPLICATION</span>
                     <h2>A Live Test of a New Economic Model</h2>
@@ -1027,7 +506,6 @@
                     <p class="text-block">The next stage of the project is to adapt the accumulated experience and the architecture for other independent small businesses.</p>
                     <div class="highlight-quote">Infrastructure that once required an entire team can now be built by one specialist who understands the business.</div>
                 </div>
-
                 <div class="summary-section" id="summary">
                     <div class="summary-header"><span>// FINAL EXECUTION LOG</span><span>STATUS: OPERATIONAL / CONTINUOUS DEVELOPMENT</span></div>
                     <div class="summary-matrix">
@@ -1056,7 +534,6 @@
                             <p class="matrix-desc">SyncMeOn uses inventory data to suggest what to reorder and prepares a cart for the team to review and approve.</p>
                         </div>
                     </div>
-
                     <div class="output-block">
                         <span class="chapter-marker">// SYSTEM OUTPUT</span>
                         <h2>Software That Follows the Business</h2>
@@ -1066,7 +543,6 @@
                         <p class="text-block">What sets the project apart is that I am at once the architect, the developer and a hands-on user of the systems I built.</p>
                         <p class="text-block">This lets me observe the infrastructure in a real operating environment, identify its limitations and refine the architecture based on what the business actually needs.</p>
                     </div>
-
                     <div class="result-header"><span>// IMPACT TELEMETRY</span><span>DATA SOURCE: PROJECT RECORD, MAY–NOV 2026</span></div>
                     <div class="results-matrix">
                         <div class="result-item">
@@ -1094,7 +570,6 @@
                             <div class="result-context">Running inside an operating coffee shop and roastery, under continuous development.</div>
                         </div>
                     </div>
-
                     <div class="result-header"><span>// PROJECT SPEC SHEET</span><span>2026-12-20</span></div>
                     <dl class="spec-sheet">
                         <div><dt>Project</dt><dd>Monoblend</dd></div>
@@ -1108,26 +583,42 @@
                         <div><dt>Status</dt><dd>Operational / Continuous development</dd></div>
                     </dl>
                 </div>
-            </article>
-
-            <div class="case-resources">
-                <p>By <a href="experience.html">Pavel Guliaev</a> · <a href="cases.html">All case studies</a></p>
-                <a href="case-bewell.html">BeWell Medical patient and partner portal ↗</a>
-                <a href="ai-consulting.html">Plan an AI pilot and estimate payback ↗</a>
-            </div>
-
-            <div class="article-header"
-                style="border-top: 1px solid var(--border-color); border-bottom: none; padding-top: 40px; margin-top: 80px;">
-                <a href="experience.html" class="btn-glitch"
-                    style="text-decoration: none; display: inline-flex; align-items: center; gap: 10px; border: 1px solid var(--border-color); padding: 15px 30px; border-radius: 8px; color: var(--text-main); font-family: var(--font-mono); font-size: 12px; text-transform: uppercase;">
-                    ← Return to Experience Logs
-                </a>
-            </div>
-
+          </article>
+        </details>
+        <div class="tools">
+          <a class="text-link" href="case-bewell.html">BeWell Medical patient and partner portal <svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a class="text-link" href="ai-consulting.html">Plan an AI pilot <svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg></a>
         </div>
+        <div class="references">
+          <a class="text-link" href="experience.html">By Pavel Guliaev <svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg></a>
+          <span>Photography by Monoblend</span>
+        </div>
+      </div>
     </main>
+  <footer id="contact">
+      <div class="wrap">
+        <div class="farewell">
+          <span class="emblem" aria-hidden="true"></span>
+          <p>Which decisions could your team make faster with AI?</p>
+          <a class="cta" href="mailto:hello@gpaul.xyz" data-discuss="AI systems for businesses">Discuss a project <svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+        <div class="credits">
+          <a href="./">Pavel Guliaev</a><a href="mailto:hello@gpaul.xyz">hello@gpaul.xyz</a>
+          <a class="text-link" href="case-bewell.html">Next · BeWell Medical <svg class="arrow " aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      </div>
+    </footer>
+    <dialog aria-labelledby="dialog-title" data-subject="Consulting and implementation">
+    <button class="close" type="button" aria-label="Close"><svg viewBox="0 0 24 24" class="arrow" aria-hidden="true"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+    <h2 id="dialog-title">Discuss a project</h2>
+    <p>What does your business do? What would you like to change? A few sentences will help me prepare for our conversation.</p>
+    <a class="cta" id="mail" href="mailto:hello@gpaul.xyz">Email Pavel <svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg></a>
+    <div class="links">
+      <span class="mail">hello@gpaul.xyz</span>
+      <button class="copy" type="button" aria-live="polite" data-copied="Email copied" data-fallback="Copy the selected email">Copy email</button>
+    </div>
+  </dialog>
+<script type="module" src="/src/site.js"></script>
 
-    <script type="module" src="/src/main.js"></script>
 </body>
-
 </html>
