@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none" stroke-linecap="round">
+  <title>Pavel Guliaev — PG</title>
+  <rect width="1200" height="630" fill="#f0efe9"/>
+  <!-- Keep the homepage arch and mark inside the central square for compact previews. -->
+  <g transform="translate(330 54) scale(1.5)">
+    <path stroke="#ff5431" stroke-width="3.8" d="M3 344V180a177 177 0 1 1 354 0v134M12 344V180a168 168 0 1 1 336 0v164M21 344V180a159 159 0 1 1 318 0v164"/>
+    <circle cx="357" cy="341" r="3.75" fill="#ff5431"/>
+  </g>
+  <g transform="translate(429 245) scale(3)">
+    <g stroke="#1d1d20" stroke-width="10.5" stroke-linejoin="round">
+      <path d="M6.5 51V7.5h17a13 13 0 0 1 0 26h-17"/>
+      <path d="M87.7 13.8A21.5 21.5 0 1 0 94 29H76"/>
+    </g>
+    <circle cx="106.5" cy="49.8" r="6.3" fill="#ff5431"/>
+  </g>
+</svg>
