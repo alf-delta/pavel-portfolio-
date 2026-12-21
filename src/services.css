@@ -1,4 +1,4 @@
-.service-divider {border-top:1px solid #c8c7c1;padding-top:clamp(12px,1.6cqw,28px);margin-bottom:clamp(26px,4cqw,76px)}
+.service-divider {border-top:1px solid #c8c7c1;padding-top:var(--service-gap)}
 .service-picker {
   --pad:clamp(19px,3.05cqw,56px);
   --soft:#c8c8c5;
@@ -15,8 +15,8 @@
 /* The contour moves across labels. Invert text only where it crosses the ink. */
 .service-caption {
   display:flex;align-items:center;justify-content:space-between;gap:4px;min-width:0;
-  padding:clamp(15px,2cqw,34px) clamp(8px,1.45cqw,26px);
-  font-size:clamp(13px,1.69cqw,31px);font-weight:500;line-height:1.14;letter-spacing:-.032em;
+  min-height:var(--service-row);padding:0 clamp(8px,min(1.45cqw,2.25svh),26px);
+  font-size:clamp(13px,min(1.69cqw,2.6svh),31px);font-weight:500;line-height:1.14;letter-spacing:-.032em;
   mix-blend-mode:difference;color:white
 }
 .service-caption svg {display:block;width:1em;flex:none;aspect-ratio:1;stroke:currentColor;stroke-width:1.6;stroke-linecap:round}
@@ -104,20 +104,21 @@
   .service-outcome .cta {grid-column:1/-1}
   .service-picker {--pad:2.35cqw}
 }
-@container homepage (max-width:720px) {
-  .service-divider {padding-top:0}
+@media (max-width:720px) and (min-height:640px), (max-width:539px) {
   .service-picker {display:block;--pad:clamp(15px,4.6cqw,23px)}
   .service-picker.open .service-contour,.service-picker .service-tab::after,.service-caption br {display:none}
   .service-tab {width:100%;border-radius:0}
   .service-tab[aria-expanded=true] {background:var(--ink);border-radius:22px 22px 0 0}
   .service-caption {
-    min-height:56px;mix-blend-mode:normal;padding:15px 2px;color:var(--ink);
-    font-size:17px;line-height:1.2;border-bottom:1px solid #c8c7c1
+    mix-blend-mode:normal;padding:0 2px;color:var(--ink);
+    font-size:clamp(15px,2svh,17px);line-height:1.2;border-bottom:1px solid #c8c7c1
   }
   .service-tab[aria-expanded=true] .service-caption {color:var(--paper);border-color:transparent;padding-inline:var(--pad)}
   .service-tab[aria-expanded=true] svg {color:var(--signal)}
   .service-picker.open .service-panel:not([inert]) {display:block;background:var(--ink);border-radius:0 0 22px 22px;padding:6px var(--pad) 11px}
   .service-picker.open .service-panel[inert] {display:none}
+}
+@container homepage (max-width:720px) {
   .service-heading {display:block}
   .service-heading h2 {font-size:clamp(25px,6.4cqw,32px);max-width:27ch}
   .service-heading p {margin-top:10px;max-width:40ch;font-size:16px}
@@ -133,4 +134,24 @@
   .service-cases {font-size:14px;margin-top:20px;column-gap:14px}
   .service-cases>span:first-child {width:100%}
   .service-cases .emblem {display:none}
+}
+@media (540px <= width <= 720px) and (max-height:639px) {
+  .service-caption {padding-inline:2px;font-size:12px;gap:2px}
+}
+/* A two-column accordion leaves space for all five controls on short phones. */
+@media (max-width:539px) and (max-height:659px) and (scripting:enabled) {
+  .home {--service-count:3;--service-row:46px}
+  .service-picker {display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .service-tab {grid-row:auto}
+  .service-tab:nth-of-type(-n+2) {grid-row:1}
+  .service-tab:nth-of-type(3),.service-tab:nth-of-type(4) {grid-row:3}
+  .service-tab:last-of-type {grid-area:5/1/6/-1}
+  .service-caption {padding-inline:8px;font-size:14px}
+  .service-tab[aria-expanded=true] .service-caption {padding-inline:8px}
+  .service-panel {grid-area:2/1/3/-1}
+  .service-panel:nth-of-type(3),.service-panel:nth-of-type(4) {grid-row:4}
+  .service-panel:last-of-type {grid-row:6}
+  .service-picker.open .service-panel:not([inert]):nth-of-type(1),
+  .service-picker.open .service-panel:not([inert]):nth-of-type(3) {border-top-right-radius:22px}
+  .service-picker.open .service-panel:not([inert]):nth-of-type(even) {border-top-left-radius:22px}
 }
