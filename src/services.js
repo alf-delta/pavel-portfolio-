@@ -1,13 +1,12 @@
 import { syncLanguageLink } from './site.js';
+import { projectArch } from './project-arch.js';
 
 const picker = document.getElementById('services');
-const list = picker.querySelector('[role="tablist"]');
-const tabs = [...list.querySelectorAll('[role="tab"]')];
+const tabs = [...picker.querySelectorAll('.service-tab')];
 const panels = tabs.map(tab => document.getElementById(tab.getAttribute('aria-controls')));
-const count = picker.querySelector('.service-pager span');
 const contour = picker.querySelector('.service-contour path');
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
-const number = index => String(index).padStart(2, '0');
+const setService = projectArch(document.getElementById('projects'), reducedMotion);
 const clamp = (value, min, max) => Math.max(min, Math.min(value, max));
 let current = -1;
 
@@ -24,7 +23,7 @@ function measure() {
     width: bounds.width,
     height: bounds.height,
     tabWidth: tab.width,
-    joint: list.getBoundingClientRect().bottom - bounds.top,
+    joint: tab.bottom - bounds.top,
     radius: parseFloat(getComputedStyle(tabs[0]).borderTopLeftRadius)
   };
 }
@@ -32,14 +31,14 @@ function measure() {
 // Trace the entire surface in one path so the tab and panel never have a seam.
 // Both curves at each shoulder shrink as the tab approaches the outside edge.
 function draw() {
+  if (!geometry.width || !geometry.height) return;
   const { width, height, tabWidth, joint, radius } = geometry;
-  const scroll = list.scrollLeft;
   const { top, foot, topWidth, footWidth, swell } = shape;
   const y = swell * Math.min(12, joint * 0.08);
-  const left = (top - topWidth / 2) * tabWidth - scroll;
-  const right = (top + topWidth / 2) * tabWidth - scroll;
-  const footL = (foot - footWidth / 2) * tabWidth - scroll;
-  const footR = (foot + footWidth / 2) * tabWidth - scroll;
+  const left = (top - topWidth / 2) * tabWidth;
+  const right = (top + topWidth / 2) * tabWidth;
+  const footL = (foot - footWidth / 2) * tabWidth;
+  const footR = (foot + footWidth / 2) * tabWidth;
   const cap = clamp(radius + swell * 13, 12, Math.min(joint * 0.4, tabWidth * 0.36));
   const bend = clamp(radius * 0.98, 15, 35) + swell * 12;
   const outer = clamp(width * 0.036, 23, 52);
@@ -114,64 +113,68 @@ function moveTo(index, instant) {
   }
 }
 
-function reveal(instant) {
-  const { tabWidth } = geometry;
-  const x = current * tabWidth;
-  const offset = x - list.scrollLeft;
-  if (offset >= -1 && offset + tabWidth <= list.clientWidth + 1) return;
-  list.scrollTo({
-    left: offset < 0 ? x : x + tabWidth - list.clientWidth,
-    behavior: instant || reducedMotion.matches ? 'instant' : 'smooth'
-  });
-}
-
-function select(index, { instant = false, focus = false, updateURL = true } = {}) {
-  current = (index + tabs.length) % tabs.length;
+function select(index, restore = false) {
+  const changed = current !== index;
+  const opening = current < 0;
+  current = index;
+  picker.classList.toggle('open', current >= 0);
   tabs.forEach((tab, i) => {
-    const active = i === current;
-    tab.setAttribute('aria-selected', String(active));
-    tab.tabIndex = active ? 0 : -1;
-    panels[i].inert = !active;
+    tab.setAttribute('aria-expanded', String(i === current));
+    panels[i].inert = i !== current;
   });
-  count.textContent = number(current + 1) + ' / ' + number(tabs.length);
-  if (focus) tabs[current].focus({ preventScroll: true });
-  measure();
-  reveal(instant);
-  moveTo(current, instant);
-  if (updateURL) {
-    history.replaceState(history.state, '', '#' + tabs[current].id);
-    syncLanguageLink();
+  if (current < 0) {
+    cancelAnimationFrame(frame);
+    shape = null;
+  } else if (changed) {
+    measure();
+    moveTo(current, restore || opening);
   }
+  if (!restore) {
+    const url = new URL(location.href);
+    url.hash = tabs[current]?.id || '';
+    history.replaceState(null, '', url);
+    syncLanguageLink();
+    if (current >= 0 && changed) {
+      // Leave the arch in view when possible. If the panel is tall, align its control.
+      const top = tabs[current].getBoundingClientRect().top;
+      const bottom = panels[current].getBoundingClientRect().bottom;
+      const offset = Math.min(top - 12, Math.max(0, bottom - innerHeight + 12));
+      if (offset) window.scrollBy({top: offset, behavior: reducedMotion.matches ? 'instant' : 'smooth'});
+    }
+  }
+  if (restore || changed) setService(panels[current], restore);
 }
 
 function restore() {
-  const target = tabs.findIndex(tab => tab.id === location.hash.slice(1));
-  if (target >= 0 || current < 0) {
-    const initial = tabs.findIndex(tab => tab.getAttribute('aria-selected') === 'true');
-    select(target >= 0 ? target : initial, { instant: true, updateURL: false });
-  }
+  const key = location.hash.slice(1);
+  const index = tabs.findIndex((tab, i) => key === tab.id || key === panels[i].id);
+  select(index, true);
+  if (index >= 0 && key === panels[index].id) tabs[index].scrollIntoView({ block: 'nearest' });
 }
 
-tabs.forEach((tab, index) => tab.addEventListener('click', () => select(index)));
-list.addEventListener('keydown', event => {
-  const keys = { ArrowLeft: current - 1, ArrowRight: current + 1, Home: 0, End: tabs.length - 1 };
-  if (event.altKey || event.metaKey || event.ctrlKey || !Object.hasOwn(keys, event.key)) return;
-  event.preventDefault();
-  select(keys[event.key], { focus: true });
-});
-picker.querySelectorAll('[data-step]').forEach(button => {
-  button.addEventListener('click', () => select(current + Number(button.dataset.step)));
+tabs.forEach((tab, index) => {
+  tab.addEventListener('click', () => {
+    select(current === index ? -1 : index);
+  });
+  tab.addEventListener('keydown', event => {
+    const keys = { ArrowLeft: index - 1, ArrowRight: index + 1, Home: 0, End: tabs.length - 1 };
+    if (event.altKey || event.metaKey || event.ctrlKey || !Object.hasOwn(keys, event.key)) return;
+    event.preventDefault();
+    const next = (keys[event.key] + tabs.length) % tabs.length;
+    if (current >= 0) select(next);
+    tabs[next].focus();
+  });
 });
 
-picker.classList.add('ready');
 restore();
-list.addEventListener('scroll', draw, { passive: true });
 window.addEventListener('hashchange', restore);
-window.addEventListener('pageshow', restore);
-const resize = new ResizeObserver(entries => {
+window.addEventListener('pageshow', event => {
+  if (event.persisted) restore();
+});
+const resize = new ResizeObserver(() => {
+  if (current < 0) return;
   measure();
-  if (entries.some(entry => entry.target === list)) reveal(true);
   draw();
 });
 resize.observe(picker);
-resize.observe(list);
+resize.observe(tabs[0]);

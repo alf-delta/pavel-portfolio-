@@ -57,29 +57,3 @@ function openChapter() {
 }
 openChapter();
 window.addEventListener('hashchange', openChapter);
-
-if (document.querySelector('.categories')) {
-  const filters = document.querySelector('.categories');
-  const cases = [...document.querySelectorAll('.case-tile')];
-  const choices = [...filters.querySelectorAll('button')];
-  const count = document.querySelector('.match-count');
-  function selectCategory(value) {
-    const active = choices.find(b => b.value === value) || choices[0];
-    for (const choice of choices) choice.setAttribute('aria-pressed', choice === active);
-    for (const item of cases) item.hidden = active.value !== 'all' && item.dataset.category !== active.value;
-    count.textContent = count.dataset.label + ' ' + cases.filter(item => !item.hidden).length;
-  }
-  filters.hidden = false;
-  selectCategory(new URLSearchParams(location.search).get('task'));
-  filters.addEventListener('click', event => {
-    const selected = event.target.closest('button');
-    if (!selected) return;
-    selectCategory(selected.value);
-    const url = new URL(location.href);
-    if (selected.value === 'all') url.searchParams.delete('task');
-    else url.searchParams.set('task', selected.value);
-    url.hash = 'projects';
-    history.replaceState(null, '', url);
-    syncLanguageLink();
-  });
-}

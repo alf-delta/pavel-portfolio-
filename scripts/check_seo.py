@@ -99,14 +99,21 @@ for url, page in pages.items():
         check(len(tags) == 1 and tags[0].get('content'), 'Missing business profile verification')
     if path in ('', 'ru/'):
         services = ['strategy', 'cjm', 'products', 'ecommerce', 'ai']
-        tabs = page.select('button', role='tab')
-        panels = page.select('section', role='tabpanel')
+        tabs = page.select('button', **{'class': 'service-tab'})
+        panels = page.select('section', **{'class': 'service-panel'})
         check([tab.get('id') for tab in tabs] == ['service-' + s for s in services],
               'Missing or mismatched service link targets ' + url)
         check([p.get('id') for p in panels] == ['panel-' + s for s in services],
               'Missing service content ' + url)
-        check(sum(tab.get('aria-selected') == 'true' for tab in tabs) == 1,
-              'Choose one initial service ' + url)
+        check(all(tab.get('aria-expanded') == 'false' for tab in tabs),
+              'Services should start collapsed ' + url)
+        slides = page.select('a', **{'class': 'arch-slide'})
+        catalog = {u for u in pages if u.startswith(url + 'case-')}
+        check(len(slides) == len(catalog) == 8 and
+              {urljoin(url, a['href']) for a in slides} == catalog, 'Incomplete project arch ' + url)
+        check([a['href'] for a in slides if 'hidden' not in a] == ['case-monoblend.html'],
+              'Expected Monoblend as initial project ' + url)
+        check(page.select('a', href='cases.html'), 'Missing catalog link ' + url)
         for tab, panel in zip(tabs, panels):
             check(tab.get('aria-controls') == panel.get('id') and
                   panel.get('aria-labelledby') == tab.get('id'), 'Invalid service tab ' + url)
